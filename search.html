@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+        <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#0d1015">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <title>Search | Malory</title>
+    <meta name="description" content="Search Malory’s books, series, and essays.">
+    <link rel="canonical" href="https://maloryauthor.com/search.html">
+
+    <meta property="og:title" content="Search | Malory">
+    <meta property="og:description" content="Search Malory’s books, series, and essays.">
+    <meta property="og:image" content="https://maloryauthor.com/og-about.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="About Malory — PhD Researcher & Award-Winning Sci-Fi & LitRPG Author">
+    <meta property="og:url" content="https://maloryauthor.com/search.html">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Malory — Author">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@maloryauthor">
+    <meta name="twitter:creator" content="@maloryauthor">
+    <meta name="twitter:title" content="Search | Malory">
+    <meta name="twitter:description" content="Search Malory’s books, series, and essays.">
+    <meta name="twitter:image" content="https://maloryauthor.com/og-about.png">
+
+    <link rel="preload" as="image" href="malory-mark.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Inter:wght@400;500;600;700&display=swap">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* About Page Specific Styles */
+        .about-container {
+            display: flex;
+            gap: 50px;
+            background: rgba(26, 30, 36, 0.85);
+            border: 1px solid var(--color-border, #333);
+            border-radius: var(--radius-lg, 12px);
+            padding: 50px;
+            margin: 40px auto 80px auto;
+            max-width: 900px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            align-items: flex-start;
+            backdrop-filter: blur(8px);
+        }
+
+        .about-image-col {
+            flex: 0 0 320px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .about-image {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius-md, 8px);
+            border: 2px solid var(--color-gold, #C9A85A);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+            object-fit: cover;
+            aspect-ratio: 3 / 4;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.25);
+        }
+
+        .about-badges {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+
+        .about-badges:hover {
+            opacity: 1;
+        }
+
+        .about-badges img {
+            max-height: 25px;
+            width: auto;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+        }
+
+        .about-text-col {
+            flex: 1;
+        }
+
+        .about-text-col h2 {
+            color: var(--color-gold, #C9A85A);
+            margin-top: 0;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            border-bottom: 1px solid var(--color-border, #333);
+            padding-bottom: 15px;
+        }
+
+        .about-text-col p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--color-review-text, #d1d5db);
+            margin-bottom: 20px;
+        }
+
+        .award-callout {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: linear-gradient(90deg, rgba(212, 175, 55, 0.1), transparent);
+            border-left: 3px solid var(--color-gold, #C9A85A);
+            padding: 15px 20px;
+            border-radius: 0 var(--radius-sm, 4px) var(--radius-sm, 4px) 0;
+            margin: 30px 0;
+        }
+
+        .award-callout i {
+            color: var(--color-gold, #C9A85A);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .award-callout p {
+            margin: 0;
+            font-family: var(--font-display, 'Fraunces', Georgia, serif);
+            color: #fff;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                padding: 30px 20px;
+                align-items: center;
+                gap: 35px;
+            }
+            .about-image-col {
+                flex: none;
+                width: 100%;
+                max-width: 320px;
+            }
+            .about-text-col h2 {
+                text-align: center;
+            }
+            .award-callout {
+                flex-direction: column;
+                text-align: center;
+                border-left: none;
+                border-top: 3px solid var(--color-gold, #C9A85A);
+                background: linear-gradient(180deg, rgba(212, 175, 55, 0.1), transparent);
+                border-radius: 0 0 var(--radius-sm, 4px) var(--radius-sm, 4px);
+            }
+        }
+    </style>
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script async src="https://plausible.io/js/pa-3_ALpn9Wjf6luj6RNx-nk.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init()
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="top-bar" role="banner">
+        <div class="social-links" aria-label="Social media links">
+            <a href="https://www.facebook.com/share/1DfRcJtKhQ/" target="_blank" rel="me noopener noreferrer" aria-label="Follow Malory on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/maloryauthor" target="_blank" rel="me noopener noreferrer" aria-label="Follow Malory on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@maloryauthor" target="_blank" rel="me noopener noreferrer" aria-label="Follow Malory on TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            <a href="https://x.com/maloryauthor" target="_blank" rel="me noopener noreferrer" aria-label="Follow Malory on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://maloryauthor.substack.com" target="_blank" rel="me noopener noreferrer" aria-label="Read Malory on Substack"><i class="fas fa-layer-group" aria-hidden="true"></i></a>
+            <a href="https://www.goodreads.com/author/show/53152303.Jake_Malory" target="_blank" rel="me noopener noreferrer" aria-label="Follow Malory on Goodreads"><i class="fab fa-goodreads-g" aria-hidden="true"></i></a>
+        </div>
+        <div class="scrolling-text-container">
+            <div class="scrolling-text">
+                <a id="promo-ticker" href="/#newsletter">Get the free monster-hunter short story, Crude!</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <a href="/" class="logo-link" aria-label="Malory - Home">
+            <img src="malory-mark.svg" alt="Malory - Author of Sci-Fi, LitRPG, and Progression Fantasy" class="site-logo" width="180" height="180" fetchpriority="high" />
+        </a>
+        <div class="header-text">
+            <p class="site-name">Malory</p>
+            <p class="header-tagline">Sci-Fi, LitRPG & Progression Fantasy</p>
+            <p class="header-award"><i class="fas fa-trophy" aria-hidden="true"></i> Winner of the 2026 <a href="orbital-decay.html">Jim Baen Memorial Short Story Award</a></p>
+            <nav aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="start-here.html">Start Here</a>
+                <a href="books.html">Books</a>
+                <a href="essays/">Essays</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section style="max-width: 720px; margin: 0 auto; padding: 48px 24px 64px;">
+            <h1 style="text-align: center;">Search</h1>
+            <p style="text-align: center; color: var(--color-text-dim); margin-bottom: 28px;">Books, series, essays, and everything else on the site.</p>
+            <form id="site-search" role="search" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;" onsubmit="return false;">
+                <label class="visually-hidden" for="search-input">Search the site</label>
+                <input type="search" id="search-input" placeholder="Try &quot;Rivers&quot;, &quot;Psyker&quot;, or &quot;first person&quot;&hellip;" autocomplete="off" style="padding: 12px 16px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(0, 0, 0, 0.35); color: inherit; width: min(420px, 100%); font-size: 1rem;">
+            </form>
+            <ul id="search-results" style="list-style: none; padding: 0; margin: 32px 0 0;"></ul>
+            <p id="search-empty" style="text-align: center; color: var(--color-text-dim); display: none;">Nothing matched that. Try a series name, a character, or a genre &mdash; or head to the <a href="books.html">books page</a> and browse.</p>
+            <script>
+            (function () {
+                var input = document.getElementById('search-input');
+                var list = document.getElementById('search-results');
+                var empty = document.getElementById('search-empty');
+                var pages = null;
+                fetch('search-index.json').then(function (r) { return r.json(); }).then(function (d) { pages = d; run(); });
+                function run() {
+                    if (!pages) return;
+                    var q = input.value.trim().toLowerCase();
+                    list.innerHTML = ''; empty.style.display = 'none';
+                    if (q.length < 2) return;
+                    var terms = q.split(/\s+/);
+                    var scored = pages.map(function (p) {
+                        var hay = (p.title + ' ' + p.desc).toLowerCase();
+                        var score = 0;
+                        terms.forEach(function (t) {
+                            if (p.title.toLowerCase().indexOf(t) >= 0) score += 3;
+                            else if (hay.indexOf(t) >= 0) score += 1;
+                        });
+                        return { p: p, score: score };
+                    }).filter(function (x) { return x.score > 0; });
+                    scored.sort(function (a, b) { return b.score - a.score; });
+                    if (!scored.length) { empty.style.display = 'block'; return; }
+                    scored.slice(0, 12).forEach(function (x) {
+                        var li = document.createElement('li');
+                        li.style.cssText = 'margin: 0 0 18px; padding: 16px 18px; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px;';
+                        li.innerHTML = '<span style="font-family: \'JetBrains Mono\', monospace; font-size: 0.68rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--color-gold);">' + x.p.type + '</span>' +
+                            '<h3 style="margin: 6px 0 6px;"><a href="' + x.p.url + '" style="color: inherit; text-decoration: none;">' + x.p.title + '</a></h3>' +
+                            '<p style="margin: 0; font-size: 0.95rem; color: var(--color-text-dim);">' + x.p.desc + '</p>';
+                        list.appendChild(li);
+                    });
+                }
+                input.addEventListener('input', run);
+                input.focus();
+            })();
+            </script>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="/">Home</a>
+            <a href="books.html">Books</a>
+            <a href="about.html">About</a>
+            <a href="essays/">Essays</a>
+            <a href="orbital-decay.html">Baen Award</a>
+            <a href="press.html">Press</a>
+            <a href="start-here.html">Start Here</a>
+            <a href="search.html">Search</a>
+            <a href="/#newsletter">Newsletter</a>
+        </nav>
+        <p>
+            <img src="humanauthored.png" alt="Human Authored Certified" class="footer-badge" height="25" loading="lazy">
+            &copy; 2026 Malory. All rights reserved.
+        </p>
+    </footer>
+
+    <script>
+        /* --- Promo ticker rotation --- */
+        const ticker = document.getElementById('promo-ticker');
+        const messages = [
+            { text: "Get the free monster-hunter short story, Crude!", url: "https://links.maloryauthor.com/crude", target: "_blank" },
+            { text: "Discover Arcane Galaxy: Chaos Protocols out now!", url: "books.html#arcane", target: "_self" },
+            { text: "Grab the Punish the System audiobook!", url: "https://links.maloryauthor.com/punish-system?format=audible", target: "_blank" }
+        ];
+        let currentIndex = 0;
+        let tickerInterval;
+
+        function rotateTicker() {
+            tickerInterval = setInterval(() => {
+                ticker.style.opacity = 0;
+                setTimeout(() => {
+                    currentIndex = (currentIndex + 1) % messages.length;
+                    ticker.textContent = messages[currentIndex].text;
+                    ticker.href = messages[currentIndex].url;
+                    ticker.target = messages[currentIndex].target;
+                    ticker.style.opacity = 1;
+                }, 500);
+            }, 5000);
+        }
+        rotateTicker();
+
+        ticker.closest('.scrolling-text-container').addEventListener('mouseenter', () => clearInterval(tickerInterval));
+        ticker.closest('.scrolling-text-container').addEventListener('mouseleave', rotateTicker);
+    </script>
+    <script src="animations.js" defer></script>
+</body>
+</html>
