@@ -1,434 +1,434 @@
 [
-  {
-    "title": "About Malory: Baen Award-Winning Sci-Fi & LitRPG Author",
-    "desc": "Malory, PhD candidate researching men's reading habits and 2026 Jim Baen Award-winning author of Morgan & Merlin, Psyker Marine, and Arcane Galaxy.",
-    "url": "about.html",
-    "type": "Page"
-  },
-  {
-    "title": "Books Like Cradle: 18 Series to Read Next (Finished Ones Marked)",
-    "desc": "Finished Cradle? Start with Iron Prince, Mage Errant or Mark of the Fool. 18 series compared: first book, books out, finished or not, and Travis Baldree audio.",
-    "url": "books-like-cradle.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "18 Books Like Dungeon Crawler Carl That Get the Voice Right",
-    "desc": "Caught up on DCC? 18 series with Carl's voice: double acts, jokes with a body count and Systems worth tearing down. Plus what's finished and where to hear Jeff Hays.",
-    "url": "books-like-dungeon-crawler-carl.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Books Like Iron Prince: 8 Series to Read After Warformed",
-    "desc": "Eight series like Iron Prince, from Mage Errant to Red Rising, with the book to start with, how many are out and which ones are finished.",
-    "url": "books-like-iron-prince.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Books Like Defiance of the Fall: 9 Series to Read Next",
-    "desc": "Nine series like Defiance of the Fall, from The Primal Hunter to Cradle, with where to start, how many books are out and which are finished.",
-    "url": "books-like-defiance-of-the-fall.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Books Like Red Rising: 8 Series to Read After the Institute",
-    "desc": "Eight books like Red Rising, from Ender's Game to Old Man's War, with the place to start and which series are finished.",
-    "url": "books-like-red-rising.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Books",
-    "desc": "The full Malory library: Morgan & Merlin, The Soar Chronicles, Punish the System, Boy's Own Adventures, plus Psyker Marine and Arcane Galaxy as Jake Malory.",
-    "url": "books.html",
-    "type": "Page"
-  },
-  {
-    "title": "Chaos Protocols: Arcane Galaxy Book 1 by Jake Malory",
-    "desc": "Arcane Galaxy Book 1 by Jake Malory. A trigger-happy SAS operator, an elf pilot and a broken ship against a rigged LitRPG System. Free on Kindle Unlimited",
-    "url": "chaos-protocols.html",
-    "type": "Book"
-  },
-  {
-    "title": "The Clockwork Terror of Blackglass Island",
-    "desc": "Boy's Own Adventures Book 2 by Malory. A Felix Jones Adventure on a fog-locked island. Free on Kindle Unlimited",
-    "url": "clockwork-terror.html",
-    "type": "Book"
-  },
-  {
-    "title": "Military LitRPG Books: Combat Series and Where to Start",
-    "desc": "Compare Psyker Marine, Iron Blooded and Limitless Lands by first book, military role and how the System changes combat. Includes adjacent military science fiction.",
-    "url": "combat-litrpg.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Progression Fantasy and Cultivation Novels: Where to Start",
-    "desc": "How cultivation fiction got from xianxia to Kindle, what a good progression novel has to deliver, and a reading list from Cradle to Street Cultivation.",
-    "url": "cultivation-progression-fantasy.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Death of a Curator: The Soar Chronicles Book 2",
-    "desc": "The Soar Chronicles Book 2 by Malory. A second body. A different god. Same investigator, still Classless, still owed money. Free on Kindle Unlimited",
-    "url": "death-of-a-curator.html",
-    "type": "Book"
-  },
-  {
-    "title": "Disavowed: Arcane Galaxy Book 3 by Jake Malory",
-    "desc": "Disavowed is Arcane Galaxy Book 3 by Jake Malory and Troy Osgood. Find the space western LitRPG reading order and pre-order the Kindle edition for 16 December 2026.",
-    "url": "disavowed.html",
-    "type": "Book"
-  },
-  {
-    "title": "A Chilean Experiment and an Australian Classroom",
-    "desc": "A Chilean experiment and an Australian classroom, and how reading ended up filed on the wrong side of the line marked manly.",
-    "url": "essays/a-chilean-experiment.html",
-    "type": "Essay"
-  },
-  {
-    "title": "A Field Guide to the Performative Male Reader",
-    "desc": "The Performative Male Reader, catalogued in seven species, one blind spot, and the clandestine readers the whole panic keeps missing.",
-    "url": "essays/a-field-guide-to-the-performative-male-reader.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Who Is Actually Writing the Adventure Books Boys Want?",
-    "desc": "Or – who is actually writing the adventure books boys want, and why it isn't who you might expect.",
-    "url": "essays/a-truck-driver-a-pastor-and-a-fish.html",
-    "type": "Essay"
-  },
-  {
-    "title": "“Assured and Believable”",
-    "desc": "Or: A machine approved of my performance and I don’t think I like it",
-    "url": "essays/assured-and-believable.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Dad Books Aren’t Dying. The 700-Page Hardcover Is.",
-    "desc": "The Wall Street Journal says dad books are dying. The 700-page hardcover is. The audience moved to Audible and nobody counted them.",
-    "url": "essays/dad-books-arent-dying.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Everyone’s a Homer Expert Now",
-    "desc": "Nolan filmed the Odyssey and the internet found its inner classicist. On dad-gate, faithfulness, and what the poem was actually for.",
-    "url": "essays/everyones-a-homer-expert-now.html",
-    "type": "Essay"
-  },
-  {
-    "title": "‘Girls Are Taking Over!’ She Said, With a Laugh",
-    "desc": "Or – how a Hatchet job took over book discourse this week.",
-    "url": "essays/girls-are-taking-over-she-said-with.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Grand Theft Attendance",
-    "desc": "Or – how a video game got a minibus this week, while a book never has.",
-    "url": "essays/grand-theft-attendance.html",
-    "type": "Essay"
-  },
-  {
-    "title": "How to Manufacture a Man Who Doesn’t Read",
-    "desc": "A century of schools, stereotypes and tests built men who don’t dare read, and where boys’ reading actually went. From Malory’s PhD research.",
-    "url": "essays/how-to-manufacture-a-man-who-doesnt-read.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Essays by Malory",
-    "desc": "Essays by Malory on the male reading decline, the craft of fiction, and the LitRPG / progression-fantasy genre. Mirrored from the Snark and Shotguns Substack.",
-    "url": "essays/",
-    "type": "Essay"
-  },
-  {
-    "title": "Isn’t it a Hoot Your Boyfriend Can’t Read?",
-    "desc": "A TikTok trend filming men mispronouncing words got read as a literacy crisis. It measures which words you have only seen in print.",
-    "url": "essays/isnt-it-a-hoot-your-boyfriend-cant.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Men's and Boys' Reading Statistics",
-    "desc": "A sourced, myth-checked roundup of men's and boys' reading: the verified numbers, the zombie stats to avoid, and where the audited data stops.",
-    "url": "essays/mens-and-boys-reading-statistics.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Mudie’s Did This to Us",
-    "desc": "Fiction was once a man's vice. How a Bloomsbury circulating library and its respectability rules talked men out of the novel.",
-    "url": "essays/mudies-did-this-to-us.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Never Play Chess With a Pigeon",
-    "desc": "Or – how a chatbot won my argument on X for me, and why I'm in a foul mood about it.",
-    "url": "essays/never-play-chess-with-a-pigeon.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Strictly for Men (and the Women Who Read It)",
-    "desc": "The Telegraph got the LitRPG piece right and then ran a headline calling the genre strictly male. Its readers had notes.",
-    "url": "essays/strictly-for-men-and-the-women-who.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Age of Reading Isn’t Over",
-    "desc": "The Atlantic says reading is dying for everyone. The data says the collapse is male and arrived a generation early. A reply to Rose Horowitch.",
-    "url": "essays/the-age-of-reading-isnt-over.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Booker Discovers Men",
-    "desc": "Or: a prize for novels about male crisis.",
-    "url": "essays/the-booker-discovers-men.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Bookshop That Was Never There",
-    "desc": "The reading gap is less about phones or willpower than supply. Most boys never get within arm's reach of the book they would have loved.",
-    "url": "essays/the-bookshop-that-was-never-there.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Canary Died on Tuesday",
-    "desc": "PISA 2025 landed badly across the UK, and the replies from Cardiff and Edinburgh explain why the girls’ numbers go next.",
-    "url": "essays/the-canary-died-on-tuesday.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Compound Interest of Reading",
-    "desc": "Reading for pleasure predicts a child's maths at sixteen better than their parents' education does. Sullivan and Brown's numbers, unpacked.",
-    "url": "essays/the-compound-interest-of-reading.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Loneliest Hobby",
-    "desc": "Ian McEwan gave away free novels in a London park and the men would not take them. Twenty years on, that refusal still gets misread.",
-    "url": "essays/the-loneliest-hobby.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Manosphere's Best Customer",
-    "desc": "The manosphere is a content economy worth billions, and it fills the gap left when boys stop reading. The judgement it sells is not real.",
-    "url": "essays/the-manospheres-best-customer.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Megalosaurus Test",
-    "desc": "The opening of Bleak House, a Megalosaurus in Holborn, and an honest question about who can still read a sentence built like that.",
-    "url": "essays/the-megalosaurus-test.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Oldest Sneer in Publishing",
-    "desc": "Not real reading. Three words that turn up at the edge of every argument about boys and books, and a look at where they came from.",
-    "url": "essays/the-oldest-sneer-in-publishing.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The One-Word Experiment",
-    "desc": "One word flipped the boys’ reading gap in a single afternoon. What stereotype threat says about the 2026 literacy panic, from Malory’s PhD research.",
-    "url": "essays/the-one-word-experiment.html",
-    "type": "Essay"
-  },
-  {
-    "title": "The Wee County Experiment: Boys, Reading and Synthetic Phonics",
-    "desc": "Clackmannanshire is the one place that ever closed the boys' reading gap. Synthetic phonics did it, and the boys still liked reading less.",
-    "url": "essays/the-wee-county-experiment.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Picture Books, Cartoons and the Preschool Brain",
-    "desc": "Or: what a picture book does to a three-year-old’s brain that a cartoon doesn’t",
-    "url": "essays/too-cold-too-hot-just-right.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Worried Your Son Might Be… a Reader?",
-    "desc": "A real psychological test once measured how masculine a boy was, and reading was on the list of things that counted against him.",
-    "url": "essays/worried-your-son-might-be-a-reader.html",
-    "type": "Essay"
-  },
-  {
-    "title": "Hardboiled Detective LitRPG: Cases, Systems and First Books",
-    "desc": "Compare the cases and game mechanics in Murder in the Temple and Zeke Carson, Private Detective, with first books for readers who also enjoy fantasy noir.",
-    "url": "hardboiled-litrpg.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Malory",
-    "desc": "Malory writes LitRPG, progression fantasy and sci-fi. Find a first book, explore the reading guides or read the 2026 Jim Baen Memorial Short Story Award winner.",
-    "url": "./",
-    "type": "Page"
-  },
-  {
-    "title": "Journey to the Dark Tower: Morgan & Merlin Book 2",
-    "desc": "Morgan & Merlin Book 2 by Malory. The cultivation gets harder, the Saxons get louder, and Merlin's commentary doesn't improve. Free on Kindle Unlimited",
-    "url": "journey-to-the-dark-tower.html",
-    "type": "Book"
-  },
-  {
-    "title": "The Weird Map in Mr Glimm's Skull: Ages 9–12",
-    "desc": "Boy's Own Adventures Book 1 by Malory. Part Hardy Boys, part Cold War spy thriller, part Stranger Things, with a touch of horror. Free on Kindle Unlimited",
-    "url": "mr-glimms-skull.html",
-    "type": "Book"
-  },
-  {
-    "title": "Murder in the Temple: The Soar Chronicles Book 1",
-    "desc": "The Soar Chronicles Book 1 by Malory. A low-Level PI with no Class, no god and a punchable face, in a city where faith is currency. Free on Kindle Unlimited",
-    "url": "murder-in-the-temple.html",
-    "type": "Book"
-  },
-  {
-    "title": "Orbital Decay: Jim Baen Award Winner 2026",
-    "desc": "Orbital Decay by Malory won the 2026 Jim Baen Memorial Short Story Award. Read the story free at Baen.com and grab the free Crude short story.",
-    "url": "orbital-decay.html",
-    "type": "Book"
-  },
-  {
-    "title": "Post-Apocalyptic LitRPG: Books About Surviving a System Apocalypse",
-    "desc": "Start with Defiance of the Fall for solo survival, Life in the North for rebuilding or Dungeon Crawler Carl for a deadly game show. Includes Punish the System.",
-    "url": "post-apocalyptic-litrpg.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Press & Media Kit",
-    "desc": "Press kit for Malory: 2026 Jim Baen Award winner, PhD researcher of men's reading habits, author of 30+ LitRPG novels. Bios, photos, covers, contact.",
-    "url": "press.html",
-    "type": "Page"
-  },
-  {
-    "title": "Privacy & cookies",
-    "desc": "What happens to your email address if you join Malory's reader list, and who can see it.",
-    "url": "privacy.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 1: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 1 by Jake Malory. Thorne wasn't supposed to matter. Then the aliens came, and a pissed-off Psyker Marine matters. Free on Kindle Unlimited",
-    "url": "psyker-marine-1.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 2: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 2 by Jake Malory. Thorne's war turns to sustained combat, and the Aetherion's offer looks like a contract nobody read. Free on Kindle Unlimited",
-    "url": "psyker-marine-2.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 3: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 3 by Jake Malory. The mid-war turn. The System reveals more rules; the squad reveals more cracks. Free on Kindle Unlimited",
-    "url": "psyker-marine-3.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 4: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 4 by Jake Malory. The war's second half: bigger battles, hostile politics, a System Thorne no longer trusts. Free on Kindle Unlimited",
-    "url": "psyker-marine-4.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 5: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 5 by Jake Malory. The war finds its shape, the alliances their cost, and the System what Thorne is for. Free on Kindle Unlimited",
-    "url": "psyker-marine-5.html",
-    "type": "Book"
-  },
-  {
-    "title": "Psyker Marine Book 6: Combat LitRPG by Jake Malory",
-    "desc": "Psyker Marine Book 6 by Jake Malory. The finale: the squad's losses, the Aetherion's real agenda and what Thorne's war was ever for. Free on Kindle Unlimited",
-    "url": "psyker-marine-6.html",
-    "type": "Book"
-  },
-  {
-    "title": "Punish the System Book 2: Sci-Fi LitRPG",
-    "desc": "Punish the System Book 2 by Malory and Cassius Lange. The Punisher Class has evolved, and put Connor on the High Houses' agenda. Free on Kindle Unlimited",
-    "url": "punish-the-system-2.html",
-    "type": "Book"
-  },
-  {
-    "title": "Punish the System Book 1: Sci-Fi LitRPG",
-    "desc": "Punish the System Book 1 by Malory. Connor Keene died, came back a Punisher, and now the world hates him for trying to save it. Free on Kindle Unlimited",
-    "url": "punish-the-system.html",
-    "type": "Book"
-  },
-  {
-    "title": "Quest for the Dark Blade: Morgan & Merlin Book 3",
-    "desc": "Morgan & Merlin Book 3 by Malory. Higher realms, sharper enemies, and a sword that has opinions. Free on Kindle Unlimited",
-    "url": "quest-for-the-dark-blade.html",
-    "type": "Book"
-  },
-  {
-    "title": "Reviews for Tangent Online",
-    "desc": "Short fiction reviews by Malory for Tangent Online: Asimov’s, Adventitious, Nightmare, Cirsova, Strange Horizons, Utopia SF, 1632 & Beyond and anthologies.",
-    "url": "reviews/",
-    "type": "Review"
-  },
-  {
-    "title": "Arcane Galaxy: Series Guide",
-    "desc": "Read Arcane Galaxy in order, from Chaos Protocols to Swashbuckler and Disavowed. Book 3 of Jake Malory and Troy Osgood’s space western arrives 16 December 2026.",
-    "url": "series/arcane-galaxy.html",
-    "type": "Series"
-  },
-  {
-    "title": "Boy's Own Adventures: Series Guide",
-    "desc": "Boy's Own Adventures by Malory: classic adventure for young readers. Reading order, world, and the books.",
-    "url": "series/boys-own-adventures.html",
-    "type": "Series"
-  },
-  {
-    "title": "Morgan & Merlin's Excellent Adventures: Series",
-    "desc": "Morgan & Merlin by Malory: reincarnation, cultivation, Dark Age Cornwall. Reading order, world, and the full three-book series.",
-    "url": "series/morgan-and-merlin.html",
-    "type": "Series"
-  },
-  {
-    "title": "Psyker Marine (Galactic Invasion) Reading Order",
-    "desc": "Psyker Marine (Galactic Invasion) by Jake Malory: weaponised minds, galactic war, six books and an omnibus. Reading order, world, and audiobook info.",
-    "url": "series/psyker-marine.html",
-    "type": "Series"
-  },
-  {
-    "title": "Punish the System: LitRPG Series by Malory & Cassius Lange",
-    "desc": "Punish the System reading order · Malory and Cassius Lange · Both books, Soundbooth Theater casts and audiobook lengths.",
-    "url": "series/punish-the-system.html",
-    "type": "Series"
-  },
-  {
-    "title": "The Soar Chronicles: Series Guide",
-    "desc": "The Soar Chronicles by Malory: a hardboiled investigator in a city where faith is literal currency. Reading order, world, and the three-book series.",
-    "url": "series/the-soar-chronicles.html",
-    "type": "Series"
-  },
-  {
-    "title": "Space Western LitRPG: Books for Firefly Fans Who Want Stats",
-    "desc": "Start with Chaos Protocols for a crew on the frontier with a broken ship and a hostile System. Compare three space operas for crew, combat and flight school.",
-    "url": "space-western-litrpg.html",
-    "type": "Reader guide"
-  },
-  {
-    "title": "Start Here: Which Malory Book to Read First",
-    "desc": "New to Malory? A one-page guide to which series to start with: LitRPG, sci-fi, or classic adventure. Free on Kindle Unlimited.",
-    "url": "start-here.html",
-    "type": "Page"
-  },
-  {
-    "title": "Swashbuckler: Arcane Galaxy Book 2 by Jake Malory",
-    "desc": "Arcane Galaxy Book 2 by Jake Malory. Rivers and the crew get further into the System, and further into trouble they can't walk back. Free on Kindle Unlimited",
-    "url": "swashbuckler.html",
-    "type": "Book"
-  },
-  {
-    "title": "Terror from the Deep: Boy's Own Adventures Book 3",
-    "desc": "Boy's Own Adventures Book 3 by Malory. A digital detox in a Welsh village becomes a war for ancient technology on the ocean floor. Out now in paperback.",
-    "url": "terror-from-the-deep.html",
-    "type": "Book"
-  },
-  {
-    "title": "The Cuckoo's Last Call: The Soar Chronicles Book 3",
-    "desc": "The Soar Chronicles Book 3 by Malory. The third case. The city's patience is thinner. So is the investigator's. Free on Kindle Unlimited",
-    "url": "the-cuckoos-last-call.html",
-    "type": "Book"
-  },
-  {
-    "title": "Welcome to the Dark Ages: Morgan & Merlin Book 1",
-    "desc": "Morgan & Merlin Book 1 by Malory. Reincarnated into Dark Age Cornwall with Merlin's ghost offering \"helpful\" commentary. Free on Kindle Unlimited",
-    "url": "welcome-to-the-dark-ages.html",
-    "type": "Book"
-  }
+ {
+  "title": "About Malory: Baen Award-Winning Sci-Fi & LitRPG Author",
+  "desc": "Malory, PhD candidate researching men's reading habits and 2026 Jim Baen Award-winning author of Morgan & Merlin, Psyker Marine, and Arcane Galaxy.",
+  "url": "about.html",
+  "type": "Page"
+ },
+ {
+  "title": "Books Like Cradle: 18 Series to Read Next (Finished Ones Marked)",
+  "desc": "Finished Cradle? Start with Iron Prince, Mage Errant or Mark of the Fool. 18 series compared: first book, books out, finished or not, and Travis Baldree audio.",
+  "url": "books-like-cradle.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Books Like Defiance of the Fall: 9 Series to Read Next \\",
+  "desc": "Nine series like Defiance of the Fall, from The Primal Hunter to Cradle, with where to start, how many books are out and which are finished.",
+  "url": "books-like-defiance-of-the-fall.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "18 Books Like Dungeon Crawler Carl That Get the Voice Right",
+  "desc": "Caught up on DCC? 18 series with Carl's voice: double acts, jokes with a body count and Systems worth tearing down. Plus what's finished and where to hear Jeff Hays.",
+  "url": "books-like-dungeon-crawler-carl.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Books Like Iron Prince: 8 Series to Read After Warformed \\",
+  "desc": "Eight series like Iron Prince, from Mage Errant to Red Rising, with the book to start with, how many are out and which ones are finished.",
+  "url": "books-like-iron-prince.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Books Like Red Rising: 8 Series to Read After the Institute \\",
+  "desc": "Eight books like Red Rising, from Ender's Game to Old Man's War, with the place to start and which series are finished.",
+  "url": "books-like-red-rising.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Books",
+  "desc": "The full Malory library: Morgan & Merlin, The Soar Chronicles, Punish the System, Boy's Own Adventures, plus Psyker Marine and Arcane Galaxy as Jake Malory.",
+  "url": "books.html",
+  "type": "Page"
+ },
+ {
+  "title": "Chaos Protocols: Arcane Galaxy Book 1 by Jake Malory",
+  "desc": "Arcane Galaxy Book 1 by Jake Malory. A trigger-happy SAS operator, an elf pilot and a broken ship against a rigged LitRPG System. Free on Kindle Unlimited",
+  "url": "chaos-protocols.html",
+  "type": "Book"
+ },
+ {
+  "title": "The Clockwork Terror of Blackglass Island",
+  "desc": "Boy's Own Adventures Book 2 by Malory. A Felix Jones Adventure on a fog-locked island. Free on Kindle Unlimited",
+  "url": "clockwork-terror.html",
+  "type": "Book"
+ },
+ {
+  "title": "Military LitRPG Books: Combat Series and Where to Start",
+  "desc": "Compare Psyker Marine, Iron Blooded and Limitless Lands by first book, military role and how the System changes combat. Includes adjacent military science fiction.",
+  "url": "combat-litrpg.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Progression Fantasy and Cultivation Novels: Where to Start",
+  "desc": "How cultivation fiction got from xianxia to Kindle, what a good progression novel has to deliver, and a reading list from Cradle to Street Cultivation.",
+  "url": "cultivation-progression-fantasy.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Death of a Curator: The Soar Chronicles Book 2",
+  "desc": "The Soar Chronicles Book 2 by Malory. A second body. A different god. Same investigator, still Classless, still owed money. Free on Kindle Unlimited",
+  "url": "death-of-a-curator.html",
+  "type": "Book"
+ },
+ {
+  "title": "Disavowed: Arcane Galaxy Book 3 by Jake Malory",
+  "desc": "Disavowed is Arcane Galaxy Book 3 by Jake Malory and Troy Osgood. Find the space western LitRPG reading order and pre-order the Kindle edition for 16 December 2026.",
+  "url": "disavowed.html",
+  "type": "Book"
+ },
+ {
+  "title": "A Chilean Experiment and an Australian Classroom",
+  "desc": "A Chilean experiment and an Australian classroom, and how reading ended up filed on the wrong side of the line marked manly.",
+  "url": "essays/a-chilean-experiment.html",
+  "type": "Essay"
+ },
+ {
+  "title": "A Field Guide to the Performative Male Reader",
+  "desc": "The Performative Male Reader, catalogued in seven species, one blind spot, and the clandestine readers the whole panic keeps missing.",
+  "url": "essays/a-field-guide-to-the-performative-male-reader.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Who Is Actually Writing the Adventure Books Boys Want?",
+  "desc": "Or – who is actually writing the adventure books boys want, and why it isn't who you might expect.",
+  "url": "essays/a-truck-driver-a-pastor-and-a-fish.html",
+  "type": "Essay"
+ },
+ {
+  "title": "“Assured and Believable”",
+  "desc": "Or: A machine approved of my performance and I don’t think I like it",
+  "url": "essays/assured-and-believable.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Dad Books Aren’t Dying. The 700-Page Hardcover Is.",
+  "desc": "The Wall Street Journal says dad books are dying. The 700-page hardcover is. The audience moved to Audible and nobody counted them.",
+  "url": "essays/dad-books-arent-dying.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Everyone’s a Homer Expert Now",
+  "desc": "Nolan filmed the Odyssey and the internet found its inner classicist. On dad-gate, faithfulness, and what the poem was actually for.",
+  "url": "essays/everyones-a-homer-expert-now.html",
+  "type": "Essay"
+ },
+ {
+  "title": "‘Girls Are Taking Over!’ She Said, With a Laugh",
+  "desc": "Or – how a Hatchet job took over book discourse this week.",
+  "url": "essays/girls-are-taking-over-she-said-with.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Grand Theft Attendance",
+  "desc": "Or – how a video game got a minibus this week, while a book never has.",
+  "url": "essays/grand-theft-attendance.html",
+  "type": "Essay"
+ },
+ {
+  "title": "How to Manufacture a Man Who Doesn’t Read",
+  "desc": "A century of schools, stereotypes and tests built men who don’t dare read, and where boys’ reading actually went. From Malory’s PhD research.",
+  "url": "essays/how-to-manufacture-a-man-who-doesnt-read.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Essays by Malory",
+  "desc": "Essays by Malory on the male reading decline, the craft of fiction, and the LitRPG / progression-fantasy genre. Mirrored from the Snark and Shotguns Substack.",
+  "url": "essays/",
+  "type": "Essay"
+ },
+ {
+  "title": "Isn’t it a Hoot Your Boyfriend Can’t Read?",
+  "desc": "A TikTok trend filming men mispronouncing words got read as a literacy crisis. It measures which words you have only seen in print.",
+  "url": "essays/isnt-it-a-hoot-your-boyfriend-cant.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Men's and Boys' Reading Statistics",
+  "desc": "A sourced, myth-checked roundup of men's and boys' reading: the verified numbers, the zombie stats to avoid, and where the audited data stops.",
+  "url": "essays/mens-and-boys-reading-statistics.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Mudie’s Did This to Us",
+  "desc": "Fiction was once a man's vice. How a Bloomsbury circulating library and its respectability rules talked men out of the novel.",
+  "url": "essays/mudies-did-this-to-us.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Never Play Chess With a Pigeon",
+  "desc": "Or – how a chatbot won my argument on X for me, and why I'm in a foul mood about it.",
+  "url": "essays/never-play-chess-with-a-pigeon.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Strictly for Men (and the Women Who Read It)",
+  "desc": "The Telegraph got the LitRPG piece right and then ran a headline calling the genre strictly male. Its readers had notes.",
+  "url": "essays/strictly-for-men-and-the-women-who.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Age of Reading Isn’t Over",
+  "desc": "The Atlantic says reading is dying for everyone. The data says the collapse is male and arrived a generation early. A reply to Rose Horowitch.",
+  "url": "essays/the-age-of-reading-isnt-over.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Booker Discovers Men",
+  "desc": "Or: a prize for novels about male crisis.",
+  "url": "essays/the-booker-discovers-men.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Bookshop That Was Never There",
+  "desc": "The reading gap is less about phones or willpower than supply. Most boys never get within arm's reach of the book they would have loved.",
+  "url": "essays/the-bookshop-that-was-never-there.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Canary Died on Tuesday",
+  "desc": "PISA 2025 landed badly across the UK, and the replies from Cardiff and Edinburgh explain why the girls’ numbers go next.",
+  "url": "essays/the-canary-died-on-tuesday.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Compound Interest of Reading",
+  "desc": "Reading for pleasure predicts a child's maths at sixteen better than their parents' education does. Sullivan and Brown's numbers, unpacked.",
+  "url": "essays/the-compound-interest-of-reading.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Loneliest Hobby",
+  "desc": "Ian McEwan gave away free novels in a London park and the men would not take them. Twenty years on, that refusal still gets misread.",
+  "url": "essays/the-loneliest-hobby.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Manosphere's Best Customer",
+  "desc": "The manosphere is a content economy worth billions, and it fills the gap left when boys stop reading. The judgement it sells is not real.",
+  "url": "essays/the-manospheres-best-customer.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Megalosaurus Test",
+  "desc": "The opening of Bleak House, a Megalosaurus in Holborn, and an honest question about who can still read a sentence built like that.",
+  "url": "essays/the-megalosaurus-test.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Oldest Sneer in Publishing",
+  "desc": "Not real reading. Three words that turn up at the edge of every argument about boys and books, and a look at where they came from.",
+  "url": "essays/the-oldest-sneer-in-publishing.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The One-Word Experiment",
+  "desc": "One word flipped the boys’ reading gap in a single afternoon. What stereotype threat says about the 2026 literacy panic, from Malory’s PhD research.",
+  "url": "essays/the-one-word-experiment.html",
+  "type": "Essay"
+ },
+ {
+  "title": "The Wee County Experiment: Boys, Reading and Synthetic Phonics",
+  "desc": "Clackmannanshire is the one place that ever closed the boys' reading gap. Synthetic phonics did it, and the boys still liked reading less.",
+  "url": "essays/the-wee-county-experiment.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Picture Books, Cartoons and the Preschool Brain",
+  "desc": "Or: what a picture book does to a three-year-old’s brain that a cartoon doesn’t",
+  "url": "essays/too-cold-too-hot-just-right.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Worried Your Son Might Be… a Reader?",
+  "desc": "A real psychological test once measured how masculine a boy was, and reading was on the list of things that counted against him.",
+  "url": "essays/worried-your-son-might-be-a-reader.html",
+  "type": "Essay"
+ },
+ {
+  "title": "Hardboiled Detective LitRPG: Cases, Systems and First Books",
+  "desc": "Compare the cases and game mechanics in Murder in the Temple and Zeke Carson, Private Detective, with first books for readers who also enjoy fantasy noir.",
+  "url": "hardboiled-litrpg.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Malory",
+  "desc": "Malory writes LitRPG, progression fantasy and sci-fi. Find a first book, explore the reading guides or read the 2026 Jim Baen Memorial Short Story Award winner.",
+  "url": "./",
+  "type": "Page"
+ },
+ {
+  "title": "Journey to the Dark Tower: Morgan & Merlin Book 2",
+  "desc": "Morgan & Merlin Book 2 by Malory. The cultivation gets harder, the Saxons get louder, and Merlin's commentary doesn't improve. Free on Kindle Unlimited",
+  "url": "journey-to-the-dark-tower.html",
+  "type": "Book"
+ },
+ {
+  "title": "The Weird Map in Mr Glimm's Skull: Ages 9–12",
+  "desc": "Boy's Own Adventures Book 1 by Malory. Part Hardy Boys, part Cold War spy thriller, part Stranger Things, with a touch of horror. Free on Kindle Unlimited",
+  "url": "mr-glimms-skull.html",
+  "type": "Book"
+ },
+ {
+  "title": "Murder in the Temple: The Soar Chronicles Book 1",
+  "desc": "The Soar Chronicles Book 1 by Malory. A low-Level PI with no Class, no god and a punchable face, in a city where faith is currency. Free on Kindle Unlimited",
+  "url": "murder-in-the-temple.html",
+  "type": "Book"
+ },
+ {
+  "title": "Orbital Decay: Jim Baen Award Winner 2026",
+  "desc": "Orbital Decay by Malory won the 2026 Jim Baen Memorial Short Story Award. Read the story free at Baen.com and grab the free Crude short story.",
+  "url": "orbital-decay.html",
+  "type": "Book"
+ },
+ {
+  "title": "Post-Apocalyptic LitRPG: Books About Surviving a System Apocalypse",
+  "desc": "Start with Defiance of the Fall for solo survival, Life in the North for rebuilding or Dungeon Crawler Carl for a deadly game show. Includes Punish the System.",
+  "url": "post-apocalyptic-litrpg.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Press & Media Kit",
+  "desc": "Press kit for Malory: 2026 Jim Baen Award winner, PhD researcher of men's reading habits, author of 30+ LitRPG novels. Bios, photos, covers, contact.",
+  "url": "press.html",
+  "type": "Page"
+ },
+ {
+  "title": "Privacy & cookies",
+  "desc": "What happens to your email address if you join Malory's reader list, and who can see it.",
+  "url": "privacy.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 1: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 1 by Jake Malory. Thorne wasn't supposed to matter. Then the aliens came, and a pissed-off Psyker Marine matters. Free on Kindle Unlimited",
+  "url": "psyker-marine-1.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 2: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 2 by Jake Malory. Thorne's war turns to sustained combat, and the Aetherion's offer looks like a contract nobody read. Free on Kindle Unlimited",
+  "url": "psyker-marine-2.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 3: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 3 by Jake Malory. The mid-war turn. The System reveals more rules; the squad reveals more cracks. Free on Kindle Unlimited",
+  "url": "psyker-marine-3.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 4: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 4 by Jake Malory. The war's second half: bigger battles, hostile politics, a System Thorne no longer trusts. Free on Kindle Unlimited",
+  "url": "psyker-marine-4.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 5: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 5 by Jake Malory. The war finds its shape, the alliances their cost, and the System what Thorne is for. Free on Kindle Unlimited",
+  "url": "psyker-marine-5.html",
+  "type": "Book"
+ },
+ {
+  "title": "Psyker Marine Book 6: Combat LitRPG by Jake Malory",
+  "desc": "Psyker Marine Book 6 by Jake Malory. The finale: the squad's losses, the Aetherion's real agenda and what Thorne's war was ever for. Free on Kindle Unlimited",
+  "url": "psyker-marine-6.html",
+  "type": "Book"
+ },
+ {
+  "title": "Punish the System Book 2: Sci-Fi LitRPG",
+  "desc": "Punish the System Book 2 by Malory and Cassius Lange. The Punisher Class has evolved, and put Connor on the High Houses' agenda. Free on Kindle Unlimited",
+  "url": "punish-the-system-2.html",
+  "type": "Book"
+ },
+ {
+  "title": "Punish the System Book 1: Sci-Fi LitRPG",
+  "desc": "Punish the System Book 1 by Malory. Connor Keene died, came back a Punisher, and now the world hates him for trying to save it. Free on Kindle Unlimited",
+  "url": "punish-the-system.html",
+  "type": "Book"
+ },
+ {
+  "title": "Quest for the Dark Blade: Morgan & Merlin Book 3",
+  "desc": "Morgan & Merlin Book 3 by Malory. Higher realms, sharper enemies, and a sword that has opinions. Free on Kindle Unlimited",
+  "url": "quest-for-the-dark-blade.html",
+  "type": "Book"
+ },
+ {
+  "title": "Reviews for Tangent Online",
+  "desc": "Short fiction reviews by Malory for Tangent Online: Asimov’s, Adventitious, Nightmare, Cirsova, Strange Horizons, Utopia SF, 1632 & Beyond and anthologies.",
+  "url": "reviews/",
+  "type": "Review"
+ },
+ {
+  "title": "Arcane Galaxy: Series Guide",
+  "desc": "Read Arcane Galaxy in order, from Chaos Protocols to Swashbuckler and Disavowed. Book 3 of Jake Malory and Troy Osgood’s space western arrives 16 December 2026.",
+  "url": "series/arcane-galaxy.html",
+  "type": "Series"
+ },
+ {
+  "title": "Boy's Own Adventures: Series Guide",
+  "desc": "Boy's Own Adventures by Malory: classic adventure for young readers. Reading order, world, and the books.",
+  "url": "series/boys-own-adventures.html",
+  "type": "Series"
+ },
+ {
+  "title": "Morgan & Merlin's Excellent Adventures: Series",
+  "desc": "Morgan & Merlin by Malory: reincarnation, cultivation, Dark Age Cornwall. Reading order, world, and the full three-book series.",
+  "url": "series/morgan-and-merlin.html",
+  "type": "Series"
+ },
+ {
+  "title": "Psyker Marine (Galactic Invasion) Reading Order",
+  "desc": "Psyker Marine (Galactic Invasion) by Jake Malory: weaponised minds, galactic war, six books and an omnibus. Reading order, world, and audiobook info.",
+  "url": "series/psyker-marine.html",
+  "type": "Series"
+ },
+ {
+  "title": "Punish the System: LitRPG Series by Malory & Cassius Lange",
+  "desc": "Punish the System reading order · Malory and Cassius Lange · Both books, Soundbooth Theater casts and audiobook lengths.",
+  "url": "series/punish-the-system.html",
+  "type": "Series"
+ },
+ {
+  "title": "The Soar Chronicles: Series Guide",
+  "desc": "The Soar Chronicles by Malory: a hardboiled investigator in a city where faith is literal currency. Reading order, world, and the three-book series.",
+  "url": "series/the-soar-chronicles.html",
+  "type": "Series"
+ },
+ {
+  "title": "Space Western LitRPG: Books for Firefly Fans Who Want Stats",
+  "desc": "Start with Chaos Protocols for a crew on the frontier with a broken ship and a hostile System. Compare three space operas for crew, combat and flight school.",
+  "url": "space-western-litrpg.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Start Here: Which Malory Book to Read First",
+  "desc": "New to Malory? A one-page guide to which series to start with: LitRPG, sci-fi, or classic adventure. Free on Kindle Unlimited.",
+  "url": "start-here.html",
+  "type": "Page"
+ },
+ {
+  "title": "Swashbuckler: Arcane Galaxy Book 2 by Jake Malory",
+  "desc": "Arcane Galaxy Book 2 by Jake Malory. Rivers and the crew get further into the System, and further into trouble they can't walk back. Free on Kindle Unlimited",
+  "url": "swashbuckler.html",
+  "type": "Book"
+ },
+ {
+  "title": "Terror from the Deep: Boy's Own Adventures Book 3",
+  "desc": "Boy's Own Adventures Book 3 by Malory. A digital detox in a Welsh village becomes a war for ancient technology on the ocean floor. Out now in paperback.",
+  "url": "terror-from-the-deep.html",
+  "type": "Book"
+ },
+ {
+  "title": "The Cuckoo's Last Call: The Soar Chronicles Book 3",
+  "desc": "The Soar Chronicles Book 3 by Malory. The third case. The city's patience is thinner. So is the investigator's. Free on Kindle Unlimited",
+  "url": "the-cuckoos-last-call.html",
+  "type": "Book"
+ },
+ {
+  "title": "Welcome to the Dark Ages: Morgan & Merlin Book 1",
+  "desc": "Morgan & Merlin Book 1 by Malory. Reincarnated into Dark Age Cornwall with Merlin's ghost offering \"helpful\" commentary. Free on Kindle Unlimited",
+  "url": "welcome-to-the-dark-ages.html",
+  "type": "Book"
+ }
 ]
