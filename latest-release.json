@@ -1,12 +1,23 @@
 {
-  "title": "Arcane Galaxy: Swashbuckler",
-  "page": "swashbuckler.html",
-  "cover": "arcane-2",
-  "alt": "Arcane Galaxy: Swashbuckler - Space Western LitRPG Book 2 by Jake Malory",
-  "description": "Rivers and the crew get further into the System, and further into trouble they can't walk back. Book 2 of the Arcane Galaxy space western, written as Jake Malory.",
+  "heading": "Coming Soon",
+  "title": "Arcane Galaxy: Disavowed",
+  "page": "disavowed.html",
+  "cover": "arcane-3",
+  "cover_width": 500,
+  "alt": "Disavowed - Arcane Galaxy Book 3 by Jake Malory and Troy Osgood",
+  "description": "Andrew Rivers and his crew return on 16 December 2026 in the third book of Aethon's space western LitRPG series, written as Jake Malory with Troy Osgood.",
   "buttons": [
-    {"url": "https://links.maloryauthor.com/swashbuckler", "class": "btn-amazon", "icon": "fab fa-amazon", "label": "Kindle &amp; Paperback"},
-    {"url": "https://links.maloryauthor.com/disavowed", "class": "btn-amazon", "icon": "fas fa-book", "label": "Pre-order Disavowed · 16 December"}
-  ],
-  "ku_line": "Free on Kindle Unlimited"
+    {
+      "url": "https://links.maloryauthor.com/disavowed",
+      "class": "btn-amazon",
+      "icon": "fas fa-book",
+      "label": "Pre-order Disavowed · 16 December"
+    },
+    {
+      "url": "https://links.maloryauthor.com/chaos-protocols",
+      "class": "btn-amazon",
+      "icon": "fab fa-amazon",
+      "label": "Start with Book 1"
+    }
+  ]
 }
