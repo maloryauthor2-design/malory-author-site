@@ -42,6 +42,9 @@ def summarise(seg):
     ku_label = "Kindle Unlimited" if "kindle unlimited" in text.lower() else ""
     if 'data-ku="selected"' in seg.split(">", 1)[0]:
         ku_label = "Selected books on Kindle Unlimited"
+    soon = re.search(r'data-soon="([^"]*)"', seg.split(">", 1)[0])
+    if soon:
+        ku_label = (ku_label + " &middot; " if ku_label else "") + soon.group(1)
     return cards - placeholders, ku_label
 
 
