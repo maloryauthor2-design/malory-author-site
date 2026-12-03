@@ -39,7 +39,10 @@ def summarise(seg):
     placeholders = seg.count("placeholder-cover")
     badge = re.search(r'class="ku-badge"[^>]*>(.*?)</p>', seg, re.S)
     text = re.sub("<[^>]+>", "", badge.group(1)) if badge else ""
-    return cards - placeholders, "kindle unlimited" in text.lower()
+    ku_label = "Kindle Unlimited" if "kindle unlimited" in text.lower() else ""
+    if 'data-ku="selected"' in seg.split(">", 1)[0]:
+        ku_label = "Selected books on Kindle Unlimited"
+    return cards - placeholders, ku_label
 
 
 data = {sid: summarise(seg) for sid, seg in sections(books)}
@@ -54,7 +57,7 @@ def line_for(sid):
     singular, plural = NOUN.get(sid, ("book", "books"))
     out = "%d %s" % (n, singular if n == 1 else plural)
     if ku:
-        out += " &middot; Kindle Unlimited"
+        out += " &middot; " + ku
     return out
 
 
