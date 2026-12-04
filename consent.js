@@ -14,15 +14,18 @@
     bar.id = 'ma-consent';
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Cookie choice');
-    bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;' +
-      'background:#0a0d12;color:#e6e6ea;border:1px solid #927838;border-radius:6px;padding:14px 16px;' +
-      'font:400 15px/1.5 Inter,system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.55);' +
-      'display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px';
+    var wide = window.innerWidth >= 768;
+    bar.style.cssText = (wide
+        ? 'position:fixed;right:16px;bottom:16px;left:auto;z-index:9999;max-width:400px;'
+        : 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:520px;margin:0 auto;') +
+      'background:#0a0d12;color:#e6e6ea;border:1px solid #927838;border-radius:6px;padding:12px 14px;' +
+      'font:400 14px/1.45 Inter,system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.55);' +
+      'display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px';
     var text = document.createElement('span');
     text.style.cssText = 'flex:1 1 240px';
     text.innerHTML = 'Can I use Google Analytics cookies to count visits to this site? ' +
       '<a href="/privacy.html" style="color:#e0c478">Privacy &amp; cookies</a>';
-    var btnCss = 'font:600 14px/1 Inter,system-ui,sans-serif;padding:10px 16px;border-radius:4px;cursor:pointer;';
+    var btnCss = 'font:600 14px/1 Inter,system-ui,sans-serif;min-height:44px;padding:10px 16px;border-radius:4px;cursor:pointer;';
     var yes = document.createElement('button');
     yes.type = 'button';
     yes.textContent = 'Accept';
@@ -34,7 +37,7 @@
     function choose(v) { set(v); apply(v); bar.remove(); }
     yes.addEventListener('click', function () { choose('yes'); });
     no.addEventListener('click', function () { choose('no'); });
-    bar.appendChild(text); bar.appendChild(no); bar.appendChild(yes);
+    var actions = document.createElement('div'); actions.style.cssText = 'display:flex;gap:8px;flex-shrink:0'; actions.appendChild(no); actions.appendChild(yes); bar.appendChild(text); bar.appendChild(actions);
     document.body.appendChild(bar);
   }
   function init() {

@@ -4408,3 +4408,109 @@ footer, footer p, .footer-colophon { color: var(--c-text-soft); }
 .guide-table tbody th { font-weight: 600; }
 .guide-table a { color: var(--brass-bright); }
 .genre-section[id] { scroll-margin-top: 1.5rem; }
+
+
+/* =====================================================================
+   MOBILE HEADER, GUIDE READABILITY & TABLE POLISH (Dec 2026)
+   ===================================================================== */
+
+/* Tighten desktop hero top spacing so primary & secondary CTAs sit higher above the fold */
+.hero-editorial {
+    padding-top: var(--sp-5);
+    padding-bottom: var(--sp-5);
+}
+
+/* Mobile header: full-text promo line, tighter vertical footprint, 44px nav tap targets */
+@media (max-width: 880px) {
+    header {
+        margin-bottom: var(--sp-4);
+    }
+    header .header-award {
+        font-size: 0.6rem;
+        line-height: 1.35;
+        margin-top: 5px;
+    }
+    header .header-award-secondary {
+        margin-top: 1px;
+    }
+    header nav {
+        margin-top: 8px;
+        padding: 4px 0;
+        gap: 10px;
+    }
+    header nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 4px;
+    }
+}
+@media (max-width: 640px) {
+    .top-bar {
+        justify-content: center;
+        padding: 6px 12px !important;
+        margin-top: var(--sp-2);
+        margin-bottom: var(--sp-3);
+    }
+    .top-bar .social-links {
+        display: none;
+    }
+    .scrolling-text-container {
+        justify-content: center;
+        margin: 0;
+    }
+    .scrolling-text a {
+        font-size: 0.66rem !important;
+        letter-spacing: 0.08em;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        text-align: center;
+        line-height: 1.4;
+    }
+}
+
+/* Reading guides: left-aligned 65ch intro copy & 44px jump-link tap targets */
+.genre-hero .guide-first-pick {
+    max-width: 65ch;
+    text-align: left;
+    margin: 1rem auto 0;
+    line-height: 1.65;
+}
+.guide-jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.45rem 0.9rem;
+}
+
+/* Reading guide comparison tables: scroll-free 3-column phone view (Series, Closest in, Finished?) */
+@media (max-width: 680px) {
+    .guide-table {
+        min-width: 0;
+        width: 100%;
+        font-size: 0.88rem;
+    }
+    .guide-table th:nth-child(4), .guide-table td:nth-child(4),
+    .guide-table th:nth-child(5), .guide-table td:nth-child(5),
+    .guide-table th:nth-child(6), .guide-table td:nth-child(6) {
+        display: none;
+    }
+    .guide-table th, .guide-table td {
+        padding: 0.65rem 0.5rem;
+        overflow-wrap: break-word;
+    }
+    .guide-table tbody th a {
+        display: inline-block;
+        padding: 3px 0;
+    }
+}
+@media (max-width: 360px) {
+    .guide-table {
+        font-size: 0.82rem;
+    }
+    .guide-table th, .guide-table td {
+        padding: 0.55rem 0.35rem;
+        overflow-wrap: anywhere;
+    }
+}
