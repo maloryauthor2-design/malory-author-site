@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/essays/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
@@ -225,6 +225,12 @@
   <url>
     <loc>https://maloryauthor.com/essays/the-one-word-experiment.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+  </url>
+  <url>
+    <loc>https://maloryauthor.com/essays/the-soft-bigotry-of-low-expections.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
@@ -350,7 +356,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/reviews/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
