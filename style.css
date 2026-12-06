@@ -4514,3 +4514,51 @@ footer, footer p, .footer-colophon { color: var(--c-text-soft); }
         overflow-wrap: anywhere;
     }
 }
+
+
+/* =====================================================================
+   EDITORIAL POLISH PASS: VISIBILITY, GRID SYMMETRY & BUTTON HARMONY
+   ===================================================================== */
+
+/* 1. Never trap headings, essay titles or guide cards at opacity: 0 during scroll */
+.reveal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* 2. Balance the 4-stat hero bar edge-to-edge (was a 5-column grid with 4 items) */
+.hero-editorial-aside {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--sp-4) var(--sp-5);
+}
+@media (max-width: 880px) {
+    .hero-editorial-aside {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 3. Unify button geometry across hero, Coming Soon, Where to Start & Guides (4px editorial corners) */
+.guide-card .guide-btn,
+.guide-jump a,
+.buy-button {
+    border-radius: 4px;
+}
+
+/* 4. Consistent subtle tactile hover on essay cards and guide cards */
+.guide-card,
+.essay-pull-card {
+    transition: border-color 0.18s ease, transform 0.18s ease, background-color 0.18s ease;
+}
+.guide-card:hover,
+.essay-pull-card:hover {
+    border-color: var(--c-gold);
+}
+
+/* 5. Make sure essay card titles and section heads always have high-contrast warm bone color */
+.reviews-scroller-head h2,
+.essay-pull-card h3 {
+    color: var(--c-text-strong, #f2efe9);
+}
