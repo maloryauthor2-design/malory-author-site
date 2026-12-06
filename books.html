@@ -830,6 +830,8 @@ gtag('js',new Date());</script>
         .guide-card:nth-child(4) { border-top: 2px solid #D04848; }
         .guide-card:nth-child(5) { border-top: 2px solid #E0C478; }
         .guide-card:nth-child(6) { border-top: 2px solid #C9A85A; }
+        .guide-card:nth-child(7) { border-top: 2px solid #3DA672; }
+        .guide-card:nth-child(8) { border-top: 2px solid #C9A85A; }
 
         .guide-card:nth-child(1) .guide-icon { color: #3D7FB8; }
         .guide-card:nth-child(2) .guide-icon { color: #7A8B99; }
@@ -837,6 +839,8 @@ gtag('js',new Date());</script>
         .guide-card:nth-child(4) .guide-icon { color: #D04848; }
         .guide-card:nth-child(5) .guide-icon { color: #E0C478; }
         .guide-card:nth-child(6) .guide-icon { color: #C9A85A; }
+        .guide-card:nth-child(7) .guide-icon { color: #3DA672; }
+        .guide-card:nth-child(8) .guide-icon { color: #C9A85A; }
 
         .guide-card:nth-child(1):hover { border-color: #3D7FB8; box-shadow: 0 10px 30px rgba(61, 127, 184, 0.15); }
         .guide-card:nth-child(2):hover { border-color: #7A8B99; box-shadow: 0 10px 30px rgba(122, 139, 153, 0.15); }
@@ -844,6 +848,8 @@ gtag('js',new Date());</script>
         .guide-card:nth-child(4):hover { border-color: #D04848; box-shadow: 0 10px 30px rgba(208, 72, 72, 0.15); }
         .guide-card:nth-child(5):hover { border-color: #E0C478; box-shadow: 0 10px 30px rgba(224, 196, 120, 0.15); }
         .guide-card:nth-child(6):hover { border-color: #C9A85A; box-shadow: 0 10px 30px rgba(201, 168, 90, 0.15); }
+        .guide-card:nth-child(7):hover { border-color: #3DA672; box-shadow: 0 10px 30px rgba(61, 166, 114, 0.15); }
+        .guide-card:nth-child(8):hover { border-color: #C9A85A; box-shadow: 0 10px 30px rgba(201, 168, 90, 0.15); }
 
         .guide-card:nth-child(1) .guide-btn { color: #3D7FB8; border-color: #3D7FB8; }
         .guide-card:nth-child(1) .guide-btn:hover { background: rgba(61, 127, 184, 0.10); }
@@ -857,6 +863,10 @@ gtag('js',new Date());</script>
         .guide-card:nth-child(5) .guide-btn:hover { background: rgba(224, 196, 120, 0.10); }
         .guide-card:nth-child(6) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
         .guide-card:nth-child(6) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
+        .guide-card:nth-child(7) .guide-btn { color: #3DA672; border-color: #3DA672; }
+        .guide-card:nth-child(7) .guide-btn:hover { background: rgba(61, 166, 114, 0.10); }
+        .guide-card:nth-child(8) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
+        .guide-card:nth-child(8) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
 
         .guide-card .comp-if {
             font-size: 0.78rem;
@@ -950,7 +960,7 @@ gtag('js',new Date());</script>
 
     <header>
         <a href="/" class="logo-link" aria-label="Malory - Home">
-            <img src="malory-mark.svg" alt="Malory - Author of Sci-Fi, LitRPG, and Progression Fantasy" class="site-logo" width="180" height="180" fetchpriority="high" / loading="eager" decoding="async">
+            <img src="malory-mark.svg" alt="Malory - Author of Sci-Fi, LitRPG, and Progression Fantasy" class="site-logo" width="180" height="180" fetchpriority="high" loading="eager" decoding="async">
         </a>
         <div class="header-text">
             <p class="site-name">Malory</p>
@@ -997,7 +1007,7 @@ gtag('js',new Date());</script>
                     <h3>The Cultivator</h3>
                     <p>Level up with a snarky protagonist using arcane progression to dominate Dark Age Cornwall.</p>
                     <span class="comp-if"><i class="fas fa-heart" aria-hidden="true"></i> Love Cradle / Primal Hunter?</span>
-                    <a href="books-like-cradle.html">Books like Cradle</a>
+                    <a href="books-like-cradle.html" class="guide-comp-link">Books like Cradle →</a>
                     <a href="#merlin" data-target="merlin" class="guide-btn">Begin the Quest</a>
                 </div>
 
@@ -1030,8 +1040,16 @@ gtag('js',new Date());</script>
                     <h3>The Punisher</h3>
                     <p>Connor Keene came back from the dead with a job nobody wants. His System Sprite may be the least sane member of the team.</p>
                     <span class="comp-if">Fancy a buggy apocalypse?</span>
+                    <a href="books-like-dungeon-crawler-carl.html" class="guide-comp-link">Books like Dungeon Crawler Carl →</a>
                     <a href="#pts" data-target="pts" class="guide-btn">Start Punish the System</a>
-                    <a href="books-like-dungeon-crawler-carl.html">Books like Dungeon Crawler Carl</a>
+                </div>
+
+                <div class="guide-card">
+                    <i class="fas fa-map-signs guide-icon" aria-hidden="true"></i>
+                    <h3>Not Sure Where to Start?</h3>
+                    <p>Compare series side by side, or browse reading guides for books like Cradle, Dungeon Crawler Carl, and Red Rising.</p>
+                    <span class="comp-if">Want the full tour?</span>
+                    <a href="start-here.html" class="guide-btn">Open the Reading Guide</a>
                 </div>
             </div>
         </section>

@@ -246,7 +246,7 @@ gtag('js',new Date());</script>
 
     <header>
         <a href="/" class="logo-link" aria-label="Malory - Home">
-            <img src="malory-mark.svg" alt="Malory - Author of Sci-Fi, LitRPG, and Progression Fantasy" class="site-logo" width="180" height="180" fetchpriority="high" / loading="eager" decoding="async">
+            <img src="malory-mark.svg" alt="Malory - Author of Sci-Fi, LitRPG, and Progression Fantasy" class="site-logo" width="180" height="180" fetchpriority="high" loading="eager" decoding="async">
         </a>
         <div class="header-text">
             <p class="site-name">Malory</p>
@@ -365,6 +365,18 @@ gtag('js',new Date());</script>
                     <span class="comp-if">Fancy a buggy apocalypse?</span>
                     <a href="punish-the-system.html" class="guide-btn">Start Punish the System</a>
                 </div>
+
+                <div class="guide-card">
+                    <div class="cover-fan two" aria-hidden="true">
+                        <div class="sp sp-1"><img src="arcane-1-300w.webp" alt="" width="300" height="450" loading="lazy" decoding="async"></div>
+                        <div class="sp sp-2"><img src="welcome-cover-300w.webp" alt="" width="300" height="450" loading="lazy" decoding="async"></div>
+                    </div>
+                    <p class="series-count">Free Short Story &middot; Email</p>
+                    <h3>Not Sure? Try Free</h3>
+                    <p>Start with <em>Crude</em>, a standalone monster-hunter short story. Ten minutes, one email, zero commitment.</p>
+                    <span class="comp-if">Want a taste first?</span>
+                    <a href="/#newsletter" class="guide-btn">Get Crude Free</a>
+                </div>
             </div>
         </section>
 
@@ -416,6 +428,8 @@ gtag('js',new Date());</script>
             .guide-card:nth-child(4) { border-top-color: #D04848; }
             .guide-card:nth-child(5) { border-top-color: #E0C478; }
             .guide-card:nth-child(6) { border-top-color: #C9A85A; }
+            .guide-card:nth-child(7) { border-top-color: #3DA672; }
+            .guide-card:nth-child(8) { border-top-color: #C9A85A; }
             .guide-card:nth-child(1) .guide-btn { color: #3D7FB8; border-color: #3D7FB8; }
             .guide-card:nth-child(1) .guide-btn:hover { background: rgba(61, 127, 184, 0.10); }
             .guide-card:nth-child(2) .guide-btn { color: #7A8B99; border-color: #7A8B99; }
@@ -428,6 +442,10 @@ gtag('js',new Date());</script>
             .guide-card:nth-child(5) .guide-btn:hover { background: rgba(224, 196, 120, 0.10); }
             .guide-card:nth-child(6) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
             .guide-card:nth-child(6) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
+            .guide-card:nth-child(7) .guide-btn { color: #3DA672; border-color: #3DA672; }
+            .guide-card:nth-child(7) .guide-btn:hover { background: rgba(61, 166, 114, 0.10); }
+            .guide-card:nth-child(8) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
+            .guide-card:nth-child(8) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
 
             .visually-hidden {
                 position: absolute;
@@ -491,11 +509,14 @@ gtag('js',new Date());</script>
                 margin: 0 auto;
             }
 
-            @media (max-width: 480px) {
+            @media (max-width: 540px) {
                 .native-subscribe-form {
                     flex-direction: column;
                 }
-                .native-subscribe-form input[type="email"],
+                .native-subscribe-form input[type="email"] {
+                    flex: 0 0 auto;
+                    width: 100%;
+                }
                 .native-subscribe-form button {
                     width: 100%;
                 }
