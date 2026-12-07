@@ -342,4 +342,68 @@
         });
     })();
 
+    /* =========================================
+       8. COLLAPSIBLE MOBILE NAVIGATION
+       ========================================= */
+    (function () {
+        function initMobileNav() {
+            const header = document.querySelector('header');
+            if (!header) return;
+            const nav = header.querySelector('nav');
+            if (!nav || header.querySelector('.nav-toggle')) return;
+
+            if (!nav.id) nav.id = 'site-primary-nav';
+            header.classList.add('has-mobile-nav');
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'nav-toggle';
+            btn.setAttribute('aria-label', 'Open menu');
+            btn.setAttribute('aria-expanded', 'false');
+            btn.setAttribute('aria-controls', nav.id);
+            btn.textContent = '☰';
+
+            const logo = header.querySelector('.logo-link');
+            if (logo && logo.nextSibling) {
+                header.insertBefore(btn, logo.nextSibling);
+            } else {
+                header.appendChild(btn);
+            }
+
+            function setOpen(open) {
+                header.classList.toggle('nav-open', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+                btn.textContent = open ? '✕' : '☰';
+            }
+
+            btn.addEventListener('click', () => {
+                setOpen(!header.classList.contains('nav-open'));
+            });
+
+            nav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => setOpen(false));
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && header.classList.contains('nav-open')) {
+                    setOpen(false);
+                    btn.focus();
+                }
+            });
+
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 680 && header.classList.contains('nav-open')) {
+                    setOpen(false);
+                }
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initMobileNav);
+        } else {
+            initMobileNav();
+        }
+    })();
+
 })();
