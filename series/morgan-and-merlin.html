@@ -134,7 +134,7 @@ gtag('js',new Date());</script>
       "@type": "VideoObject",
       "name": "Malory on Morgan and Merlin's Excellent Adventures",
       "description": "Malory on Morgan and Merlin's Excellent Adventures. Malory interviewed on The Progression Fantasy Podcast.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/pZxMz2KGR00/hqdefault.jpg",
+      "thumbnailUrl": "https://maloryauthor.com/video-thumbs/pZxMz2KGR00-960.webp",
       "uploadDate": "2026-03-09",
       "embedUrl": "https://www.youtube-nocookie.com/embed/pZxMz2KGR00",
       "url": "https://www.youtube.com/watch?v=pZxMz2KGR00",
@@ -147,7 +147,7 @@ gtag('js',new Date());</script>
       "@type": "VideoObject",
       "name": "Morgan and Merlin's Excellent Adventures by Malory",
       "description": "Morgan and Merlin's Excellent Adventures by Malory. Malory interviewed on The Blasters and Blades Podcast.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/mrwc6zlRyLY/hqdefault.jpg",
+      "thumbnailUrl": "https://maloryauthor.com/video-thumbs/mrwc6zlRyLY-960.webp",
       "uploadDate": "2026-05-26",
       "embedUrl": "https://www.youtube-nocookie.com/embed/mrwc6zlRyLY",
       "url": "https://www.youtube.com/watch?v=mrwc6zlRyLY",
@@ -180,6 +180,13 @@ gtag('js',new Date());</script>
         .vid-frame .vid-play { position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; background: rgba(13,16,21,0.82); border: 2px solid var(--color-gold); display: flex; align-items: center; justify-content: center; color: var(--color-gold); font-size: 1.2rem; }
         .vid-frame:hover .vid-play, .vid-frame:focus-visible .vid-play { background: var(--color-gold); color: #0d1015; }
         .vid-frame:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+        .vid-frame img { transition: transform 0.45s ease, filter 0.3s ease; }
+        .vid-frame:hover img, .vid-frame:focus-visible img { transform: scale(1.045); filter: brightness(1.08); }
+        .vid-frame::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to top, rgba(13,16,21,0.5), rgba(13,16,21,0) 45%); }
+        .vid-frame .vid-play { z-index: 2; box-shadow: 0 0 0 6px rgba(201,168,90,0.18), 0 8px 24px rgba(0,0,0,0.55); transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease; }
+        .vid-frame:hover .vid-play, .vid-frame:focus-visible .vid-play { transform: scale(1.1); }
+        div.vid-frame::after { display: none; }
+        @media (prefers-reduced-motion: reduce) { .vid-frame img, .vid-frame .vid-play { transition: none; } .vid-frame:hover img, .vid-frame:hover .vid-play { transform: none; } }
         .vid-more { margin-top: 18px; font-size: 0.95rem; }
     </style>
 </head>
@@ -278,7 +285,7 @@ gtag('js',new Date());</script>
             <ul class="vid-grid">
                 <li class="vid-card">
                     <button type="button" class="vid-frame" data-yt="pZxMz2KGR00" aria-label="Play video: Malory on Morgan and Merlin&#39;s Excellent Adventures">
-                        <img src="https://i.ytimg.com/vi/pZxMz2KGR00/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                        <img src="../video-thumbs/pZxMz2KGR00-960.webp" srcset="../video-thumbs/pZxMz2KGR00-480.webp 480w, ../video-thumbs/pZxMz2KGR00-960.webp 960w" sizes="(max-width: 700px) 92vw, 480px" alt="" loading="lazy" decoding="async" width="960" height="540">
                         <span class="vid-play" aria-hidden="true"><i class="fas fa-play"></i></span>
                     </button>
                     <h3>Malory on Morgan and Merlin&rsquo;s Excellent Adventures</h3>
@@ -286,7 +293,7 @@ gtag('js',new Date());</script>
                 </li>
                 <li class="vid-card">
                     <button type="button" class="vid-frame" data-yt="mrwc6zlRyLY" aria-label="Play video: Morgan and Merlin&#39;s Excellent Adventures by Malory">
-                        <img src="https://i.ytimg.com/vi/mrwc6zlRyLY/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                        <img src="../video-thumbs/mrwc6zlRyLY-960.webp" srcset="../video-thumbs/mrwc6zlRyLY-480.webp 480w, ../video-thumbs/mrwc6zlRyLY-960.webp 960w" sizes="(max-width: 700px) 92vw, 480px" alt="" loading="lazy" decoding="async" width="960" height="540">
                         <span class="vid-play" aria-hidden="true"><i class="fas fa-play"></i></span>
                     </button>
                     <h3>Morgan and Merlin&rsquo;s Excellent Adventures by Malory</h3>
