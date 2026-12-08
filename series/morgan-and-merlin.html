@@ -126,6 +126,40 @@ gtag('js',new Date());</script>
 }
     </script>
 
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "name": "Malory on Morgan and Merlin's Excellent Adventures",
+      "description": "Malory on Morgan and Merlin's Excellent Adventures. Malory interviewed on The Progression Fantasy Podcast.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pZxMz2KGR00/hqdefault.jpg",
+      "uploadDate": "2026-03-09",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/pZxMz2KGR00",
+      "url": "https://www.youtube.com/watch?v=pZxMz2KGR00",
+      "about": {
+        "@type": "BookSeries",
+        "name": "Morgan and Merlin's Excellent Adventures"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Morgan and Merlin's Excellent Adventures by Malory",
+      "description": "Morgan and Merlin's Excellent Adventures by Malory. Malory interviewed on The Blasters and Blades Podcast.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mrwc6zlRyLY/hqdefault.jpg",
+      "uploadDate": "2026-05-26",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/mrwc6zlRyLY",
+      "url": "https://www.youtube.com/watch?v=mrwc6zlRyLY",
+      "about": {
+        "@type": "BookSeries",
+        "name": "Morgan and Merlin's Excellent Adventures"
+      }
+    }
+  ]
+}
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Inter:wght@400;500;600;700&display=swap">
@@ -137,6 +171,17 @@ gtag('js',new Date());</script>
 
     <link rel="stylesheet" href="../style.css">
 
+    <style>
+        .vid-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; list-style: none; margin: 0; padding: 0; }
+        .vid-card h3 { font-family: var(--font-display); font-size: 1rem; line-height: 1.35; color: var(--color-text-bright); margin: 10px 0 4px; }
+        .vid-card .source-meta { display: block; color: var(--color-text-muted); font-size: 0.85rem; }
+        .vid-frame { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid var(--color-border); border-radius: 4px; overflow: hidden; background: #000; cursor: pointer; }
+        .vid-frame img, .vid-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; margin: 0; max-width: none; }
+        .vid-frame .vid-play { position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; background: rgba(13,16,21,0.82); border: 2px solid var(--color-gold); display: flex; align-items: center; justify-content: center; color: var(--color-gold); font-size: 1.2rem; }
+        .vid-frame:hover .vid-play, .vid-frame:focus-visible .vid-play { background: var(--color-gold); color: #0d1015; }
+        .vid-frame:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+        .vid-more { margin-top: 18px; font-size: 0.95rem; }
+    </style>
 </head>
 <body style="--series-color: #5B3A7A;">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -228,6 +273,29 @@ gtag('js',new Date());</script>
             </div>
         </section>
 
+        <section class="container" style="margin-top: 56px;" aria-label="Interviews about the series">
+            <h2 style="text-align: center;">Watch: Interviews About the Series</h2>
+            <ul class="vid-grid">
+                <li class="vid-card">
+                    <button type="button" class="vid-frame" data-yt="pZxMz2KGR00" aria-label="Play video: Malory on Morgan and Merlin&#39;s Excellent Adventures">
+                        <img src="https://i.ytimg.com/vi/pZxMz2KGR00/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                        <span class="vid-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                    </button>
+                    <h3>Malory on Morgan and Merlin&rsquo;s Excellent Adventures</h3>
+                    <span class="source-meta">The Progression Fantasy Podcast · 9 March 2026</span>
+                </li>
+                <li class="vid-card">
+                    <button type="button" class="vid-frame" data-yt="mrwc6zlRyLY" aria-label="Play video: Morgan and Merlin&#39;s Excellent Adventures by Malory">
+                        <img src="https://i.ytimg.com/vi/mrwc6zlRyLY/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                        <span class="vid-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                    </button>
+                    <h3>Morgan and Merlin&rsquo;s Excellent Adventures by Malory</h3>
+                    <span class="source-meta">The Blasters and Blades Podcast · Episode 744 · 26 May 2026</span>
+                </li>
+            </ul>
+            <p class="vid-more" style="text-align: center;">More on the <a href="../interviews.html">interviews page</a>.</p>
+        </section>
+
         <section class="hero-lead-magnet" style="margin-top: 56px; min-height: 320px;" aria-label="Newsletter sign-up">
             <div class="hero-inner">
                 <div class="hero-content-box" style="margin: 0 auto; text-align: center; max-width: 540px;">
@@ -285,6 +353,22 @@ gtag('js',new Date());</script>
         rotateTicker();
         ticker.closest('.scrolling-text-container').addEventListener('mouseenter', () => clearInterval(tickerInterval));
         ticker.closest('.scrolling-text-container').addEventListener('mouseleave', rotateTicker);
+    </script>
+    <script>
+        document.querySelectorAll('.vid-frame').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var f = document.createElement('iframe');
+                f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
+                f.title = b.getAttribute('aria-label').replace('Play video: ', '');
+                f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                f.allowFullscreen = true;
+                var w = document.createElement('div');
+                w.className = 'vid-frame';
+                w.style.cursor = 'default';
+                w.appendChild(f);
+                b.replaceWith(w);
+            });
+        });
     </script>
     <script src="../animations.js" defer></script>
 </body>
