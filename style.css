@@ -3530,3 +3530,23 @@ main > section.guide-section {
     border-bottom: none;
   }
 }
+
+/* --- Mobile book pages: buy buttons above the fold, no ticker jump (12 Dec 2026) ---
+   The promo ticker rotates between one-line and two-line messages, which pushed the
+   whole page down every five seconds. Reserve two lines for it. On book pages the
+   cover is smaller and the buy buttons sit straight under the byline. */
+@media (max-width: 720px) {
+ .scrolling-text-container { min-height: 2.9em; align-items: center; }
+ .scrolling-text a { white-space: normal; overflow: visible; }
+ main .book-page-hero { gap: 16px; margin-top: 16px; }
+ main .book-page-hero .cover-col { max-width: 150px; }
+ main .book-page-hero .info-col { display: flex; flex-direction: column; padding-top: 0; }
+ main .book-page-hero .info-col > * { order: 3; }
+ main .book-page-hero .info-col > .jake-lockup { display: none; }
+ main .book-page-hero .info-col > .series-anchor-rule,
+ main .book-page-hero .info-col > .series-eyebrow,
+ main .book-page-hero .info-col > h1,
+ main .book-page-hero .info-col > .byline { order: 0; }
+ main .book-page-hero .info-col > .buy-group { order: 1; margin: 6px 0 10px; }
+ main .book-page-hero .info-col > .ku-line { order: 2; margin-bottom: 14px; }
+}
