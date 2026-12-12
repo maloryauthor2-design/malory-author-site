@@ -18,7 +18,7 @@ html = (root / "index.html").read_text(encoding="utf-8")
 
 buttons = "\n".join(
     f'                        <a href="{data_b["url"]}" class="buy-button {data_b["class"]}" '
-    f'target="_blank" rel="noopener noreferrer"><i class="{data_b["icon"]}" aria-hidden="true"></i> {data_b["label"]}</a>'
+    f'target="_blank" rel="sponsored noopener noreferrer"><i class="{data_b["icon"]}" aria-hidden="true"></i> {data_b["label"]}</a>'
     for data_b in data["buttons"]
 )
 audio = ""
