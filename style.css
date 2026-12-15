@@ -1852,7 +1852,7 @@ main > section > h2.editorial,
 .hero-editorial-grid {
  display: grid;
  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
- gap: var(--sp-8);
+ gap: var(--sp-6);
  align-items: center;
  max-width: 1100px;
  margin: 0 auto;
@@ -2002,8 +2002,8 @@ main > section > h2.editorial,
 }
 .hero-editorial-aside {
  grid-column: 1 / -1;
- margin-top: var(--sp-8);
- padding-top: var(--sp-5);
+ margin-top: var(--sp-4);
+ padding-top: var(--sp-4);
  border-top: 1px solid var(--rule);
  display: flex;
  justify-content: space-between;
@@ -2795,7 +2795,7 @@ footer p {
  height: auto;
  max-width: 100%;
  object-fit: contain;
- filter: grayscale(0.65) brightness(0.95) opacity(0.55);
+ filter: grayscale(0.35) brightness(1.02) opacity(0.84);
  transition: filter 0.3s var(--ease-out), opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
  display: block;
 }
@@ -3301,7 +3301,7 @@ footer, footer p, .footer-colophon { color: var(--c-text-soft); }
 .genre-section[id] { scroll-margin-top: 1.5rem; }
 .hero-editorial {
  padding-top: var(--sp-5);
- padding-bottom: var(--sp-5);
+ padding-bottom: var(--sp-4);
 }
 @media (max-width: 880px) {
  header {
@@ -3462,6 +3462,60 @@ main > section.guide-section {
 .guide-card .guide-comp-link:focus-visible {
   color: var(--brass-bright, #e0c478);
   text-decoration-color: currentColor;
+}
+.guide-card-flagship {
+  border-color: rgba(61, 127, 184, 0.48);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(61, 127, 184, 0.25);
+}
+.guide-card-free {
+  border-top-color: #A83A3A !important;
+  background: linear-gradient(180deg, rgba(168, 58, 58, 0.10), rgba(26, 30, 36, 0.78));
+}
+.mid-lead-strip {
+  max-width: 1100px;
+  margin: var(--sp-6) auto 0;
+  padding: 0 var(--sp-5);
+}
+.mid-lead-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 20px 26px;
+  background: linear-gradient(135deg, rgba(26, 30, 36, 0.92), rgba(168, 58, 58, 0.10));
+  border: 1px solid rgba(201, 168, 90, 0.32);
+  border-left: 3px solid #A83A3A;
+  border-radius: var(--radius-md);
+}
+.mid-lead-copy {
+  flex: 1 1 300px;
+  text-align: left;
+}
+.mid-lead-eyebrow {
+  display: block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-gold, #c9a85a);
+  margin-bottom: 4px;
+}
+.mid-lead-copy p {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+@media (max-width: 640px) {
+  .mid-lead-inner {
+    padding: 18px 18px;
+  }
+  .mid-lead-inner .buy-button {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
 }
 
 /* Collapsible mobile navigation (progressive enhancement via animations.js) */

@@ -537,7 +537,7 @@ gtag('js',new Date());</script>
             <p style="color: #888; font-size: 1.05rem; margin-bottom: 30px; text-align: center;">Each series stands alone. Pick your path based on what you already love.</p>
 
             <div class="guide-grid">
-                <div class="guide-card">
+                <div class="guide-card guide-card-flagship">
                     <div class="cover-fan">
                         <div class="sp sp-1"><picture><source srcset="arcane-1-300w.webp 300w, arcane-1-500w.webp 500w" sizes="(max-width: 768px) 30vw, 100px" type="image/webp"><img src="arcane-1.jpg" alt="Arcane Galaxy: Chaos Protocols" width="500" height="750" loading="lazy" decoding="async"></picture></div>
                         <div class="sp sp-2"><picture><source srcset="arcane-2-300w.webp 300w, arcane-2-500w.webp 500w" sizes="(max-width: 768px) 30vw, 100px" type="image/webp"><img src="arcane-2.jpg" alt="Arcane Galaxy: Swashbuckler" width="500" height="750" loading="lazy" decoding="async"></picture></div>
@@ -627,7 +627,7 @@ gtag('js',new Date());</script>
                     <a href="books.html#pts" class="guide-btn">Start Punish the System</a>
                 </div>
 
-                <div class="guide-card">
+                <div class="guide-card guide-card-free">
                     <div class="cover-fan two" aria-hidden="true">
                         <div class="sp sp-1"><img src="arcane-1-300w.webp" alt="" width="300" height="450" loading="lazy" decoding="async"></div>
                         <div class="sp sp-2"><img src="welcome-cover-300w.webp" alt="" width="300" height="450" loading="lazy" decoding="async"></div>
@@ -641,6 +641,16 @@ gtag('js',new Date());</script>
             </div>
         </section>
 
+
+        <section class="mid-lead-strip" aria-label="Free short story offer">
+            <div class="mid-lead-inner">
+                <div class="mid-lead-copy">
+                    <span class="mid-lead-eyebrow">Free Short Story</span>
+                    <p>Not ready to pick a series yet? Get <em>Crude</em> by email, a standalone monster-hunter story you can read in half an hour.</p>
+                </div>
+                <a href="#newsletter" class="buy-button btn-amazon"><i class="fas fa-envelope-open-text" aria-hidden="true"></i> Email me Crude</a>
+            </div>
+        </section>
 
         <section class="reviews-scroller" aria-label="Reader reviews from across the catalogue">
             <div class="reviews-scroller-head">
@@ -820,22 +830,22 @@ gtag('js',new Date());</script>
             <h3 class="publisher-heading">Published &amp; Produced In Partnership With</h3>
             <div class="publisher-logos publisher-logos-row">
                 <a href="https://aethonbooks.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="Aethon Books">
-                    <img src="pub-logo-aethon.png" alt="Aethon Books" class="pub-logo pub-logo-wide" loading="lazy" width="300" height="86">
+                    <picture><source srcset="pub-logo-aethon.webp" type="image/webp"><img src="pub-logo-aethon.png" alt="Aethon Books" class="pub-logo pub-logo-wide" loading="eager" width="300" height="86"></picture>
                 </a>
                 <a href="https://www.legionpublishers.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="Legion Publishers">
-                    <picture><source srcset="pub-logo-legion.webp" type="image/webp"><img src="pub-logo-legion.png" alt="Legion Publishers" class="pub-logo pub-logo-square" loading="lazy" width="300" height="300"></picture>
+                    <picture><source srcset="pub-logo-legion.webp" type="image/webp"><img src="pub-logo-legion.png" alt="Legion Publishers" class="pub-logo pub-logo-square" loading="eager" width="300" height="300"></picture>
                 </a>
                 <a href="https://soundbooththeater.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="Soundbooth Theater">
-                    <img src="pub-logo-soundbooth.svg" alt="Soundbooth Theater" class="pub-logo pub-logo-wide" loading="lazy" width="310" height="95">
+                    <img src="pub-logo-soundbooth.svg" alt="Soundbooth Theater" class="pub-logo pub-logo-wide" loading="eager" width="310" height="95">
                 </a>
                 <a href="https://raconteurpress.substack.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="Raconteur Press">
-                    <img src="pub-logo-raconteur.svg" alt="Raconteur Press" class="pub-logo pub-logo-square" loading="lazy" width="574" height="478">
+                    <img src="pub-logo-raconteur.svg" alt="Raconteur Press" class="pub-logo pub-logo-square" loading="eager" width="574" height="478">
                 </a>
                 <a href="https://royalguardpublishing.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="Royal Guard Publishing">
-                    <picture><source srcset="pub-logo-royal-guard.webp" type="image/webp"><img src="pub-logo-royal-guard.png" alt="Royal Guard Publishing" class="pub-logo pub-logo-square" loading="lazy" width="300" height="297"></picture>
+                    <picture><source srcset="pub-logo-royal-guard.webp" type="image/webp"><img src="pub-logo-royal-guard.png" alt="Royal Guard Publishing" class="pub-logo pub-logo-square" loading="eager" width="300" height="297"></picture>
                 </a>
                 <a href="https://litrpgforge.com/" target="_blank" rel="noopener noreferrer" class="pub-logo-link" aria-label="LitForge">
-                    <picture><source srcset="pub-logo-litforge.webp" type="image/webp"><img src="pub-logo-litforge.png" alt="LitForge" class="pub-logo pub-logo-square" loading="lazy" width="500" height="500"></picture>
+                    <picture><source srcset="pub-logo-litforge.webp" type="image/webp"><img src="pub-logo-litforge.png" alt="LitForge" class="pub-logo pub-logo-square" loading="eager" width="500" height="500"></picture>
                 </a>
             </div>
         </section>
@@ -1053,7 +1063,7 @@ gtag('js',new Date());</script>
                     ticker.href = messages[currentIndex].url;
                     ticker.target = messages[currentIndex].target;
                     ticker.style.opacity = 1;
-                }, 500);
+                }, 150);
             }, 5000);
         }
         rotateTicker();

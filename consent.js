@@ -16,7 +16,7 @@
     bar.setAttribute('aria-label', 'Cookie choice');
     var wide = window.innerWidth >= 768;
     bar.style.cssText = (wide
-        ? 'position:fixed;right:14px;bottom:14px;left:auto;z-index:9999;max-width:340px;'
+        ? 'position:fixed;left:14px;bottom:14px;right:auto;z-index:9999;max-width:340px;'
         : 'position:fixed;left:10px;right:10px;bottom:10px;z-index:9999;max-width:480px;margin:0 auto;') +
       'background:rgba(10,13,18,0.96);color:#e6e6ea;border:1px solid #927838;border-radius:6px;padding:9px 12px;' +
       'font:400 13px/1.4 Inter,system-ui,sans-serif;box-shadow:0 8px 26px rgba(0,0,0,.55);' +
