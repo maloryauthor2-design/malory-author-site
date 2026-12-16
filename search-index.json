@@ -6,6 +6,12 @@
   "type": "Page"
  },
  {
+  "title": "Adventure Books for Boys Aged 8–14 Who Hate Reading",
+  "desc": "Evidence-led guide to adventure books for boys aged 8–14 who dislike reading: Alex Rider, Ranger's Apprentice, The Machine Gunners, Percy Jackson, Holes, CHERUB, and Valor Books (Raconteur Press) titles Storm-Dragon, Fossil Force, A Boy Against the Boxers and Boy's Own Adventures.",
+  "url": "books-for-reluctant-boy-readers.html",
+  "type": "Book"
+ },
+ {
   "title": "Books Like Cradle: 18 Series to Read Next",
   "desc": "Finished Cradle? Start with Iron Prince, Mage Errant or Mark of the Fool. 18 series compared: first book, books out, finished or not, and Travis Baldree audio.",
   "url": "books-like-cradle.html",
@@ -21,6 +27,12 @@
   "title": "18 Books Like Dungeon Crawler Carl (DCC)",
   "desc": "Caught up on DCC? Start with The Mayor of Noobtown, He Who Fights with Monsters or The Primal Hunter. 18 series compared, with what's finished and on audio.",
   "url": "books-like-dungeon-crawler-carl.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Books Like He Who Fights with Monsters: 11 Series to Read Next",
+  "desc": "Caught up on He Who Fights with Monsters Book 13? Eleven LitRPG and progression fantasy reads matching Jason Asano's irreverent backtalk, banter and cosmic escalation.",
+  "url": "books-like-he-who-fights-with-monsters.html",
   "type": "Reader guide"
  },
  {
@@ -57,6 +69,12 @@
   "title": "Military LitRPG Books: Combat Series and Where to Start",
   "desc": "Compare Psyker Marine, Iron Blooded and Limitless Lands by first book, military role and how the System changes combat, plus adjacent military sci-fi.",
   "url": "combat-litrpg.html",
+  "type": "Reader guide"
+ },
+ {
+  "title": "Best Completed LitRPG & Progression Fantasy Series (Zero Cliffhangers)",
+  "desc": "Tired of stalled serials? Ten completed LitRPG and progression fantasy series with proper endings, including Cradle, System Apocalypse, Mother of Learning, Limitless Lands, Psyker Marine and Morgan & Merlin.",
+  "url": "completed-litrpg-series.html",
   "type": "Reader guide"
  },
  {
