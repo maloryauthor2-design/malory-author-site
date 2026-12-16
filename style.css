@@ -3604,3 +3604,37 @@ main > section.guide-section {
  main .book-page-hero .info-col > .buy-group { order: 1; margin: 6px 0 10px; }
  main .book-page-hero .info-col > .ku-line { order: 2; margin-bottom: 14px; }
 }
+
+.footer-guides {
+ max-width: 960px;
+ margin: 0 auto var(--sp-5, 24px);
+ padding-bottom: var(--sp-4, 18px);
+ border-bottom: 1px solid var(--rule-soft, rgba(255, 255, 255, 0.08));
+ text-align: center;
+}
+.footer-guides-label {
+ display: block;
+ font-family: var(--font-mono);
+ font-size: 0.68rem;
+ letter-spacing: 0.18em;
+ text-transform: uppercase;
+ color: var(--text-faint, #7a766e);
+ margin-bottom: 10px;
+}
+.footer-guides-links {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 6px 18px;
+}
+.footer-guides-links a {
+ font-family: var(--font-serif-body, Georgia, serif);
+ font-size: 0.85rem;
+ color: var(--text-quiet, #a7a39a);
+ text-decoration: none;
+ transition: color var(--transition-default, 0.2s ease);
+}
+.footer-guides-links a:hover {
+ color: var(--color-gold, #c9a66b);
+}
+
