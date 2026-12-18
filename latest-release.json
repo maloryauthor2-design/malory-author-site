@@ -1,17 +1,17 @@
 {
-  "heading": "Coming Soon",
+  "heading": "Out Now",
   "title": "Arcane Galaxy: Disavowed",
   "page": "disavowed.html",
   "cover": "arcane-3",
   "cover_width": 500,
   "alt": "Disavowed - Arcane Galaxy Book 3 by Jake Malory and Troy Osgood",
-  "description": "Andrew Rivers and his crew return on 16 December 2026 in the third book of Aethon's space western LitRPG series, written as Jake Malory with Troy Osgood.",
+  "description": "Andrew Rivers and his crew are back in Book 3 of Aethon's space western LitRPG series, written as Jake Malory with Troy Osgood. Out now on Kindle and Kindle Unlimited.",
   "buttons": [
     {
       "url": "https://links.maloryauthor.com/disavowed",
       "class": "btn-amazon",
       "icon": "fas fa-book",
-      "label": "Pre-order Disavowed · 16 December"
+      "label": "Read Disavowed on Kindle"
     },
     {
       "url": "https://links.maloryauthor.com/chaos-protocols",
