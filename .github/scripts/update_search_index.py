@@ -17,9 +17,9 @@ def page_type(path):
         return "Essay"
     if path.startswith("series/"):
         return "Series"
-    if path in ("index.html", "about.html", "press.html", "books.html", "start-here.html"):
+    if path in ("index.html", "about.html", "press.html", "books.html", "guides.html", "start-here.html"):
         return "Page"
-    if "litrpg" in path or "books-like" in path or "cultivation" in path:
+    if "litrpg" in path or "books-like" in path or "cultivation" in path or "reluctant" in path:
         return "Reader guide"
     return "Book"
 

@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/books.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/disavowed.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -271,6 +271,11 @@
     <priority>0.60</priority>
   </url>
   <url>
+    <loc>https://maloryauthor.com/guides.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://maloryauthor.com/hardboiled-litrpg.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -278,7 +283,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
   </url>
@@ -386,7 +391,7 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/series/arcane-galaxy.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -428,13 +433,13 @@
   </url>
   <url>
     <loc>https://maloryauthor.com/start-here.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://maloryauthor.com/swashbuckler.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>

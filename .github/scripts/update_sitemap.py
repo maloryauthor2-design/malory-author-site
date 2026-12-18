@@ -11,8 +11,8 @@ import subprocess
 root = pathlib.Path(__file__).resolve().parents[2]
 BASE = "https://maloryauthor.com/"
 
-PRIORITY = {"": "1.00", "books.html": "0.90"}
-CHANGEFREQ = {"": "daily", "books.html": "weekly"}
+PRIORITY = {"": "1.00", "books.html": "0.90", "guides.html": "0.90"}
+CHANGEFREQ = {"": "daily", "books.html": "weekly", "guides.html": "weekly"}
 
 
 def url_for(path):
