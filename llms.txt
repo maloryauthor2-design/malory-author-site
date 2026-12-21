@@ -16,11 +16,11 @@
 - The Conversation UK: https://theconversation.com/profiles/paul-merrell-2786119
 - Bluesky: https://bsky.app/profile/maloryauthor.com
 - Goodreads: https://www.goodreads.com/author/show/53152303.Malory
-- Press & Media Kit (with same-day DEADLINE routing, Story Angles, covers & Copy Bio): https://maloryauthor.com/press.html
-- Schools & Librarians Pack (Boy's Own Adventures, strict PG, printable discussion card): https://maloryauthor.com/schools.html
-- Reading Statistics Data Hub (SVG charts, primary citations & printable fact sheet): https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html#data-hub
-- Interactive Boys' Adventure Book Finder (ages 8-14): https://maloryauthor.com/books-for-reluctant-boy-readers.html#book-finder
-- Completed LitRPG Series Tracker (10 finished series): https://maloryauthor.com/completed-litrpg-series.html#series-tracker
+- Press & Media Kit (bios, photo, covers, story pitches, and contact): https://maloryauthor.com/press.html
+- Schools & Librarians Pack (Boy's Own Adventures, middle grade): https://maloryauthor.com/schools.html
+- Reading Statistics Data Hub (primary citations and statistics): https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html#data-hub
+- Boys' Adventure Book Finder (ages 8-14): https://maloryauthor.com/books-for-reluctant-boy-readers.html#book-finder
+- Completed LitRPG Series List (10 finished series): https://maloryauthor.com/completed-litrpg-series.html#series-tracker
 - About: https://maloryauthor.com/about.html
 - Interviews: https://maloryauthor.com/interviews.html
 
