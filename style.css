@@ -3766,3 +3766,7 @@ input, textarea {
 .lead-form {
   margin-bottom: 16px;
 }
+.book-page-hero .info-col .meta-pills .pill,
+.meta-pills .pill {
+  font-size: max(0.75rem, 12px);
+}
