@@ -6,8 +6,14 @@
   "type": "Page"
  },
  {
-  "title": "Adventure Books for Boys Aged 8–14 Who Hate Reading",
-  "desc": "Evidence-led guide to adventure books for boys aged 8–14 who dislike reading: Alex Rider, Ranger's Apprentice, The Machine Gunners, Percy Jackson, Holes, CHERUB, and Valor Books (Raconteur Press) titles Storm-Dragon, Fossil Force, A Boy Against the Boxers and Boy's Own Adventures.",
+  "title": "Arcane Galaxy Series",
+  "desc": "",
+  "url": "arcane-galaxy.html",
+  "type": "Book"
+ },
+ {
+  "title": "Adventure Books for Boys Aged 8–14",
+  "desc": "Evidence-led guide to adventure books for boys aged 8 to 14, covering Alex Rider, Percy Jackson, Holes, CHERUB, Valor Books, and Boy's Own Adventures.",
   "url": "books-for-reluctant-boy-readers.html",
   "type": "Reader guide"
  },
@@ -30,8 +36,8 @@
   "type": "Reader guide"
  },
  {
-  "title": "Books Like He Who Fights with Monsters: 11 Series to Read Next",
-  "desc": "Caught up on He Who Fights with Monsters Book 13? Eleven LitRPG and progression fantasy reads matching Jason Asano's irreverent backtalk, banter and cosmic escalation.",
+  "title": "11 Books Like He Who Fights with Monsters",
+  "desc": "Caught up on He Who Fights with Monsters Book 13? Eleven LitRPG and progression fantasy series matching its humour, banter, and cosmic stakes.",
   "url": "books-like-he-who-fights-with-monsters.html",
   "type": "Reader guide"
  },
@@ -72,8 +78,8 @@
   "type": "Reader guide"
  },
  {
-  "title": "Best Completed LitRPG & Progression Fantasy Series (Zero Cliffhangers)",
-  "desc": "Tired of stalled serials? Ten completed LitRPG and progression fantasy series with proper endings, including Cradle, System Apocalypse, Mother of Learning, Limitless Lands, Psyker Marine and Morgan & Merlin.",
+  "title": "Best Completed LitRPG Series (No Cliffhangers)",
+  "desc": "Ten completed LitRPG and progression fantasy series with proper endings, including Cradle, System Apocalypse, Mother of Learning, and Psyker Marine.",
   "url": "completed-litrpg-series.html",
   "type": "Reader guide"
  },
@@ -115,7 +121,7 @@
  },
  {
   "title": "“Assured and Believable”",
-  "desc": "Or: A machine approved of my performance and I don’t think I like it",
+  "desc": "What happens when an automated review praises a book as 'assured and believable'? Malory reflects on human voice, craft, and publishing benchmarks.",
   "url": "essays/assured-and-believable.html",
   "type": "Essay"
  },
@@ -133,13 +139,13 @@
  },
  {
   "title": "‘Girls Are Taking Over!’ She Said, With a Laugh",
-  "desc": "Or – how a Hatchet job took over book discourse this week.",
+  "desc": "A look at the viral debate over male reading habits, book discourse, and why sneering at what boys and men choose to read misses the real picture.",
   "url": "essays/girls-are-taking-over-she-said-with.html",
   "type": "Essay"
  },
  {
   "title": "Grand Theft Attendance",
-  "desc": "Or – how a video game got a minibus this week, while a book never has.",
+  "desc": "Why schools will hire a minibus for video games but rarely for fiction — a sharp look at boys' engagement, literacy policy, and practical reading fixes.",
   "url": "essays/grand-theft-attendance.html",
   "type": "Essay"
  },
@@ -193,7 +199,7 @@
  },
  {
   "title": "The Booker Discovers Men",
-  "desc": "Or: a prize for novels about male crisis.",
+  "desc": "Malory examines the Booker Prize shortlist, male protagonists, and why literary prizes rarely acknowledge the fiction most men actually enjoy reading.",
   "url": "essays/the-booker-discovers-men.html",
   "type": "Essay"
  },
@@ -246,7 +252,7 @@
   "type": "Essay"
  },
  {
-  "title": "The Soft Bigotry of Low Expections",
+  "title": "The Soft Bigotry of Low Expectations",
   "desc": "Or – how a government that can't spell GCSE decided our kids can't cope with a semicolon.",
   "url": "essays/the-soft-bigotry-of-low-expections.html",
   "type": "Essay"
@@ -259,7 +265,7 @@
  },
  {
   "title": "Picture Books, Cartoons and the Preschool Brain",
-  "desc": "Or: what a picture book does to a three-year-old’s brain that a cartoon doesn’t",
+  "desc": "Comparing picture books and cartoons for preschoolers: what shared reading does for attention, vocabulary, and early habits that screens do not.",
   "url": "essays/too-cold-too-hot-just-right.html",
   "type": "Essay"
  },
@@ -270,8 +276,8 @@
   "type": "Essay"
  },
  {
-  "title": "Reading Guides: LitRPG, Progression Fantasy & Boys' Adventure",
-  "desc": "Thirteen hand-picked reading guides by Malory: read-alike lists for Dungeon Crawler Carl, He Who Fights with Monsters, Cradle and Red Rising, LitRPG subgenre maps, and an evidence-led guide to adventure books for boys aged 8 to 14.",
+  "title": "LitRPG, Progression Fantasy & Boys' Guides",
+  "desc": "Thirteen hand-picked reading guides by Malory covering LitRPG read-alikes, progression fantasy subgenres, and adventure books for boys aged 8 to 14.",
   "url": "guides.html",
   "type": "Page"
  },
@@ -325,7 +331,7 @@
  },
  {
   "title": "Press & Media Kit",
-  "desc": "Press kit for Malory: 2026 Jim Baen Award winner, PhD researcher of men's reading habits, author of 30+ LitRPG novels. Bios, photos, covers, contact.",
+  "desc": "Press kit for Malory: 2026 Jim Baen Award winner, PhD researcher of men's reading habits, author of 30+ books. Bios, photos, covers, contact.",
   "url": "press.html",
   "type": "Page"
  },
@@ -394,6 +400,12 @@
   "desc": "Short fiction reviews by Malory for Tangent Online: Asimov’s, Adventitious, Nightmare, Cirsova, Strange Horizons, Utopia SF, 1632 & Beyond and anthologies.",
   "url": "reviews/",
   "type": "Review"
+ },
+ {
+  "title": "Schools & Librarians Pack: Boy's Own Adventures",
+  "desc": "Free UK schools, librarians and parents pack for Malory's Boy's Own Adventures (ages 8 to 14): strict PG books, opening extracts and printable discussion card.",
+  "url": "schools.html",
+  "type": "Book"
  },
  {
   "title": "Arcane Galaxy: Series Guide",
