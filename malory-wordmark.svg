@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" font-family="Fraunces, Georgia, serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" font-family="Literata, Georgia, serif">
   <defs>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;display=swap');
-      .name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: 0.04em; }
+      @import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..800&amp;display=swap');
+      .name { font-family: 'Literata', Georgia, serif; font-weight: 600; letter-spacing: 0.04em; }
     </style>
   </defs>
 
