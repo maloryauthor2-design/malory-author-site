@@ -394,9 +394,9 @@ gtag('js',new Date());</script>
             <p style="margin-top: 26px; font-size: 0.95rem; color: var(--color-text-dim);">My <a href="essays/">essays on why fewer men read</a> are on the essays page, if it&rsquo;s the PhD side you&rsquo;re after.</p>
         </section>
 <style>
-            /* Where-to-Start guide cards: series-anchor colours per BRAND_FOUNDATION.md.
-               1=Arcane (blue) 2=Soar (steel) 3=Merlin (violet) 4=Psyker (red) 5=Boys Own (brass-bright) 6=Raconteur (brass) */
-            .guide-card { border-top: 2px solid transparent; }
+            /* Where-to-Start guide cards: unified editorial brass hairline */
+            .guide-card { border-top: 2px solid rgba(201, 168, 90, 0.32); }
+            .guide-card:first-child { border-top-color: var(--brass, #c9a85a); }
 
             /* Where-to-Start: fanned series covers. Three spines overlapping, so the card
                says "this is a series, in order" rather than "here is a book". Hover spreads
@@ -416,8 +416,8 @@ gtag('js',new Date());</script>
             .cover-fan.two .sp-2 { left: 76px; transform: rotate(7deg); }
             .guide-card:hover .cover-fan.two .sp-1 { transform: rotate(-12deg) translateY(1px) translateX(-6px); }
             .guide-card:hover .cover-fan.two .sp-2 { transform: rotate(12deg)  translateY(1px) translateX(6px); }
-            .guide-card .series-count { font-family: var(--font-mono, monospace); font-size: 0.62rem; letter-spacing: 0.14em;
-                text-transform: uppercase; color: var(--color-text-muted, #9AA0A8); margin: 0 0 14px; opacity: 0.75; }
+            .guide-card .series-count { font-family: var(--font-mono, monospace); font-size: 0.72rem; letter-spacing: 0.14em;
+                text-transform: uppercase; color: var(--text-quiet, #a7a39a); margin: 0 0 14px; opacity: 1; }
             @media (prefers-reduced-motion: reduce) {
                 .cover-fan .sp, .guide-card:hover .cover-fan .sp-1,
                 .guide-card:hover .cover-fan .sp-2, .guide-card:hover .cover-fan .sp-3 { transition: none; }
@@ -425,31 +425,6 @@ gtag('js',new Date());</script>
                 .guide-card:hover .cover-fan .sp-2 { transform: rotate(0deg); }
                 .guide-card:hover .cover-fan .sp-3 { transform: rotate(8deg) translateY(6px); }
             }
-
-            .guide-card:nth-child(1) { border-top-color: #3D7FB8; }
-            .guide-card:nth-child(2) { border-top-color: #7A8B99; }
-            .guide-card:nth-child(3) { border-top-color: #5B3A7A; }
-            .guide-card:nth-child(4) { border-top-color: #D04848; }
-            .guide-card:nth-child(5) { border-top-color: #E0C478; }
-            .guide-card:nth-child(6) { border-top-color: #C9A85A; }
-            .guide-card:nth-child(7) { border-top-color: #3DA672; }
-            .guide-card:nth-child(8) { border-top-color: #C9A85A; }
-            .guide-card:nth-child(1) .guide-btn { color: #3D7FB8; border-color: #3D7FB8; }
-            .guide-card:nth-child(1) .guide-btn:hover { background: rgba(61, 127, 184, 0.10); }
-            .guide-card:nth-child(2) .guide-btn { color: #7A8B99; border-color: #7A8B99; }
-            .guide-card:nth-child(2) .guide-btn:hover { background: rgba(122, 139, 153, 0.10); }
-            .guide-card:nth-child(3) .guide-btn { color: #5B3A7A; border-color: #5B3A7A; }
-            .guide-card:nth-child(3) .guide-btn:hover { background: rgba(91, 58, 122, 0.10); }
-            .guide-card:nth-child(4) .guide-btn { color: #D04848; border-color: #D04848; }
-            .guide-card:nth-child(4) .guide-btn:hover { background: rgba(208, 72, 72, 0.10); }
-            .guide-card:nth-child(5) .guide-btn { color: #E0C478; border-color: #E0C478; }
-            .guide-card:nth-child(5) .guide-btn:hover { background: rgba(224, 196, 120, 0.10); }
-            .guide-card:nth-child(6) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
-            .guide-card:nth-child(6) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
-            .guide-card:nth-child(7) .guide-btn { color: #3DA672; border-color: #3DA672; }
-            .guide-card:nth-child(7) .guide-btn:hover { background: rgba(61, 166, 114, 0.10); }
-            .guide-card:nth-child(8) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
-            .guide-card:nth-child(8) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
 
             .visually-hidden {
                 position: absolute;

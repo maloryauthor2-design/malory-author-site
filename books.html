@@ -817,60 +817,23 @@ gtag('js',new Date());</script>
 
         /* --- READING PATH CARDS (Where to Start) --- */
         .guide-card {
-            border-color: transparent;
+            border-top: 2px solid rgba(201, 168, 90, 0.32);
             position: relative;
         }
-
-        /* Series-anchor colours per BRAND_FOUNDATION.md.
-           1 = Arcane Galaxy (blue), 2 = Soar (steel), 3 = Morgan & Merlin (violet),
-           4 = Psyker Marine (red), 5 = Boy's Own (brass bright), 6 = Raconteur (brass). */
-        .guide-card:nth-child(1) { border-top: 2px solid #3D7FB8; }
-        .guide-card:nth-child(2) { border-top: 2px solid #7A8B99; }
-        .guide-card:nth-child(3) { border-top: 2px solid #5B3A7A; }
-        .guide-card:nth-child(4) { border-top: 2px solid #D04848; }
-        .guide-card:nth-child(5) { border-top: 2px solid #E0C478; }
-        .guide-card:nth-child(6) { border-top: 2px solid #C9A85A; }
-        .guide-card:nth-child(7) { border-top: 2px solid #3DA672; }
-        .guide-card:nth-child(8) { border-top: 2px solid #C9A85A; }
-
-        .guide-card:nth-child(1) .guide-icon { color: #3D7FB8; }
-        .guide-card:nth-child(2) .guide-icon { color: #7A8B99; }
-        .guide-card:nth-child(3) .guide-icon { color: #5B3A7A; }
-        .guide-card:nth-child(4) .guide-icon { color: #D04848; }
-        .guide-card:nth-child(5) .guide-icon { color: #E0C478; }
-        .guide-card:nth-child(6) .guide-icon { color: #C9A85A; }
-        .guide-card:nth-child(7) .guide-icon { color: #3DA672; }
-        .guide-card:nth-child(8) .guide-icon { color: #C9A85A; }
-
-        .guide-card:nth-child(1):hover { border-color: #3D7FB8; box-shadow: 0 10px 30px rgba(61, 127, 184, 0.15); }
-        .guide-card:nth-child(2):hover { border-color: #7A8B99; box-shadow: 0 10px 30px rgba(122, 139, 153, 0.15); }
-        .guide-card:nth-child(3):hover { border-color: #5B3A7A; box-shadow: 0 10px 30px rgba(91, 58, 122, 0.15); }
-        .guide-card:nth-child(4):hover { border-color: #D04848; box-shadow: 0 10px 30px rgba(208, 72, 72, 0.15); }
-        .guide-card:nth-child(5):hover { border-color: #E0C478; box-shadow: 0 10px 30px rgba(224, 196, 120, 0.15); }
-        .guide-card:nth-child(6):hover { border-color: #C9A85A; box-shadow: 0 10px 30px rgba(201, 168, 90, 0.15); }
-        .guide-card:nth-child(7):hover { border-color: #3DA672; box-shadow: 0 10px 30px rgba(61, 166, 114, 0.15); }
-        .guide-card:nth-child(8):hover { border-color: #C9A85A; box-shadow: 0 10px 30px rgba(201, 168, 90, 0.15); }
-
-        .guide-card:nth-child(1) .guide-btn { color: #3D7FB8; border-color: #3D7FB8; }
-        .guide-card:nth-child(1) .guide-btn:hover { background: rgba(61, 127, 184, 0.10); }
-        .guide-card:nth-child(2) .guide-btn { color: #7A8B99; border-color: #7A8B99; }
-        .guide-card:nth-child(2) .guide-btn:hover { background: rgba(122, 139, 153, 0.10); }
-        .guide-card:nth-child(3) .guide-btn { color: #5B3A7A; border-color: #5B3A7A; }
-        .guide-card:nth-child(3) .guide-btn:hover { background: rgba(91, 58, 122, 0.10); }
-        .guide-card:nth-child(4) .guide-btn { color: #D04848; border-color: #D04848; }
-        .guide-card:nth-child(4) .guide-btn:hover { background: rgba(208, 72, 72, 0.10); }
-        .guide-card:nth-child(5) .guide-btn { color: #E0C478; border-color: #E0C478; }
-        .guide-card:nth-child(5) .guide-btn:hover { background: rgba(224, 196, 120, 0.10); }
-        .guide-card:nth-child(6) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
-        .guide-card:nth-child(6) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
-        .guide-card:nth-child(7) .guide-btn { color: #3DA672; border-color: #3DA672; }
-        .guide-card:nth-child(7) .guide-btn:hover { background: rgba(61, 166, 114, 0.10); }
-        .guide-card:nth-child(8) .guide-btn { color: #C9A85A; border-color: #C9A85A; }
-        .guide-card:nth-child(8) .guide-btn:hover { background: rgba(201, 168, 90, 0.10); }
+        .guide-card:first-child {
+            border-top-color: var(--brass, #c9a85a);
+        }
+        .guide-card .guide-icon {
+            color: var(--brass, #c9a85a);
+        }
+        .guide-card:hover {
+            border-color: rgba(201, 168, 90, 0.45);
+            border-top-color: var(--brass, #c9a85a);
+        }
 
         .guide-card .comp-if {
             font-size: 0.78rem;
-            color: #888;
+            color: var(--text-quiet, #a7a39a);
             font-style: italic;
             margin-top: 4px;
         }
@@ -922,21 +885,6 @@ gtag('js',new Date());</script>
             .mobile-buy-bar { display: flex; }
         }
 
-        /* Connecting path lines between guide cards */
-        @media (min-width: 769px) {
-            .guide-grid { position: relative; }
-            .guide-card::after {
-                content: '';
-                position: absolute;
-                top: 50%;
-                right: -14px;
-                width: 28px;
-                height: 2px;
-                background: linear-gradient(90deg, rgba(201,168,90,0.3), rgba(201,168,90,0.05));
-                pointer-events: none;
-            }
-            .guide-card:last-child::after { display: none; }
-        }
     </style>
     <noscript><style>.series-group { max-height: none !important; overflow: visible !important; opacity: 1 !important; pointer-events: auto !important; margin-bottom: 80px; }</style></noscript>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
@@ -988,7 +936,7 @@ gtag('js',new Date());</script>
 
         <section class="guide-section" aria-label="Where to start reading">
             <h1 class="page-title-h2">Books by Malory and Jake Malory</h1>
-            <p style="color: #888; font-size: 1.05rem; margin-bottom: 30px;">Each series stands alone, so start with book one of whichever sounds most like your sort of thing.</p>
+            <p style="color: var(--text-quiet, #a7a39a); font-size: 1.05rem; margin-bottom: 30px;">Each series stands alone, so start with book one of whichever sounds most like your sort of thing.</p>
 
             <h2>Where to Start</h2>
             <div class="guide-grid">
@@ -1185,7 +1133,7 @@ gtag('js',new Date());</script>
             <div class="series-header">
                 <h2>Psyker Marine</h2>
                 <p class="series-guide-cta" style="margin-top: 10px; font-size: 0.95rem;"><a href="series/psyker-marine.html" style="color: #00f2ff; text-decoration: underline; font-weight: bold;">Psyker Marine series guide: world, reading order &amp; audio <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-                <p class="series-alt-title" style="color: #00f2ff; letter-spacing: 1px; font-size: 0.95rem; margin-top: -6px; opacity: 0.85;">also known as the <strong>Galactic Invasion</strong> series · published as <strong>Jake Malory</strong></p>
+                <p class="series-alt-title" style="color: #00f2ff; letter-spacing: 0.02em; font-size: 0.95rem; margin-top: -6px; opacity: 0.85;">also known as the <strong>Galactic Invasion</strong> series · published as <strong>Jake Malory</strong></p>
                 <p>Weaponized minds. Galactic war. The ultimate combat-focused LitRPG experience.</p>
                 <p style="color: #00f2ff; font-weight: bold; margin-top: 15px;">
                     <i class="fas fa-microphone-alt" aria-hidden="true"></i> Produced by <strong>Royal Guard</strong> | Performed by
