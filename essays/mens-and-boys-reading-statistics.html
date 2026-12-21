@@ -28,7 +28,7 @@ gtag('js',new Date());</script>
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Malory">
     <meta property="article:published_time" content="2026-06-14">
-    <meta property="article:modified_time" content="2026-12-02">
+    <meta property="article:modified_time" content="2026-12-21">
     <meta property="article:author" content="Malory">
     <meta property="article:section" content="Research">
 
@@ -66,7 +66,7 @@ gtag('js',new Date());</script>
       "sameAs": "https://maloryauthor.substack.com/p/mens-and-boys-reading-statistics",
       "articleSection": "Research",
       "image": "https://maloryauthor.com/og-image.jpg",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-21",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -195,28 +195,6 @@ gtag('js',new Date());</script>
         "@type": "Thing",
         "name": "Men's and boys' reading"
       }
-    },
-    {
-      "@type": "Dataset",
-      "name": "Men's and Boys' Reading Statistics (Compiled 2026)",
-      "description": "Compiled UK and international statistics on boys' and men's fiction reading habits, enjoyment, and attainment with primary source citations.",
-      "url": "https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html",
-      "creator": {
-        "@id": "https://maloryauthor.com/about.html#malory"
-      },
-      "keywords": [
-        "boys reading statistics",
-        "male reading decline",
-        "literacy gender gap",
-        "National Literacy Trust",
-        "PIRLS"
-      ],
-      "citation": [
-        "National Literacy Trust, Children and young people's reading in 2026",
-        "IEA, PIRLS 2021 International Results in Reading (2023)",
-        "Sullivan & Brown (2015), British Educational Research Journal",
-        "Pansu et al. (2016), Journal of Experimental Social Psychology"
-      ]
     }
   ]
 }
@@ -302,7 +280,7 @@ gtag('js',new Date());</script>
             margin-bottom: 22px;
         }
 
-        .essay-body p:first-of-type::first-letter {
+        .essay-body > p:first-of-type::first-letter {
             font-family: var(--font-display);
             font-size: 3.5rem;
             color: var(--essay-accent);
@@ -417,6 +395,124 @@ gtag('js',new Date());</script>
         div.vid-frame::after { display: none; }
         @media (prefers-reduced-motion: reduce) { .vid-frame img, .vid-frame .vid-play { transition: none; } .vid-frame:hover img, .vid-frame:hover .vid-play { transform: none; } }
         .vid-more { margin-top: 18px; font-size: 0.95rem; }
+
+        .data-hub-box {
+            background: rgba(26, 30, 36, 0.8);
+            border: 1px solid rgba(201, 168, 90, 0.4);
+            border-top: 3px solid var(--essay-accent);
+            border-radius: 8px;
+            padding: 24px;
+            margin: 26px 0 34px;
+            font-family: var(--font-body);
+            font-size: 0.98rem;
+            line-height: 1.65;
+        }
+        .data-hub-box .hub-eyebrow {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--essay-accent);
+            margin-bottom: 8px;
+        }
+        .data-hub-box h2 {
+            margin: 0 0 12px;
+            font-size: 1.28rem;
+        }
+        .data-hub-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 16px 0 20px;
+        }
+        .hub-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(201, 168, 90, 0.14);
+            color: var(--essay-accent);
+            border: 1px solid rgba(201, 168, 90, 0.5);
+            border-radius: 4px;
+            padding: 8px 14px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .hub-btn:hover, .hub-btn:focus-visible {
+            background: var(--essay-accent);
+            color: #0d1015;
+        }
+        .hub-charts {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin: 18px 0 22px;
+        }
+        .hub-chart-card {
+            background: rgba(13, 16, 21, 0.65);
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            padding: 16px;
+        }
+        .hub-chart-card h3 {
+            margin: 0 0 4px;
+            font-size: 1rem;
+        }
+        .hub-chart-caption {
+            margin: 0 0 12px;
+            font-size: 0.82rem;
+            color: var(--color-text-muted);
+        }
+        .hub-chart-card svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .cite-list {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 0;
+        }
+        .cite-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            font-size: 0.88rem;
+            margin-bottom: 0;
+        }
+        .cite-list li:last-child { border-bottom: none; }
+        .cite-copy-btn {
+            flex-shrink: 0;
+            background: transparent;
+            color: var(--essay-accent);
+            border: 1px solid rgba(201, 168, 90, 0.45);
+            border-radius: 4px;
+            padding: 4px 9px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        .cite-copy-btn:hover, .cite-copy-btn:focus-visible {
+            background: var(--essay-accent);
+            color: #0d1015;
+        }
+        @media print {
+            body { background: #fff !important; color: #111 !important; }
+            .top-bar, header nav, .essay-trail, .essay-signup, .essay-nav, footer, .vid-grid, .vid-more, .hub-btn, .cite-copy-btn { display: none !important; }
+            .essay-header, .essay-body { max-width: 100% !important; margin: 0 !important; padding: 0 !important; color: #111 !important; }
+            .data-hub-box, .hub-chart-card { background: #fff !important; border: 1px solid #999 !important; color: #111 !important; break-inside: avoid; }
+            .data-hub-box h2, .hub-chart-card h3, .essay-header h1, .essay-body h2 { color: #111 !important; }
+            .hub-chart-card svg text { fill: #111 !important; }
+            a { color: #111 !important; text-decoration: none !important; }
+        }
     </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Malory — Books, Guides & Essays" />
@@ -448,6 +544,7 @@ gtag('js',new Date());</script>
             <p class="site-name">Malory</p>
             <p class="header-tagline">Sci-Fi, LitRPG & Progression Fantasy</p>
             <p class="header-award"><i class="fas fa-trophy" aria-hidden="true"></i> Winner of the 2026 <a href="../orbital-decay.html">Jim Baen Memorial Short Story Award</a></p>
+            <p class="header-award header-award-secondary"><i class="fas fa-pen-nib" aria-hidden="true"></i> Reviewer for <a href="https://tangentonline.com" target="_blank" rel="noopener noreferrer">Tangent Online</a></p>
             <nav aria-label="Main navigation">
                 <a href="../">Home</a>
                 <a href="../start-here.html">Start Here</a>
@@ -474,13 +571,121 @@ gtag('js',new Date());</script>
                     <span class="sep">·</span>
                     <span>14 June 2026</span>
                     <span class="sep">·</span>
-                    <span>Reviewed <time datetime="2026-12-02">2 December 2026</time></span>
+                    <span>Reviewed <time datetime="2026-12-21">21 December 2026</time></span>
                 </div>
             </header>
 
             <div class="essay-body">
 <nav aria-label="Reading statistics by question">
-<ul><li><a href="#men-and-fiction">How many men read fiction?</a></li><li><a href="#reading-enjoyment">How many UK boys enjoy reading?</a></li><li><a href="#tested-reading">How do boys and girls score on reading tests?</a></li><li><a href="#myths">Which figures have no reliable source?</a></li></ul></nav>
+<ul><li><a href="#data-hub">Data Hub, SVG charts &amp; citations</a></li><li><a href="#men-and-fiction">How many men read fiction?</a></li><li><a href="#reading-enjoyment">How many UK boys enjoy reading?</a></li><li><a href="#tested-reading">How do boys and girls score on reading tests?</a></li><li><a href="#myths">Which figures have no reliable source?</a></li></ul></nav>
+
+<section class="data-hub-box" id="data-hub" aria-label="Journalist and Researcher Data Hub">
+    <div class="hub-eyebrow">Journalist &amp; Researcher Data Hub &middot; Free to quote with attribution</div>
+    <h2>Boys’ and Men’s Reading Statistics Explorer (2026 Edition)</h2>
+    <p>The first is called the Boys’ and Men’s Reading Statistics Explorer (2026 Edition). It lets you compare statistics from different sources in order to find out what percentage of boys read a book last week or whatever.</p>
+    <p>And by ‘you’, I mean ‘any journalist or researcher in need of cold hard facts’. You can explore the stats yourself; click buttons to generate citations; and copy-and-paste all the information back into your document without leaving the page.</p>
+    <p>All data comes from primary sources, such as reports from the National Literacy Trust, the IEA PIRLS study, Sullivan &amp; Brown 2015, Pansu 2016, and others. Everything is free for you to quote, provided you attribute it to me (that’s only fair), and include a link back to maloryauthor.com so other people can do the same.</p>
+    <div class="data-hub-actions">
+        <button type="button" class="hub-btn" id="print-fact-sheet"><i class="fas fa-print" aria-hidden="true"></i> Print 1-Page Fact Sheet</button>
+        <a href="../press.html#contact" class="hub-btn"><i class="fas fa-envelope" aria-hidden="true"></i> Request Comment (On Deadline)</a>
+    </div>
+    <div class="hub-charts">
+        <div class="hub-chart-card">
+            <h3>UK Free-Time Reading Enjoyment (Ages 8 to 18)</h3>
+            <p class="hub-chart-caption">National Literacy Trust Annual Literacy Survey (2016 peak and 2023 to 2026). Full 2026 sample: 125,375 pupils across 479 UK schools.</p>
+            <svg viewBox="0 0 600 225" role="img" aria-label="Grouped bar chart comparing UK reading enjoyment for boys and girls across 2016, 2023, 2024, 2025, and 2026">
+                <line x1="48" y1="20" x2="582" y2="20" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="73" x2="582" y2="73" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="127" x2="582" y2="127" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="180" x2="582" y2="180" stroke="#64748b" stroke-width="1"/>
+                <text x="40" y="24" fill="#cbd5e1" font-size="11" text-anchor="end">60%</text>
+                <text x="40" y="77" fill="#cbd5e1" font-size="11" text-anchor="end">40%</text>
+                <text x="40" y="131" fill="#cbd5e1" font-size="11" text-anchor="end">20%</text>
+                <text x="40" y="184" fill="#cbd5e1" font-size="11" text-anchor="end">0%</text>
+                <!-- 2016 Boys Peak: 52.4% -->
+                <rect x="85" y="40.3" width="32" height="139.7" fill="#C9A85A" rx="2"/>
+                <text x="101" y="34" fill="#C9A85A" font-size="10.5" font-weight="600" text-anchor="middle">52.4%</text>
+                <text x="101" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2016*</text>
+                <!-- 2023 Boys 40.5% / Girls 45.3% -->
+                <rect x="176" y="72.0" width="28" height="108.0" fill="#C9A85A" rx="2"/>
+                <text x="190" y="66" fill="#C9A85A" font-size="10" font-weight="600" text-anchor="middle">40.5%</text>
+                <rect x="208" y="59.2" width="28" height="120.8" fill="#7aa2c4" rx="2"/>
+                <text x="222" y="53" fill="#9bc0df" font-size="10" font-weight="600" text-anchor="middle">45.3%</text>
+                <text x="206" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2023</text>
+                <!-- 2024 Boys 28.2% / Girls 40.5% -->
+                <rect x="278" y="104.8" width="28" height="75.2" fill="#C9A85A" rx="2"/>
+                <text x="292" y="99" fill="#C9A85A" font-size="10" font-weight="600" text-anchor="middle">28.2%</text>
+                <rect x="310" y="72.0" width="28" height="108.0" fill="#7aa2c4" rx="2"/>
+                <text x="324" y="66" fill="#9bc0df" font-size="10" font-weight="600" text-anchor="middle">40.5%</text>
+                <text x="308" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2024</text>
+                <!-- 2025 Boys 25.7% / Girls 39.1% -->
+                <rect x="380" y="111.5" width="28" height="68.5" fill="#C9A85A" rx="2"/>
+                <text x="394" y="105" fill="#C9A85A" font-size="10" font-weight="600" text-anchor="middle">25.7%</text>
+                <rect x="412" y="75.7" width="28" height="104.3" fill="#7aa2c4" rx="2"/>
+                <text x="426" y="70" fill="#9bc0df" font-size="10" font-weight="600" text-anchor="middle">39.1%</text>
+                <text x="410" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2025</text>
+                <!-- 2026 Boys 28.8% / Girls 42.3% -->
+                <rect x="482" y="103.2" width="28" height="76.8" fill="#C9A85A" rx="2"/>
+                <text x="496" y="97" fill="#C9A85A" font-size="10" font-weight="600" text-anchor="middle">28.8%</text>
+                <rect x="514" y="67.2" width="28" height="112.8" fill="#7aa2c4" rx="2"/>
+                <text x="528" y="61" fill="#9bc0df" font-size="10" font-weight="600" text-anchor="middle">42.3%</text>
+                <text x="512" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2026</text>
+                <!-- Legend -->
+                <rect x="176" y="210" width="10" height="10" fill="#C9A85A" rx="1"/>
+                <text x="191" y="219" fill="#e2e8f0" font-size="10.5">Boys</text>
+                <rect x="240" y="210" width="10" height="10" fill="#7aa2c4" rx="1"/>
+                <text x="255" y="219" fill="#e2e8f0" font-size="10.5">Girls</text>
+                <text x="310" y="219" fill="#94a3b8" font-size="10">*2016 bar shows boys' peak year reported by NLT.</text>
+            </svg>
+        </div>
+        <div class="hub-chart-card">
+            <h3>US Adult Fiction Reading by Gender (SPPA, 2012 to 2022)</h3>
+            <p class="hub-chart-caption">Share of US adults reading a novel or short story in the past year. National Endowment for the Arts / US Census Bureau SPPA (published Jan 2025).</p>
+            <svg viewBox="0 0 600 215" role="img" aria-label="Grouped bar chart comparing US adult fiction reading rates for women and men in 2012, 2017, and 2022">
+                <line x1="48" y1="20" x2="560" y2="20" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="73" x2="560" y2="73" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="127" x2="560" y2="127" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="48" y1="180" x2="560" y2="180" stroke="#64748b" stroke-width="1"/>
+                <text x="40" y="24" fill="#cbd5e1" font-size="11" text-anchor="end">60%</text>
+                <text x="40" y="77" fill="#cbd5e1" font-size="11" text-anchor="end">40%</text>
+                <text x="40" y="131" fill="#cbd5e1" font-size="11" text-anchor="end">20%</text>
+                <text x="40" y="184" fill="#cbd5e1" font-size="11" text-anchor="end">0%</text>
+                <!-- 2012: Men 35.1%, Women 54.6% -->
+                <rect x="115" y="86.4" width="38" height="93.6" fill="#C9A85A" rx="2"/>
+                <text x="134" y="80" fill="#C9A85A" font-size="10.5" font-weight="600" text-anchor="middle">35.1%</text>
+                <rect x="161" y="34.4" width="38" height="145.6" fill="#7aa2c4" rx="2"/>
+                <text x="180" y="28" fill="#9bc0df" font-size="10.5" font-weight="600" text-anchor="middle">54.6%</text>
+                <text x="157" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2012</text>
+                <!-- 2017: Men 33.0%, Women 50.0% -->
+                <rect x="268" y="92.0" width="38" height="88.0" fill="#C9A85A" rx="2"/>
+                <text x="287" y="86" fill="#C9A85A" font-size="10.5" font-weight="600" text-anchor="middle">33.0%</text>
+                <rect x="314" y="46.7" width="38" height="133.3" fill="#7aa2c4" rx="2"/>
+                <text x="333" y="40" fill="#9bc0df" font-size="10.5" font-weight="600" text-anchor="middle">50.0%</text>
+                <text x="310" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2017</text>
+                <!-- 2022: Men 27.7%, Women 46.9% -->
+                <rect x="421" y="106.1" width="38" height="73.9" fill="#C9A85A" rx="2"/>
+                <text x="440" y="100" fill="#C9A85A" font-size="10.5" font-weight="600" text-anchor="middle">27.7%</text>
+                <rect x="467" y="54.9" width="38" height="125.1" fill="#7aa2c4" rx="2"/>
+                <text x="486" y="49" fill="#9bc0df" font-size="10.5" font-weight="600" text-anchor="middle">46.9%</text>
+                <text x="463" y="198" fill="#e2e8f0" font-size="11" text-anchor="middle">2022</text>
+                <!-- Legend -->
+                <rect x="220" y="205" width="10" height="10" fill="#C9A85A" rx="1"/>
+                <text x="235" y="214" fill="#e2e8f0" font-size="10.5">Men</text>
+                <rect x="280" y="205" width="10" height="10" fill="#7aa2c4" rx="1"/>
+                <text x="295" y="214" fill="#e2e8f0" font-size="10.5">Women</text>
+            </svg>
+        </div>
+    </div>
+    <h3>One-Click Citations</h3>
+    <ul class="cite-list">
+        <li><span class="cite-text">National Literacy Trust (2026). Children and young people's reading in 2026. https://literacytrust.org.uk/research-services/research-reports/children-and-young-peoples-reading-in-2026/</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+        <li><span class="cite-text">National Endowment for the Arts (2025). The Men-Women Split on Reading Is Real and Persists Amid Historical Rate Declines (US Census Bureau SPPA 2012, 2017, 2022). https://www.arts.gov/stories/blog/2025/men-women-split-reading-real-and-persists-amid-historical-rate-declines</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+        <li><span class="cite-text">IEA (2023). PIRLS 2021 International Results in Reading: Achievement by Gender. https://pirls2021.org/results/achievement/by-gender/</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+        <li><span class="cite-text">Pansu, P. et al. (2016). A Burden for the Boys: Evidence of Stereotype Threat in Boys' Reading Performance. Journal of Experimental Social Psychology, 65, 26-30.</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+        <li><span class="cite-text">Sullivan, A. &amp; Brown, M. (2015). Reading for Pleasure and Progress in Vocabulary and Mathematics. British Educational Research Journal, 41(6), 971-991.</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+        <li><span class="cite-text">Malory (2026). Men's and Boys' Reading Statistics: What the Data Actually Says. https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html</span><button type="button" class="cite-copy-btn">Copy citation</button></li>
+    </ul>
+</section>
 <p>The story everyone tells is simple: men and boys have stopped reading.</p>
 <p>I write fiction a largely male audience reads daily, and I research men’s and boys’ reading, so I spend a lot of my time on this. The real picture is messier than the headline, and a good deal more interesting.</p>
 <p>Sure, the gap is real. But a lot of the figures in circulation are wrong, some are a decade out of date, and much of the “stopped reading” discourse misses both where many male readers have gone and how the decline was built. My research finds a constructed decline: less a failure of male attention than the product of how fiction was distributed, schooled and gendered, with technology only the latest culprit in a panic that recurs every generation.</p>
@@ -578,7 +783,7 @@ gtag('js',new Date());</script>
             </div>
 
             <div class="essay-footer">
-                <p style="font-size: 0.95rem;">More on boys&rsquo; reading and adventure fiction: <a href="the-soft-bigotry-of-low-expections.html">The Soft Bigotry of Low Expections</a> &middot; <a href="../start-here.html">Start here with Malory&rsquo;s novels</a>.</p>
+                <p style="font-size: 0.95rem;">More on boys&rsquo; reading and adventure fiction: <a href="the-soft-bigotry-of-low-expections.html">The Soft Bigotry of Low Expectations</a> &middot; <a href="../schools.html">Schools &amp; Librarians Pack</a> &middot; <a href="../start-here.html">Start here with Malory&rsquo;s novels</a>.</p>
                 <p>Malory writes weekly at <a href="https://maloryauthor.substack.com" target="_blank" rel="noopener noreferrer"><em>Snark and Shotguns</em></a> on Substack.</p>
                 <p style="font-size: 0.95rem;">For new essays as they go up, plus a free copy of the <em>Crude</em> short story, <a href="/#newsletter">subscribe</a>.</p>
             </div>
@@ -691,6 +896,32 @@ gtag('js',new Date());</script>
                 w.style.cursor = 'default';
                 w.appendChild(f);
                 b.replaceWith(w);
+            });
+        });
+    </script>
+    <script>
+        var printBtn = document.getElementById('print-fact-sheet');
+        if (printBtn) { printBtn.addEventListener('click', function () { window.print(); }); }
+        document.querySelectorAll('.cite-copy-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var textEl = btn.closest('li').querySelector('.cite-text');
+                if (!textEl) return;
+                var text = textEl.textContent.trim();
+                var done = function () {
+                    var prev = btn.textContent;
+                    btn.textContent = 'Copied';
+                    setTimeout(function () { btn.textContent = prev; }, 1800);
+                };
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(done).catch(function () {});
+                } else {
+                    var ta = document.createElement('textarea');
+                    ta.value = text;
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+                    document.body.removeChild(ta);
+                }
             });
         });
     </script>

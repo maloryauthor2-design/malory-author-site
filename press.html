@@ -193,6 +193,54 @@ gtag('js',new Date());</script>
             font-size: 1.05rem;
             line-height: 1.7;
             color: var(--color-text);
+            padding-right: 92px;
+        }
+
+        .copy-bio-btn {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(201, 168, 90, 0.12);
+            color: var(--color-gold);
+            border: 1px solid rgba(201, 168, 90, 0.45);
+            border-radius: 4px;
+            padding: 5px 10px;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .copy-bio-btn:hover,
+        .copy-bio-btn:focus-visible {
+            background: var(--color-gold);
+            color: #0d1015;
+        }
+
+        .story-angle-card {
+            background: rgba(26, 30, 36, 0.7);
+            border: 1px solid var(--color-border);
+            border-left: 3px solid var(--color-gold);
+            border-radius: var(--radius-md);
+            padding: 20px 24px;
+            margin: 18px 0;
+        }
+
+        .story-angle-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.12rem;
+            color: var(--color-text-bright);
+            margin: 0 0 10px 0;
+        }
+
+        .story-angle-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 640px) {
+            .bio-block .bio-copy { padding-right: 0; padding-top: 32px; }
         }
 
         .download-grid {
@@ -351,6 +399,7 @@ gtag('js',new Date());</script>
             <p class="site-name">Malory</p>
             <p class="header-tagline">Sci-Fi, LitRPG & Progression Fantasy</p>
             <p class="header-award"><i class="fas fa-trophy" aria-hidden="true"></i> Winner of the 2026 <a href="orbital-decay.html">Jim Baen Memorial Short Story Award</a></p>
+            <p class="header-award header-award-secondary"><i class="fas fa-pen-nib" aria-hidden="true"></i> Reviewer for <a href="https://tangentonline.com" target="_blank" rel="noopener noreferrer">Tangent Online</a></p>
             <nav aria-label="Main navigation">
                 <a href="/">Home</a>
                 <a href="start-here.html">Start Here</a>
@@ -385,11 +434,13 @@ gtag('js',new Date());</script>
                 <li><strong>Name:</strong> Malory (also publishes as Jake Malory for the Psyker Marine and Arcane Galaxy series)</li>
                 <li><strong>Based in:</strong> Birmingham, United Kingdom</li>
                 <li><strong>Genres:</strong> LitRPG, progression fantasy, sci-fi, hardboiled mystery, middle-grade adventure</li>
-                <li><strong>Memberships:</strong> Science Fiction and Fantasy Writers Association (SFWA); British Fantasy Society</li>
+                <li><strong>Memberships:</strong> Science Fiction and Fantasy Writers Association (SFWA); British Fantasy Society; Society of Authors</li>
+                <li><strong>Certification &amp; reviewing:</strong> Authors Guild Human Authored Certified; short-fiction reviewer for <a href="https://tangentonline.com" target="_blank" rel="noopener noreferrer">Tangent Online</a></li>
                 <li><strong>Notable award:</strong> 2026 Jim Baen Memorial Short Story Award for <em>Orbital Decay</em></li>
-                <li><strong>Publishers:</strong> Aethon Books, Legion Publishers, Soundbooth Theater, Raconteur Press, LitForge, Royal Guard</li>
+                <li><strong>Publishers:</strong> Aethon Books, Legion Publishers, Soundbooth Theater, Raconteur Press (Valor Books), LitForge, Royal Guard</li>
                 <li><strong>Books in print:</strong> 30+</li>
-                <li><strong>Academic work:</strong> PhD candidate researching men's reading habits and the male reading decline</li>
+                <li><strong>Academic work:</strong> PhD candidate researching men's reading habits and the male reading decline (<a href="essays/mens-and-boys-reading-statistics.html#data-hub">Data Hub &amp; citations</a>)</li>
+                <li><strong>Schools &amp; librarians:</strong> <a href="schools.html">Free Boy's Own Adventures classroom &amp; discussion pack</a></li>
             </ul>
         </section>
 
@@ -397,18 +448,23 @@ gtag('js',new Date());</script>
             <h2>Author bios and show notes</h2>
             <span id="show-notes" aria-hidden="true"></span>
             <div class="bio-block">
+                <button type="button" class="copy-bio-btn" aria-label="Copy short bio">Copy bio</button>
                 <p class="bio-copy">Malory is a UK-based author of science fiction, fantasy, mystery novels and short stories. He’s also a PhD candidate studying the decline in male fiction reading habits.</p>
             </div>
             <div class="bio-block">
-                <p class="bio-copy">The boy that I write stories for is one who reads under the covers with a torch, not because anybody told him he has to! – Malory</p>
+                <button type="button" class="copy-bio-btn" aria-label="Copy pull quote">Copy bio</button>
+                <p class="bio-copy">&ldquo;The boy that I write stories for is one who reads under the covers with a torch, not because anybody told him he has to!&rdquo; (Malory)</p>
             </div>
             <div class="bio-block">
+                <button type="button" class="copy-bio-btn" aria-label="Copy series bio">Copy bio</button>
                 <p class="bio-copy">He writes LitRPG and progression fantasy, sci-fi and hardboiled mysteries as well as middle-grade adventures (the latter originally written for his son), and is currently working on several series, including Morgan and Merlin’s Excellent Adventures, The Soar Chronicles, Punish the System (co-written with Cassius Lange) and Boy’s Own Adventures, a collection of standalone adventure books for young readers. Under the name Jake Malory, he’s written two military sci-fi series: Psyker Marine (Galactic Invasion) and Arcane Galaxy (with Troy Osgood).</p>
             </div>
             <div class="bio-block">
-                <p class="bio-copy">In early 2026, his short story Orbital Decay won the Jim Baen Memorial Short Story Award, and was published online at Baen.com. He is also a member of SFWA and the British Fantasy Society.</p>
+                <button type="button" class="copy-bio-btn" aria-label="Copy awards bio">Copy bio</button>
+                <p class="bio-copy">In early 2026, his short story Orbital Decay won the Jim Baen Memorial Short Story Award, and was published online at Baen.com. He is a member of SFWA, the British Fantasy Society, and the Society of Authors, Authors Guild Human Authored certified, and a short-fiction reviewer for Tangent Online.</p>
             </div>
             <div class="bio-block">
+                <button type="button" class="copy-bio-btn" aria-label="Copy publishers bio">Copy bio</button>
                 <p class="bio-copy">He works with Aethon Books, Legion Publishers, Soundbooth Theater, Raconteur Press, LitForge and Royal Guard. He lives in Birmingham.</p>
             </div>
         </section>
@@ -462,12 +518,24 @@ gtag('js',new Date());</script>
                     <a href="arcane-1.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> Chaos Protocols</a>
                 </div>
                 <div class="download-item">
+                    <picture><source srcset="arcane-3-500w.webp 500w" sizes="(max-width: 768px) 50vw, 250px" type="image/webp"><img src="arcane-3.jpg" alt="Arcane Galaxy Disavowed cover" width="500" height="753" loading="lazy" decoding="async"></picture>
+                    <a href="arcane-3.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> Disavowed</a>
+                </div>
+                <div class="download-item">
                     <picture><source srcset="pts-cover-500w.webp 500w, pts-cover.webp 1015w" sizes="(max-width: 768px) 50vw, 250px" type="image/webp"><img src="pts-cover.jpg" alt="Punish the System cover" width="338" height="500" loading="lazy" decoding="async"></picture>
                     <a href="pts-cover.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> Punish the System</a>
                 </div>
                 <div class="download-item">
                     <picture><source srcset="boys-1-500w.webp 500w, boys-1-800w.webp 800w, boys-1.webp 1014w" sizes="(max-width: 768px) 50vw, 250px" type="image/webp"><img src="boys-1.jpg" alt="The Weird Map in Mr Glimm's Skull cover" width="1014" height="1500" loading="lazy" decoding="async"></picture>
                     <a href="boys-1.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> The Weird Map in Mr Glimm’s Skull</a>
+                </div>
+                <div class="download-item">
+                    <picture><source srcset="clockwork-terror-cover.webp" type="image/webp"><img src="clockwork-terror-cover.jpg" alt="The Clockwork Terror of Blackglass Island cover" width="500" height="750" loading="lazy" decoding="async"></picture>
+                    <a href="clockwork-terror-cover.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> Clockwork Terror</a>
+                </div>
+                <div class="download-item">
+                    <picture><source srcset="boys-2-500w.webp 500w" sizes="(max-width: 768px) 50vw, 250px" type="image/webp"><img src="boys-2.jpg" alt="Terror from the Deep cover" width="750" height="1036" loading="lazy" decoding="async"></picture>
+                    <a href="boys-2.jpg" download class="download-link"><i class="fas fa-download" aria-hidden="true"></i> Terror from the Deep</a>
                 </div>
             </div>
         </section>
@@ -551,6 +619,28 @@ gtag('js',new Date());</script>
             </ul>
         </section>
 
+        <section class="press-section" id="story-angles" aria-label="Story angles for journalists">
+            <h2>Three Story Angles You Can Run Tomorrow</h2>
+            <p>You’re staring at some graphs. They’re depressing, but you know what’s coming: another set of statistics showing that boys don’t read. Again. You sigh. Then you start writing your article about boys who don’t read.</p>
+            <p>You probably won’t get round to asking why boys don’t read. And if you don’t ask ‘why’, it’s hard to find solutions. So here are three ready-to-go story angles for you, courtesy of Malory, author of books that boys read (so he gets it, see).</p>
+            <div class="story-angle-card">
+                <h3>Angle 1: Boys don’t like reading when it feels like a test</h3>
+                <p>Boys don’t like being told they’re under-performing. They prefer to think they’re doing OK at everything, thank you very much.</p>
+                <p>A study by Pansu et al. (2016) tested the same group of kids on an identical reading task. When the researchers called it a ‘test’, girls outperformed boys. But when they called it a ‘game’, the gender gap vanished completely.</p>
+                <p>So if you want more boys reading, ditch the idea that they’re ‘underperforming’. And call it something other than a ‘test’.</p>
+            </div>
+            <div class="story-angle-card">
+                <h3>Angle 2: Boys go from Wimpy Kid to adult fiction</h3>
+                <p>Boys often read Wimpy Kid books and similar titles around age eight. Then there’s nothing for them until their teens, at which point they leap straight into adult fiction, or online content with low reading demands (like memes).</p>
+                <p>That’s why many authors are writing LitRPG-style fantasy aimed at teens, where boys can slay dragons while playing video games inside their own heads.</p>
+            </div>
+            <div class="story-angle-card">
+                <h3>Angle 3: Malory is from Birmingham</h3>
+                <p>Malory is based in Birmingham, which makes him an exotic outsider: a weirdo who writes books that boys actually want to read, and who’s won awards for his science fiction short stories (including the Jim Baen Memorial Short Story Award in 2026).</p>
+            </div>
+            <p style="margin-top: 18px; font-size: 0.95rem;"><a href="essays/mens-and-boys-reading-statistics.html#data-hub" style="color: var(--color-gold);">Open the Boys’ and Men’s Reading Statistics Data Hub &rarr;</a> &nbsp;&middot;&nbsp; <a href="schools.html" style="color: var(--color-gold);">Schools &amp; Librarians Pack &rarr;</a></p>
+        </section>
+
         <section class="press-section" aria-label="Interviews and topics">
             <h2>Interviews &amp; Topics</h2>
             <p>Want to interview me? I’m happy to talk about my PhD research into men’s and boys’ reading habits, the shift of LitRPG serials from Royal Road to Kindle and Audible, Boy’s Own Adventures, co-writing with Troy Osgood or Cassius Lange, or Orbital Decay winning the Baen award.</p>
@@ -561,7 +651,8 @@ gtag('js',new Date());</script>
             <div class="contact-block">
                 <p>For press, interviews, podcasts, and speaking enquiries:</p>
                 <a href="mailto:maloryauthor2@gmail.com" class="contact-mail">maloryauthor2@gmail.com</a>
-                <p style="margin-top: 16px; font-size: 0.9rem; color: var(--color-text-dim);">I usually answer within a couple of days.</p>
+                <p style="margin-top: 16px; font-size: 0.95rem; color: var(--color-text);"><strong>On deadline?</strong> Put <code>DEADLINE</code> + your time (UK) in the subject line for same-day written comment or interview.</p>
+                <p style="margin-top: 6px; font-size: 0.88rem; color: var(--color-text-dim);">Non-urgent enquiries answered within 48 hours.</p>
             </div>
         </section>
 
@@ -616,6 +707,30 @@ gtag('js',new Date());</script>
 
         ticker.closest('.scrolling-text-container').addEventListener('mouseenter', () => clearInterval(tickerInterval));
         ticker.closest('.scrolling-text-container').addEventListener('mouseleave', rotateTicker);
+    </script>
+    <script>
+        document.querySelectorAll('.copy-bio-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var copyEl = btn.closest('.bio-block').querySelector('.bio-copy');
+                if (!copyEl) return;
+                var text = copyEl.textContent.trim();
+                var done = function () {
+                    var prev = btn.textContent;
+                    btn.textContent = 'Copied';
+                    setTimeout(function () { btn.textContent = prev; }, 1800);
+                };
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(done).catch(function () {});
+                } else {
+                    var ta = document.createElement('textarea');
+                    ta.value = text;
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+                    document.body.removeChild(ta);
+                }
+            });
+        });
     </script>
     <script src="animations.js" defer></script>
 </body>

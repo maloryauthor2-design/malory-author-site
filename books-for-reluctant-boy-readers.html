@@ -80,7 +80,7 @@ gtag('js',new Date());</script>
         }
       ],
       "datePublished": "2026-12-16",
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-21",
       "image": "https://maloryauthor.com/og-books.png",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -375,6 +375,150 @@ gtag('js',new Date());</script>
             background: var(--genre-accent);
             color: #0d1015;
         }
+
+        .finder-box {
+            background: rgba(26, 30, 36, 0.8);
+            border: 1px solid rgba(201, 168, 90, 0.42);
+            border-top: 3px solid var(--color-gold, #C9A85A);
+            border-radius: var(--radius-md);
+            padding: 26px;
+            margin: 24px 0 32px;
+        }
+        .finder-eyebrow {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--color-gold, #C9A85A);
+            margin-bottom: 8px;
+        }
+        .finder-controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 14px;
+            margin: 20px 0 18px;
+        }
+        .finder-field label {
+            display: block;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-gold, #C9A85A);
+            margin-bottom: 6px;
+        }
+        .finder-field select {
+            width: 100%;
+            background: #0d1015;
+            color: var(--color-text-bright, #f8fafc);
+            border: 1px solid var(--color-border, #334155);
+            border-radius: 4px;
+            padding: 9px 10px;
+            font-family: var(--font-body);
+            font-size: 0.94rem;
+        }
+        .finder-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--color-border-subtle, #27303f);
+            margin-bottom: 18px;
+        }
+        .finder-count {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.8rem;
+            color: var(--color-text-muted);
+        }
+        .finder-btn {
+            background: rgba(201, 168, 90, 0.14);
+            color: var(--color-gold, #C9A85A);
+            border: 1px solid rgba(201, 168, 90, 0.5);
+            border-radius: 4px;
+            padding: 7px 12px;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        .finder-btn:hover, .finder-btn:focus-visible {
+            background: var(--color-gold, #C9A85A);
+            color: #0d1015;
+        }
+        .finder-results {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 14px;
+        }
+        .finder-card {
+            background: rgba(13, 16, 21, 0.72);
+            border: 1px solid var(--color-border, #334155);
+            border-radius: 6px;
+            padding: 15px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .finder-card h3 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            color: var(--color-text-bright);
+        }
+        .finder-card .f-author {
+            font-size: 0.86rem;
+            color: var(--color-gold, #C9A85A);
+            margin: 2px 0 6px;
+        }
+        .finder-card .f-note {
+            font-size: 0.88rem;
+            line-height: 1.5;
+            color: var(--color-text-muted);
+            margin: 0;
+        }
+        .finder-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 6px;
+        }
+        .finder-tag {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.66rem;
+            padding: 2px 7px;
+            border-radius: 3px;
+            background: rgba(255,255,255,0.06);
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .finder-tag.pg-tag {
+            color: #86efac;
+            background: rgba(34, 197, 94, 0.12);
+        }
+        .finder-tag.warn-tag {
+            color: #fca5a5;
+            background: rgba(239, 68, 68, 0.14);
+        }
+        .finder-card a.f-jump {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-gold, #C9A85A);
+            text-decoration: none;
+            margin-top: 4px;
+        }
+        @media print {
+            body { background: #fff !important; color: #111 !important; }
+            .top-bar, header nav, .guide-jump, #research, #picks, #valor-books, #mine, #questions, #guide-newsletter, footer, .finder-controls, .finder-btn { display: none !important; }
+            .finder-box, .finder-card { background: #fff !important; border: 1px solid #999 !important; color: #111 !important; break-inside: avoid; }
+            .finder-card h3, .finder-card .f-author, .finder-card .f-note { color: #111 !important; }
+        }
     </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Malory — Books, Guides & Essays" />
@@ -428,6 +572,7 @@ gtag('js',new Date());</script>
             <p class="guide-byline">By <a href="about.html">Malory</a> &nbsp;&middot;&nbsp; 16 December 2026</p>
             <p class="guide-first-pick">Gentle reader, as you stare forlornly at a young relative who is proving stubbornly resistant to the joys of the written word, you may be tempted to assume he’s somehow broken. You are mistaken.</p>
             <nav class="guide-jump" aria-label="On this page">
+                <a href="#book-finder">Interactive Book Finder</a>
                 <a href="#research">What the research says</a>
                 <a href="#picks">Adventure picks (ages 8–14)</a>
                 <a href="#valor-books">Valor Books (Raconteur Press)</a>
@@ -435,6 +580,66 @@ gtag('js',new Date());</script>
                 <a href="#questions">Parent questions</a>
                 <a href="#guide-newsletter">Free adventure story</a>
             </nav>
+        </section>
+
+        <section class="genre-section" id="book-finder" aria-label="Interactive Boys' Adventure Book Finder">
+            <h2>Boys’ Adventure Book Finder (Ages 8 to 14)</h2>
+            <p>So there you are, standing in a bookshop, trying to choose a book for your kid. A book they might actually read. Your fingers are hovering over the spines; your eyes are scanning the blurbs … but it’s all hopeless. You’re not a mind-reader. You don’t know which one they’ll like. You can’t even remember their favourite colour, never mind what kind of books they’re into.</p>
+            <p>In desperation, you take out your smartphone and Google ‘books for 11-year-old boy who hates reading’. The screen flashes up some suggestions. You turn to an assistant. ‘Can I have a copy of this, this, this and that?’ you say, pointing at the titles on your screen.</p>
+            <p>The assistant sighs, because they’ve heard this story a million times before: you’re yet another parent who just doesn’t get it. They reach up and pull down three books from the shelf: one by Roald Dahl, one by JK Rowling, and the latest instalment of something involving a preteen detective solving murders in Victorian times using only his wits and a set of magic fingernail clippers.</p>
+            <p>‘They’ll like these,’ they mutter, dead-eyed with resignation. You buy them, take them home, and your kid looks at them for about 15 seconds before tossing them into the corner, where they join last month’s rejected titles, all jumbled together in a dusty pile of disappointment.</p>
+            <p>That’s why I’ve created the Boys’ Adventure Book Finder, which is designed to stop this sort of thing happening. It consists of four simple questions that whittle down the selection according to your son’s age, preferred genre (pirates or spies, etc), preferred tone (humorous or serious) and reading level. It’ll save you two things: (1) ten minutes of aimless browsing followed by a sinking feeling of failure; and (2) £10 on books they won’t read.</p>
+            <p>I’ve tried to keep it light-hearted: after all, bookshop assistants have feelings too, and they don’t want to spend their remaining working life sighing in despair every time you walk through the door. In fact, for their benefit, I’ve also created a simple one-page printout summarising everything on this page into one handy sheet that you can hand to them so they know exactly what you’re looking for. It’s right here on my website, alongside the main Finder itself. And yes, both are free.</p>
+            <p>Here’s hoping it helps. Now, if only I could build an algorithm that magically transports your son to another dimension where he enjoys reading as much as breathing, we’d be laughing. But that’s years away.</p>
+            <p>Below: the Book Finder!</p>
+
+            <div class="finder-box">
+                <div class="finder-eyebrow">Interactive Shop List &middot; 10 Verified Picks</div>
+                <div class="finder-controls">
+                    <div class="finder-field">
+                        <label for="bf-age">Age band</label>
+                        <select id="bf-age">
+                            <option value="all">All ages (8 to 14)</option>
+                            <option value="8-10">Ages 8 to 10</option>
+                            <option value="11-14">Ages 11 to 14</option>
+                        </select>
+                    </div>
+                    <div class="finder-field">
+                        <label for="bf-vibe">Genre / Vibe</label>
+                        <select id="bf-vibe">
+                            <option value="all">All adventures</option>
+                            <option value="action">Action &amp; Spies</option>
+                            <option value="mystery">Mystery</option>
+                            <option value="historical">Historical &amp; War</option>
+                            <option value="scifi">Sci-Fi &amp; Myth</option>
+                        </select>
+                    </div>
+                    <div class="finder-field">
+                        <label for="bf-level">Reading level</label>
+                        <select id="bf-level">
+                            <option value="all">Any reader</option>
+                            <option value="reluctant">Reluctant / fast pace</option>
+                            <option value="confident">Confident / longer</option>
+                        </select>
+                    </div>
+                    <div class="finder-field">
+                        <label for="bf-pg">Content / Tone</label>
+                        <select id="bf-pg">
+                            <option value="all">All content ratings</option>
+                            <option value="pg">Strict PG Only</option>
+                            <option value="edgier">Edgier 11+ OK</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="finder-toolbar">
+                    <span class="finder-count" id="bf-count">Showing 10 of 10 books</span>
+                    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                        <button type="button" class="finder-btn" id="bf-reset">Reset</button>
+                        <button type="button" class="finder-btn" id="bf-print"><i class="fas fa-print" aria-hidden="true"></i> Print 1-Page Shop List</button>
+                    </div>
+                </div>
+                <div class="finder-results" id="bf-results" aria-live="polite"></div>
+            </div>
         </section>
 
         <section class="genre-section" id="research">
@@ -529,6 +734,7 @@ gtag('js',new Date());</script>
         <section class="genre-section">
             <h2>Explore More Guides</h2>
             <div class="related-genres-strip">
+                <a href="schools.html">Schools &amp; Librarians Pack</a>
                 <a href="https://www.racboys.com/?utm_source=malory&amp;utm_medium=referral&amp;utm_campaign=racboys-homeschool-2026" target="_blank" rel="noopener noreferrer">Valor Books (Raconteur Press)</a>
                 <a href="series/boys-own-adventures.html">Boy’s Own Adventures Series</a>
                 <a href="essays/mens-and-boys-reading-statistics.html">Boys’ Reading Statistics</a>
@@ -619,6 +825,63 @@ gtag('js',new Date());</script>
 
         ticker.closest('.scrolling-text-container').addEventListener('mouseenter', () => clearInterval(tickerInterval));
         ticker.closest('.scrolling-text-container').addEventListener('mouseleave', rotateTicker);
+    </script>
+    <script>
+    (function () {
+        var books = [
+            { title: "Stormbreaker (Alex Rider)", author: "Anthony Horowitz", ages: ["8-10", "11-14"], vibes: ["action"], levels: ["reluctant", "confident"], pg: true, ageLabel: "9 to 14", ratingLabel: "PG adventure", note: "Fourteen-year-old recruited by MI6. Short hooks and fast spy missions.", href: "#alex-rider" },
+            { title: "The Ruins of Gorlan (Ranger's Apprentice)", author: "John Flanagan", ages: ["8-10", "11-14"], vibes: ["action", "scifi"], levels: ["confident"], pg: true, ageLabel: "10 to 15", ratingLabel: "PG adventure", note: "Stealth, tracking and fieldcraft in a tight quest fantasy.", href: "#rangers-apprentice" },
+            { title: "The Machine Gunners", author: "Robert Westall", ages: ["11-14"], vibes: ["historical", "action"], levels: ["confident"], pg: false, ageLabel: "11 to 14", ratingLabel: "Wartime grit (11+)", note: "WWII teens defend their town. Written for Westall's 12-year-old son.", href: "#machine-gunners" },
+            { title: "The Lightning Thief (Percy Jackson)", author: "Rick Riordan", ages: ["8-10", "11-14"], vibes: ["scifi", "action"], levels: ["reluctant", "confident"], pg: true, ageLabel: "9 to 13", ratingLabel: "PG funny", note: "Greek gods in modern America with jokes, monsters and brisk pace.", href: "#percy-jackson" },
+            { title: "Holes", author: "Louis Sachar", ages: ["8-10", "11-14"], vibes: ["mystery"], levels: ["reluctant", "confident"], pg: true, ageLabel: "9 to 13", ratingLabel: "PG mystery", note: "Desert camp mystery where every hole in the sand connects.", href: "#holes" },
+            { title: "The Recruit (CHERUB)", author: "Robert Muchamore", ages: ["11-14"], vibes: ["action"], levels: ["reluctant", "confident"], pg: false, ageLabel: "11+", ratingLabel: "Edgier 11+ (swearing)", note: "Undercover teen spies. Includes swearing, violence and grown-up themes.", href: "#cherub" },
+            { title: "Storm-Dragon", author: "Dave Freer (Valor Books)", ages: ["8-10", "11-14"], vibes: ["scifi", "action"], levels: ["confident"], pg: true, ageLabel: "8 to 14", ratingLabel: "Strict PG", note: "Classic boys' adventure from Raconteur Press's Valor Books imprint.", href: "#storm-dragon" },
+            { title: "Fossil Force", author: "Graham Bradley (Valor Books)", ages: ["8-10", "11-14"], vibes: ["scifi", "action"], levels: ["reluctant", "confident"], pg: true, ageLabel: "8 to 14", ratingLabel: "Strict PG", note: "Editor-graded boys' adventure published by Valor Books.", href: "#fossil-force" },
+            { title: "A Boy Against the Boxers", author: "Jacob Sharp (Valor Books)", ages: ["11-14"], vibes: ["historical", "action"], levels: ["confident"], pg: true, ageLabel: "10 to 14", ratingLabel: "Strict PG", note: "Historical adventure written by a former paratrooper and park ranger.", href: "#boy-against-boxers" },
+            { title: "Boy's Own Adventures (3 books)", author: "Malory (Valor Books)", ages: ["8-10", "11-14"], vibes: ["mystery", "action", "scifi"], levels: ["reluctant", "confident"], pg: true, ageLabel: "8 to 14", ratingLabel: "Strict PG (no swearing)", note: "Short chapters, cliffhangers, Felix Jones and submarine peril. Start with Mr Glimm's Skull.", href: "#mine" }
+        ];
+        var ageEl = document.getElementById('bf-age');
+        var vibeEl = document.getElementById('bf-vibe');
+        var lvlEl = document.getElementById('bf-level');
+        var pgEl = document.getElementById('bf-pg');
+        var outEl = document.getElementById('bf-results');
+        var cntEl = document.getElementById('bf-count');
+        function render() {
+            var a = ageEl.value, v = vibeEl.value, l = lvlEl.value, p = pgEl.value;
+            var list = books.filter(function (b) {
+                if (a !== 'all' && b.ages.indexOf(a) === -1) return false;
+                if (v !== 'all' && b.vibes.indexOf(v) === -1) return false;
+                if (l !== 'all' && b.levels.indexOf(l) === -1) return false;
+                if (p === 'pg' && !b.pg) return false;
+                if (p === 'edgier' && b.pg) return false;
+                return true;
+            });
+            cntEl.textContent = 'Showing ' + list.length + ' of ' + books.length + ' books';
+            if (!list.length) {
+                outEl.innerHTML = '<p style="grid-column:1/-1; color:var(--color-text-muted); margin:6px 0;">No exact match for that combination. Try broadening the age band or content filter.</p>';
+                return;
+            }
+            outEl.innerHTML = list.map(function (b) {
+                var rClass = b.pg ? 'pg-tag' : 'warn-tag';
+                return '<div class="finder-card">' +
+                    '<div><h3>' + b.title + '</h3>' +
+                    '<div class="f-author">' + b.author + '</div>' +
+                    '<p class="f-note">' + b.note + '</p>' +
+                    '<div class="finder-tags">' +
+                        '<span class="finder-tag">Ages ' + b.ageLabel + '</span>' +
+                        '<span class="finder-tag ' + rClass + '">' + b.ratingLabel + '</span>' +
+                    '</div></div>' +
+                    '<a class="f-jump" href="' + b.href + '">Read details &darr;</a>' +
+                '</div>';
+            }).join('');
+        }
+        [ageEl, vibeEl, lvlEl, pgEl].forEach(function (el) { el.addEventListener('change', render); });
+        document.getElementById('bf-reset').addEventListener('click', function () {
+            ageEl.value = 'all'; vibeEl.value = 'all'; lvlEl.value = 'all'; pgEl.value = 'all'; render();
+        });
+        document.getElementById('bf-print').addEventListener('click', function () { window.print(); });
+        render();
+    })();
     </script>
     <script src="animations.js" defer></script>
 </body>

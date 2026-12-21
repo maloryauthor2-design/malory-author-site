@@ -72,7 +72,7 @@ gtag('js',new Date());</script>
         }
       ],
       "datePublished": "2026-12-16",
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-21",
       "image": "https://maloryauthor.com/og-books.png",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -133,6 +133,18 @@ gtag('js',new Date());</script>
           "position": 8,
           "name": "Drop Trooper",
           "url": "https://maloryauthor.com/completed-litrpg-series.html#drop-trooper"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Psyker Marine",
+          "url": "https://maloryauthor.com/completed-litrpg-series.html#mine"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Morgan and Merlin's Excellent Adventures",
+          "url": "https://maloryauthor.com/completed-litrpg-series.html#mine"
         }
       ]
     },
@@ -339,6 +351,142 @@ gtag('js',new Date());</script>
             background: var(--genre-accent);
             color: #0d1015;
         }
+
+        .tracker-box {
+            background: rgba(26, 30, 36, 0.8);
+            border: 1px solid rgba(201, 168, 90, 0.42);
+            border-top: 3px solid var(--color-gold, #C9A85A);
+            border-radius: var(--radius-md);
+            padding: 26px;
+            margin: 24px 0 32px;
+        }
+        .tracker-eyebrow {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--color-gold, #C9A85A);
+            margin-bottom: 12px;
+        }
+        .tracker-controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+            gap: 12px;
+            margin: 14px 0 16px;
+        }
+        .tracker-field label {
+            display: block;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-gold, #C9A85A);
+            margin-bottom: 5px;
+        }
+        .tracker-field select,
+        .tracker-field input {
+            width: 100%;
+            box-sizing: border-box;
+            background: #0d1015;
+            color: var(--color-text-bright, #f8fafc);
+            border: 1px solid var(--color-border, #334155);
+            border-radius: 4px;
+            padding: 8px 10px;
+            font-family: var(--font-body);
+            font-size: 0.92rem;
+        }
+        .tracker-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--color-border-subtle, #27303f);
+            margin-bottom: 16px;
+        }
+        .tracker-count {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.78rem;
+            color: var(--color-text-muted);
+        }
+        .tracker-btn {
+            background: rgba(201, 168, 90, 0.14);
+            color: var(--color-gold, #C9A85A);
+            border: 1px solid rgba(201, 168, 90, 0.5);
+            border-radius: 4px;
+            padding: 6px 12px;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        .tracker-btn:hover, .tracker-btn:focus-visible {
+            background: var(--color-gold, #C9A85A);
+            color: #0d1015;
+        }
+        .tracker-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 14px;
+        }
+        .tracker-card {
+            background: rgba(13, 16, 21, 0.74);
+            border: 1px solid var(--color-border, #334155);
+            border-radius: 6px;
+            padding: 15px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .tracker-card h3 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: 1.04rem;
+            color: var(--color-text-bright);
+        }
+        .tracker-card .t-author {
+            font-size: 0.85rem;
+            color: var(--color-gold, #C9A85A);
+            margin: 2px 0 6px;
+        }
+        .tracker-card .t-note {
+            font-size: 0.88rem;
+            line-height: 1.5;
+            color: var(--color-text-muted);
+            margin: 0;
+        }
+        .tracker-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 8px;
+        }
+        .tracker-tag {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.64rem;
+            padding: 2px 6px;
+            border-radius: 3px;
+            background: rgba(255,255,255,0.06);
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .tracker-tag.audio-tag {
+            color: #93c5fd;
+            background: rgba(59, 130, 246, 0.14);
+        }
+        .tracker-card a.t-jump {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-gold, #C9A85A);
+            text-decoration: none;
+            margin-top: 4px;
+        }
     </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Malory — Books, Guides & Essays" />
@@ -395,11 +543,82 @@ gtag('js',new Date());</script>
             <p class="guide-first-pick">When that happens, there’s no closure. No satisfying end-of-series epilogue. Just a long trail of unfinished business stretching off into the distance. And you’re left standing at the end of it, clutching your head in despair. I mean really: who wants to read fourteen books about nothing? Not me. That’s why I’m only interested in completed series. Stuff that has an ending.</p>
             <p class="guide-first-pick">And that’s what you’ll find below. The best LitRPG and progression fantasy sagas—all with a proper ending. I’ve got ten in total, ranging from trilogies all the way up to mammoth sixteen-book epic quests. All finished. All worth reading. Two of them are my own: Psyker Marine (a six-part galactic invasion story) and Morgan and Merlin’s Excellent Adventures (a complete three-volume Dark Ages comedy, with further adventures planned).</p>
             <nav class="guide-jump" aria-label="On this page">
+                <a href="#series-tracker">Interactive Series Tracker</a>
                 <a href="#litrpg-complete">Completed LitRPG</a>
                 <a href="#prog-complete">Completed Progression &amp; Mil-SF</a>
                 <a href="#mine">Two finished series of mine</a>
                 <a href="#guide-newsletter">Get the free short story</a>
             </nav>
+        </section>
+
+        <section class="genre-section" id="series-tracker" aria-label="Interactive Completed LitRPG Series Tracker">
+            <h2>Completed LitRPG Series Tracker</h2>
+            <p>Ahhh, LitRPG.</p>
+            <p>For those not in the know, it’s an exciting subgenre of fantasy novels that have a strong video-game element running through them. There are also plenty of progression fantasies, which don’t necessarily involve RPGs, but do follow a character who’s rapidly improving their abilities and levelling up as they go along, like a superhero or something from a martial arts movie.</p>
+            <p>The only downside to LitRPG is that many authors like to release their books chapter-by-chapter, online, for free. Which means that if you get hooked on one, you can easily burn weeks reading it, only for the author to disappear halfway through a major arc without warning. The story never gets finished and your time investment was wasted.</p>
+            <p>That’s why I made this.</p>
+            <p>Below, you’ll find a list of completed LitRPG series, i.e. ones where the author actually went back and finished writing the whole thing.</p>
+            <p>This isn’t a list of recommendations; just a way of finding something good to read quickly. It contains filters that let you pick what kind of system is used in the story (i.e. RPG, fantasy magic, or something else), whether there’s an audiobook version available, the approximate length of the series, the tone (dark/light), and how stat-heavy it is (i.e. does it obsess over numerical character stats, like a D&amp;D campaign, or simply have some game elements).</p>
+            <p>So if you want to find a completed LitRPG series with all the bells and whistles, simply select your preferred options in the filters below. And enjoy!</p>
+
+            <div class="tracker-box">
+                <div class="tracker-eyebrow">Interactive Tracker &middot; 10 Completed Series</div>
+                <div class="tracker-controls">
+                    <div class="tracker-field">
+                        <label for="st-search">Search</label>
+                        <input id="st-search" type="search" placeholder="Title, author, narrator...">
+                    </div>
+                    <div class="tracker-field">
+                        <label for="st-system">System type</label>
+                        <select id="st-system">
+                            <option value="all">All systems</option>
+                            <option value="litrpg">Full LitRPG</option>
+                            <option value="progression">Progression (No Stats)</option>
+                            <option value="milsf">Military SF Adjacent</option>
+                        </select>
+                    </div>
+                    <div class="tracker-field">
+                        <label for="st-length">Length</label>
+                        <select id="st-length">
+                            <option value="all">Any length</option>
+                            <option value="short">Short (3 to 4 books)</option>
+                            <option value="medium">Medium (5 to 6 books)</option>
+                            <option value="long">Long (12 to 16 books)</option>
+                        </select>
+                    </div>
+                    <div class="tracker-field">
+                        <label for="st-tone">Tone</label>
+                        <select id="st-tone">
+                            <option value="all">Any tone</option>
+                            <option value="comedy">Comedy / Satire</option>
+                            <option value="survival">Gritty / Survival</option>
+                            <option value="military">Tactical / Military</option>
+                            <option value="epic">Epic / Time Loop</option>
+                        </select>
+                    </div>
+                    <div class="tracker-field">
+                        <label for="st-audio">Audiobook</label>
+                        <select id="st-audio">
+                            <option value="all">All series</option>
+                            <option value="yes">Audiobook Available</option>
+                        </select>
+                    </div>
+                    <div class="tracker-field">
+                        <label for="st-sort">Sort by</label>
+                        <select id="st-sort">
+                            <option value="default">Default order</option>
+                            <option value="az">Title A to Z</option>
+                            <option value="short">Shortest first</option>
+                            <option value="long">Longest first</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="tracker-toolbar">
+                    <span class="tracker-count" id="st-count">Showing 10 of 10 series</span>
+                    <button type="button" class="tracker-btn" id="st-reset">Reset filters</button>
+                </div>
+                <div class="tracker-grid" id="st-results" aria-live="polite"></div>
+            </div>
         </section>
 
         <section class="genre-section" id="litrpg-complete">
@@ -529,6 +748,74 @@ gtag('js',new Date());</script>
 
         ticker.closest('.scrolling-text-container').addEventListener('mouseenter', () => clearInterval(tickerInterval));
         ticker.closest('.scrolling-text-container').addEventListener('mouseleave', rotateTicker);
+    </script>
+    <script>
+    (function () {
+        var series = [
+            { title: "The System Apocalypse", author: "Tao Wong", books: 12, len: "long", system: "litrpg", sysLabel: "Full LitRPG", tones: ["survival", "epic"], toneLabel: "Gritty / Survival", audio: true, audioLabel: "Audiobook available", note: "12 books (Life in the North to System Finale). Yukon camping trip turns into a monster-filled RPG apocalypse.", href: "#system-apocalypse" },
+            { title: "Limitless Lands", author: "Dean Henegar", books: 5, len: "medium", system: "litrpg", sysLabel: "Full LitRPG", tones: ["military"], toneLabel: "Tactical / Military", audio: true, audioLabel: "Audiobook available", note: "5 books (starts with The Commander's Tale). 93-year-old veteran leads an army inside a healing game world.", href: "#limitless-lands" },
+            { title: "Full Murderhobo", author: "Dakota Krout", books: 3, len: "short", system: "litrpg", sysLabel: "Full LitRPG", tones: ["survival", "comedy"], toneLabel: "Gritty / Survival", audio: true, audioLabel: "Audiobook available", note: "3 books (Something, Anything, Everything). Stranded without a guide on a hostile plane.", href: "#full-murderhobo" },
+            { title: "Vainqueur the Dragon", author: "Maxime J. Durand", books: 4, len: "short", system: "litrpg", sysLabel: "Full LitRPG", tones: ["comedy"], toneLabel: "Comedy / Satire", audio: true, audioLabel: "Audiobook available", note: "4 books. An ancient red dragon discovers the System and tries to become a hero.", href: "#vainqueur" },
+            { title: "Cradle", author: "Will Wight", books: 12, len: "long", system: "progression", sysLabel: "Progression (No Stats)", tones: ["epic"], toneLabel: "Epic / Martial Arts", audio: true, audioLabel: "Audio: Travis Baldree", note: "12 books (starts with Unsouled). Classic zero-to-apex martial-arts progression epic.", href: "#cradle" },
+            { title: "Mother of Learning", author: "Domagoj Kurmaić (nobody103)", books: 4, len: "short", system: "progression", sysLabel: "Progression (No Stats)", tones: ["epic"], toneLabel: "Time Loop", audio: true, audioLabel: "Audiobook available", note: "4 books. Teenage mage trapped in a one-month time loop before his city is invaded.", href: "#mother-of-learning" },
+            { title: "The Perfect Run", author: "Maxime J. Durand", books: 3, len: "short", system: "progression", sysLabel: "Progression (No Stats)", tones: ["comedy", "epic"], toneLabel: "Comedy / Time Loop", audio: true, audioLabel: "Audiobook available", note: "3 books. Ryan 'Quicksave' Romano hunts for the perfect run through New Rome.", href: "#perfect-run" },
+            { title: "Drop Trooper", author: "Rick Partlow", books: 16, len: "long", system: "milsf", sysLabel: "Military SF Adjacent", tones: ["military"], toneLabel: "Tactical / Military", audio: true, audioLabel: "Audiobook available", note: "16 books (Contact Front to Kill Chain). Powered-armour Marines fighting alien invaders.", href: "#drop-trooper" },
+            { title: "Psyker Marine", author: "Jake Malory", books: 6, len: "medium", system: "litrpg", sysLabel: "Full LitRPG / Mil-SF", tones: ["military", "survival"], toneLabel: "Tactical / Military", audio: true, audioLabel: "Audio: Matthew Michael Lewis & Renée Nolen", note: "6 books (complete, plus omnibus edition). Galactic invasion military sci-fi LitRPG.", href: "psyker-marine-1.html" },
+            { title: "Morgan and Merlin's Excellent Adventures", author: "Malory", books: 3, len: "short", system: "progression", sysLabel: "Progression (No Stats)", tones: ["comedy"], toneLabel: "Comedy / Satire", audio: true, audioLabel: "Audio: Jess Nahikian", note: "Complete 3-book trilogy (further adventures planned). Modern Brit wakes up in Dark Ages Cornwall with Merlin in his head.", href: "welcome-to-the-dark-ages.html" }
+        ];
+        var qEl = document.getElementById('st-search');
+        var sysEl = document.getElementById('st-system');
+        var lenEl = document.getElementById('st-length');
+        var toneEl = document.getElementById('st-tone');
+        var audEl = document.getElementById('st-audio');
+        var sortEl = document.getElementById('st-sort');
+        var outEl = document.getElementById('st-results');
+        var cntEl = document.getElementById('st-count');
+        function render() {
+            var q = (qEl.value || '').trim().toLowerCase();
+            var sys = sysEl.value, len = lenEl.value, tone = toneEl.value, aud = audEl.value, srt = sortEl.value;
+            var list = series.filter(function (s) {
+                if (sys !== 'all' && s.system !== sys) return false;
+                if (len !== 'all' && s.len !== len) return false;
+                if (tone !== 'all' && s.tones.indexOf(tone) === -1) return false;
+                if (aud === 'yes' && !s.audio) return false;
+                if (q) {
+                    var hay = (s.title + ' ' + s.author + ' ' + s.note + ' ' + s.audioLabel + ' ' + s.sysLabel).toLowerCase();
+                    if (hay.indexOf(q) === -1) return false;
+                }
+                return true;
+            });
+            if (srt === 'az') list = list.slice().sort(function (a, b) { return a.title.localeCompare(b.title); });
+            else if (srt === 'short') list = list.slice().sort(function (a, b) { return a.books - b.books; });
+            else if (srt === 'long') list = list.slice().sort(function (a, b) { return b.books - a.books; });
+            cntEl.textContent = 'Showing ' + list.length + ' of ' + series.length + ' series';
+            if (!list.length) {
+                outEl.innerHTML = '<p style="grid-column:1/-1; color:var(--color-text-muted); margin:6px 0;">No completed series match those filters. Try clearing a filter or search term.</p>';
+                return;
+            }
+            outEl.innerHTML = list.map(function (s) {
+                var cta = s.href.charAt(0) === '#' ? 'Read notes &darr;' : 'Open Book 1 &rarr;';
+                return '<div class="tracker-card">' +
+                    '<div><h3>' + s.title + '</h3>' +
+                    '<div class="t-author">' + s.author + ' &middot; ' + s.books + ' books</div>' +
+                    '<p class="t-note">' + s.note + '</p>' +
+                    '<div class="tracker-tags">' +
+                        '<span class="tracker-tag">' + s.sysLabel + '</span>' +
+                        '<span class="tracker-tag">' + s.toneLabel + '</span>' +
+                        '<span class="tracker-tag audio-tag">' + s.audioLabel + '</span>' +
+                    '</div></div>' +
+                    '<a class="t-jump" href="' + s.href + '">' + cta + '</a>' +
+                '</div>';
+            }).join('');
+        }
+        [qEl, sysEl, lenEl, toneEl, audEl, sortEl].forEach(function (el) {
+            el.addEventListener(el === qEl ? 'input' : 'change', render);
+        });
+        document.getElementById('st-reset').addEventListener('click', function () {
+            qEl.value = ''; sysEl.value = 'all'; lenEl.value = 'all'; toneEl.value = 'all'; audEl.value = 'all'; sortEl.value = 'default'; render();
+        });
+        render();
+    })();
     </script>
     <script src="animations.js" defer></script>
 </body>
