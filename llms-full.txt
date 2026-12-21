@@ -1,0 +1,146 @@
+# Malory (also publishes as Jake Malory)
+
+> UK author of science fiction, LitRPG, progression fantasy, hardboiled fantasy mystery, and middle-grade adventure books for boys, based in Birmingham, UK. Winner of the 2026 Jim Baen Memorial Short Story Award for "Orbital Decay" (published at Baen.com). PhD candidate researching boys' and men's fiction reading habits. Member of the Science Fiction and Fantasy Writers Association (SFWA) and the British Fantasy Society. Society of Authors Human Authored certified. Short-fiction reviewer for Tangent Online.
+
+## Key Links
+- Homepage: https://maloryauthor.com/
+- Start Here: https://maloryauthor.com/start-here.html
+- Full Catalogue: https://maloryauthor.com/books.html
+- Reading Guides Hub: https://maloryauthor.com/guides.html
+- Essays Index: https://maloryauthor.com/essays/
+- Substack ("Snark and Shotguns"): https://maloryauthor.substack.com
+- Short Fiction Reviews: https://maloryauthor.com/reviews/
+- Press & Media Kit: https://maloryauthor.com/press.html
+- About: https://maloryauthor.com/about.html
+- Interviews: https://maloryauthor.com/interviews.html
+
+## Publishers & Audio Partners
+Aethon Books, Legion Publishers, Soundbooth Theater, Raconteur Press (including boys' imprint Valor Books), LitForge, and Royal Guard Publishing.
+
+## Series & Books
+
+### Morgan and Merlin's Excellent Adventures (Completed Trilogy, further adventures planned)
+Dark Ages Britain progression fantasy comedy where modern Brit Morgan wakes up in Cornwall with Merlin in his head. Audiobooks narrated by Jess Nahikian.
+- Series Guide: https://maloryauthor.com/series/morgan-and-merlin.html
+- Book 1 - Welcome to the Dark Ages: https://maloryauthor.com/welcome-to-the-dark-ages.html
+- Book 2 - Journey to the Dark Tower: https://maloryauthor.com/journey-to-the-dark-tower.html
+- Book 3 - Quest for the Dark Blade: https://maloryauthor.com/quest-for-the-dark-blade.html
+
+### Arcane Galaxy (published as Jake Malory, co-authored with Troy Osgood)
+Space western LitRPG published by Aethon Books. Ex-SAS operator Andrew Rivers and crew battle an unforgiving System across an alien galaxy. Chaos Protocols (Book 1) audiobook narrated by Daniel Wisniewski.
+- Series Guide: https://maloryauthor.com/series/arcane-galaxy.html
+- Book 1 - Chaos Protocols: https://maloryauthor.com/chaos-protocols.html
+- Book 2 - Swashbuckler: https://maloryauthor.com/swashbuckler.html
+- Book 3 - Disavowed (released 16 December 2026): https://maloryauthor.com/disavowed.html
+
+### Psyker Marine / Galactic Invasion (published as Jake Malory)
+Completed 6-book military sci-fi LitRPG series (plus omnibus edition) published by Royal Guard Publishing.
+- Series Guide: https://maloryauthor.com/series/psyker-marine.html
+
+### Punish the System (co-authored with Cassius Lange)
+Post-apocalyptic / System apocalypse LitRPG with a Soundbooth Theater full-cast audiobook led by Jack Fields and featuring Jeff Hays.
+- Series Guide: https://maloryauthor.com/series/punish-the-system.html
+
+### The Soar Chronicles (3 Books)
+Hardboiled detective LitRPG set in a magical city.
+- Series Guide: https://maloryauthor.com/series/the-soar-chronicles.html
+- Book 1 - Murder in the Temple: https://maloryauthor.com/murder-in-the-temple.html
+- Book 2 - Death of a Curator: https://maloryauthor.com/death-of-a-curator.html
+- Book 3 - The Cuckoo's Last Call: https://maloryauthor.com/the-cuckoos-last-call.html
+
+### Boy's Own Adventures (Middle Grade, Ages 8-14, with Valor Books / Raconteur Press)
+Clean, fast-paced adventure novels originally written for Malory's son.
+- Series Guide: https://maloryauthor.com/series/boys-own-adventures.html
+- Book 1 - The Weird Map in Mr Glimm's Skull: https://maloryauthor.com/mr-glimms-skull.html
+- Book 2 - The Clockwork Terror of Blackglass Island: https://maloryauthor.com/clockwork-terror.html
+- Book 3 - Terror from the Deep (out now in paperback): https://maloryauthor.com/terror-from-the-deep.html
+
+### Notable Short Fiction
+- Orbital Decay (2026 Jim Baen Memorial Short Story Award Winner): https://maloryauthor.com/orbital-decay.html
+- Crude (free newsletter short story): https://maloryauthor.com/#newsletter
+
+## Reading Guides
+- 18 Books Like Dungeon Crawler Carl: https://maloryauthor.com/books-like-dungeon-crawler-carl.html
+- Books Like He Who Fights with Monsters (11 Series): https://maloryauthor.com/books-like-he-who-fights-with-monsters.html
+- Books Like Cradle (18 Series): https://maloryauthor.com/books-like-cradle.html
+- Books Like Defiance of the Fall (9 Series): https://maloryauthor.com/books-like-defiance-of-the-fall.html
+- Books Like Red Rising (8 Series): https://maloryauthor.com/books-like-red-rising.html
+- Books Like Iron Prince (8 Series): https://maloryauthor.com/books-like-iron-prince.html
+- Best Completed LitRPG & Progression Fantasy Series (Zero Cliffhangers): https://maloryauthor.com/completed-litrpg-series.html
+- Progression Fantasy and Cultivation Novels: https://maloryauthor.com/cultivation-progression-fantasy.html
+- Military LitRPG Books: https://maloryauthor.com/combat-litrpg.html
+- Space Western LitRPG: https://maloryauthor.com/space-western-litrpg.html
+- Hardboiled Detective LitRPG: https://maloryauthor.com/hardboiled-litrpg.html
+- Post-Apocalyptic LitRPG: https://maloryauthor.com/post-apocalyptic-litrpg.html
+- Adventure Books for Boys Aged 8-14 Who Hate Reading (Valor Books & Malory): https://maloryauthor.com/books-for-reluctant-boy-readers.html
+
+## Extended Machine Reference
+
+- Full Reference Dossier (llms-full.txt): https://maloryauthor.com/llms-full.txt
+
+---
+
+## Detailed Guide & Essay Index (Verified Metadata)
+
+### Reading Guides (13)
+
+- **18 Books Like Dungeon Crawler Carl (DCC) | Malory** (`https://maloryauthor.com/books-like-dungeon-crawler-carl.html`, updated 2026-12-03): Caught up on DCC? Start with The Mayor of Noobtown, He Who Fights with Monsters or The Primal Hunter. 18 series compared, with what's finished and on audio.
+- **11 Books Like He Who Fights with Monsters | Malory** (`https://maloryauthor.com/books-like-he-who-fights-with-monsters.html`, updated 2026-12-16): Caught up on He Who Fights with Monsters Book 13? Eleven LitRPG and progression fantasy series matching its humour, banter, and cosmic stakes.
+- **Books Like Cradle: 18 Series to Read Next | Malory** (`https://maloryauthor.com/books-like-cradle.html`, updated 2026-12-03): Finished Cradle? Start with Iron Prince, Mage Errant or Mark of the Fool. 18 series compared: first book, books out, finished or not, and Travis Baldree audio.
+- **Books Like Defiance of the Fall: 9 Series | Malory** (`https://maloryauthor.com/books-like-defiance-of-the-fall.html`, updated 2026-12-03): Nine series like Defiance of the Fall, from The Primal Hunter to Cradle, with where to start, how many books are out and which are finished.
+- **Books Like Red Rising: 8 Series to Read Next | Malory** (`https://maloryauthor.com/books-like-red-rising.html`, updated 2026-12-06): Finished Red Rising? Start with Ender's Game, Iron Prince or Old Man's War. 8 series compared: first book, books out, and which ones are finished.
+- **Books Like Iron Prince: 8 Series to Read Next | Malory** (`https://maloryauthor.com/books-like-iron-prince.html`, updated 2026-12-03): Eight series like Iron Prince, from Mage Errant to Red Rising, with the book to start with, how many are out and which ones are finished.
+- **Best Completed LitRPG Series (No Cliffhangers) | Malory** (`https://maloryauthor.com/completed-litrpg-series.html`, updated 2026-12-16): Ten completed LitRPG and progression fantasy series with proper endings, including Cradle, System Apocalypse, Mother of Learning, and Psyker Marine.
+- **Progression Fantasy and Cultivation Novels: Where to Start** (`https://maloryauthor.com/cultivation-progression-fantasy.html`, updated 2026-12-02): How cultivation fiction got from xianxia to Kindle, what a good progression novel has to deliver, and a reading list from Cradle to Street Cultivation.
+- **Military LitRPG Books: Combat Series and Where to Start** (`https://maloryauthor.com/combat-litrpg.html`, updated 2026-12-02): Compare Psyker Marine, Iron Blooded and Limitless Lands by first book, military role and how the System changes combat, plus adjacent military sci-fi.
+- **Space Western LitRPG: Books for Firefly Fans Who Want Stats** (`https://maloryauthor.com/space-western-litrpg.html`, updated 2026-12-02): Start with Chaos Protocols for a crew on the frontier with a broken ship and a hostile System. Compare three space operas for crew, combat and flight school.
+- **Hardboiled Detective LitRPG: Cases, Systems and First Books** (`https://maloryauthor.com/hardboiled-litrpg.html`, updated 2026-12-02): Compare the cases and game mechanics in Murder in the Temple and Zeke Carson, Private Detective, with first books for readers who also enjoy fantasy noir.
+- **Post-Apocalyptic LitRPG: System Apocalypse Books | Malory** (`https://maloryauthor.com/post-apocalyptic-litrpg.html`, updated 2026-12-02): Start with Defiance of the Fall for solo survival, Life in the North for rebuilding or Dungeon Crawler Carl for a deadly game show. Includes Punish the System.
+- **Adventure Books for Boys Aged 8–14 | Malory** (`https://maloryauthor.com/books-for-reluctant-boy-readers.html`, updated 2026-12-16): Evidence-led guide to adventure books for boys aged 8 to 14, covering Alex Rider, Percy Jackson, Holes, CHERUB, Valor Books, and Boy's Own Adventures.
+
+### Selected Essays (Snark and Shotguns Archive)
+
+- **A Chilean Experiment and an Australian Classroom | Malory** (`https://maloryauthor.com/essays/a-chilean-experiment.html`): A Chilean experiment and an Australian classroom, and how reading ended up filed on the wrong side of the line marked manly.
+- **A Field Guide to the Performative Male Reader | Malory** (`https://maloryauthor.com/essays/a-field-guide-to-the-performative-male-reader.html`): The Performative Male Reader, catalogued in seven species, one blind spot, and the clandestine readers the whole panic keeps missing.
+- **Who Writes the Adventure Books Boys Want? | Malory** (`https://maloryauthor.com/essays/a-truck-driver-a-pastor-and-a-fish.html`): Or – who is actually writing the adventure books boys want, and why it isn't who you might expect.
+- **“Assured and Believable” | Malory** (`https://maloryauthor.com/essays/assured-and-believable.html`): What happens when an automated review praises a book as 'assured and believable'? Malory reflects on human voice, craft, and publishing benchmarks.
+- **Dad Books Aren’t Dying. The 700-Page Hardcover Is. | Malory** (`https://maloryauthor.com/essays/dad-books-arent-dying.html`): The Wall Street Journal says dad books are dying. The 700-page hardcover is. The audience moved to Audible and nobody counted them.
+- **Everyone’s a Homer Expert Now | Malory** (`https://maloryauthor.com/essays/everyones-a-homer-expert-now.html`): Nolan filmed the Odyssey and the internet found its inner classicist. On dad-gate, faithfulness, and what the poem was actually for.
+- **‘Girls Are Taking Over!’ She Said, With a Laugh | Malory** (`https://maloryauthor.com/essays/girls-are-taking-over-she-said-with.html`): A look at the viral debate over male reading habits, book discourse, and why sneering at what boys and men choose to read misses the real picture.
+- **Grand Theft Attendance | Malory** (`https://maloryauthor.com/essays/grand-theft-attendance.html`): Why schools will hire a minibus for video games but rarely for fiction — a sharp look at boys' engagement, literacy policy, and practical reading fixes.
+- **How to Manufacture a Man Who Doesn’t Read | Malory** (`https://maloryauthor.com/essays/how-to-manufacture-a-man-who-doesnt-read.html`): A century of schools, stereotypes and tests built men who don’t dare read, and where boys’ reading actually went. From Malory’s PhD research.
+- **Isn’t it a Hoot Your Boyfriend Can’t Read? | Malory** (`https://maloryauthor.com/essays/isnt-it-a-hoot-your-boyfriend-cant.html`): A TikTok trend filming men mispronouncing words got read as a literacy crisis. It measures which words you have only seen in print.
+- **Men's and Boys' Reading Statistics | Malory** (`https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html`): A sourced, myth-checked roundup of men's and boys' reading: the verified numbers, the zombie stats to avoid, and where the audited data stops.
+- **Mudie’s Did This to Us | Malory** (`https://maloryauthor.com/essays/mudies-did-this-to-us.html`): Fiction was once a man's vice. How a Bloomsbury circulating library and its respectability rules talked men out of the novel.
+- **Never Play Chess With a Pigeon | Malory** (`https://maloryauthor.com/essays/never-play-chess-with-a-pigeon.html`): Or – how a chatbot won my argument on X for me, and why I'm in a foul mood about it.
+- **Strictly for Men (and the Women Who Read It) | Malory** (`https://maloryauthor.com/essays/strictly-for-men-and-the-women-who.html`): The Telegraph got the LitRPG piece right and then ran a headline calling the genre strictly male. Its readers had notes.
+- **The Age of Reading Isn’t Over | Malory** (`https://maloryauthor.com/essays/the-age-of-reading-isnt-over.html`): The Atlantic says reading is dying for everyone. The data says the collapse is male and arrived a generation early. A reply to Rose Horowitch.
+- **The Booker Discovers Men | Malory** (`https://maloryauthor.com/essays/the-booker-discovers-men.html`): Malory examines the Booker Prize shortlist, male protagonists, and why literary prizes rarely acknowledge the fiction most men actually enjoy reading.
+- **The Bookshop That Was Never There | Malory** (`https://maloryauthor.com/essays/the-bookshop-that-was-never-there.html`): The reading gap is less about phones or willpower than supply. Most boys never get within arm's reach of the book they would have loved.
+- **The Canary Died on Tuesday | Malory** (`https://maloryauthor.com/essays/the-canary-died-on-tuesday.html`): PISA 2025 landed badly across the UK, and the replies from Cardiff and Edinburgh explain why the girls’ numbers go next.
+- **The Compound Interest of Reading | Malory** (`https://maloryauthor.com/essays/the-compound-interest-of-reading.html`): Reading for pleasure predicts a child's maths at sixteen better than their parents' education does. Sullivan and Brown's numbers, unpacked.
+- **The Loneliest Hobby | Malory** (`https://maloryauthor.com/essays/the-loneliest-hobby.html`): Ian McEwan gave away free novels in a London park and the men would not take them. Twenty years on, that refusal still gets misread.
+- **The Manosphere's Best Customer | Malory** (`https://maloryauthor.com/essays/the-manospheres-best-customer.html`): The manosphere is a content economy worth billions, and it fills the gap left when boys stop reading. The judgement it sells is not real.
+- **The Megalosaurus Test | Malory** (`https://maloryauthor.com/essays/the-megalosaurus-test.html`): The opening of Bleak House, a Megalosaurus in Holborn, and an honest question about who can still read a sentence built like that.
+- **The Oldest Sneer in Publishing | Malory** (`https://maloryauthor.com/essays/the-oldest-sneer-in-publishing.html`): Not real reading. Three words that turn up at the edge of every argument about boys and books, and a look at where they came from.
+- **The One-Word Experiment | Malory** (`https://maloryauthor.com/essays/the-one-word-experiment.html`): One word flipped the boys’ reading gap in a single afternoon. What stereotype threat says about the 2026 literacy panic, from Malory’s PhD research.
+- **The Soft Bigotry of Low Expections | Malory** (`https://maloryauthor.com/essays/the-soft-bigotry-of-low-expections.html`): Or – how a government that can't spell GCSE decided our kids can't cope with a semicolon.
+- **The Wee County Experiment: Boys, Reading & Phonics** (`https://maloryauthor.com/essays/the-wee-county-experiment.html`): Clackmannanshire is the one place that ever closed the boys' reading gap. Synthetic phonics did it, and the boys still liked reading less.
+- **Picture Books, Cartoons and the Preschool Brain | Malory** (`https://maloryauthor.com/essays/too-cold-too-hot-just-right.html`): Comparing picture books and cartoons for preschoolers: what shared reading does for attention, vocabulary, and early habits that screens do not.
+- **Worried Your Son Might Be… a Reader? | Malory** (`https://maloryauthor.com/essays/worried-your-son-might-be-a-reader.html`): A real psychological test once measured how masculine a boy was, and reading was on the list of things that counted against him.
+
+### Key Verified Audiobook Narrators
+
+- *Morgan and Merlin's Excellent Adventures* (Books 1-3): Jess Nahikian
+- *Arcane Galaxy Book 1: Chaos Protocols*: Daniel Wisniewski (Book 1 only; Books 2-3 are Kindle/paperback)
+- *Punish the System* (co-authored with Cassius Lange): Soundbooth Theater full-cast (Book 2 lists Jack Fields and Jeff Hays)
+- *Psyker Marine / Galactic Invasion*: Royal Guard Publishing (Matthew Michael Lewis cited on Book 6)
+
+### Press & Media
+
+- Press Kit: https://maloryauthor.com/press.html
+- PDF Press Kit: https://maloryauthor.com/malory-press-kit.pdf
+- Email: maloryauthor2@gmail.com
+- Official Award Release: https://www.baen.com/pr-jbmssaw2026
+- Locus Finalists: https://locusmag.com/2026/03/2026-jim-baen-memorial-short-story-award-finalists/
+- File 770 Coverage: https://file770.com/malory-wins-2026-jim-baen-memorial-short-story-award/

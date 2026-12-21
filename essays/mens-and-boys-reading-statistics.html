@@ -44,28 +44,62 @@ gtag('js',new Date());</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Men's and Boys' Reading Statistics: What the Data Actually Says",
-  "description": "A sourced, myth-checked roundup of men's and boys' reading: the verified numbers, the zombie stats to avoid, and where the audited data stops.",
-  "author": {
-    "@type": "Person",
-    "name": "Malory",
-    "url": "https://maloryauthor.com/about.html",
-    "@id": "https://maloryauthor.com/about.html#malory"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Malory",
-    "url": "https://maloryauthor.com"
-  },
-  "datePublished": "2026-06-14",
-  "mainEntityOfPage": "https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html",
-  "sameAs": "https://maloryauthor.substack.com/p/mens-and-boys-reading-statistics",
-  "articleSection": "Research",
-  "image": "https://maloryauthor.com/og-image.jpg",
-  "dateModified": "2026-12-02"
+  "@graph": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Men's and Boys' Reading Statistics: What the Data Actually Says",
+      "description": "A sourced, myth-checked roundup of men's and boys' reading: the verified numbers, the zombie stats to avoid, and where the audited data stops.",
+      "author": {
+        "@type": "Person",
+        "name": "Malory",
+        "url": "https://maloryauthor.com/about.html",
+        "@id": "https://maloryauthor.com/about.html#malory"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Malory",
+        "url": "https://maloryauthor.com"
+      },
+      "datePublished": "2026-06-14",
+      "mainEntityOfPage": "https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html",
+      "sameAs": "https://maloryauthor.substack.com/p/mens-and-boys-reading-statistics",
+      "articleSection": "Research",
+      "image": "https://maloryauthor.com/og-image.jpg",
+      "dateModified": "2026-12-02",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".essay-eyebrow"
+        ]
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Men's and Boys' Reading Statistics (Compiled 2026)",
+      "description": "Compiled UK and international statistics on boys' and men's fiction reading habits, enjoyment, and attainment with primary source citations.",
+      "url": "https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html",
+      "creator": {
+        "@id": "https://maloryauthor.com/about.html#malory"
+      },
+      "keywords": [
+        "boys reading statistics",
+        "male reading decline",
+        "literacy gender gap",
+        "National Literacy Trust",
+        "PIRLS"
+      ],
+      "citation": [
+        "National Literacy Trust, Children and young people's reading in 2026",
+        "IEA, PIRLS 2021 International Results in Reading (2023)",
+        "Sullivan & Brown (2015), British Educational Research Journal",
+        "Pansu et al. (2016), Journal of Experimental Social Psychology"
+      ]
+    }
+  ]
 }
-    </script>
+</script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,10 +195,32 @@ gtag('js',new Date());</script>
         "@type": "Thing",
         "name": "Men's and boys' reading"
       }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Men's and Boys' Reading Statistics (Compiled 2026)",
+      "description": "Compiled UK and international statistics on boys' and men's fiction reading habits, enjoyment, and attainment with primary source citations.",
+      "url": "https://maloryauthor.com/essays/mens-and-boys-reading-statistics.html",
+      "creator": {
+        "@id": "https://maloryauthor.com/about.html#malory"
+      },
+      "keywords": [
+        "boys reading statistics",
+        "male reading decline",
+        "literacy gender gap",
+        "National Literacy Trust",
+        "PIRLS"
+      ],
+      "citation": [
+        "National Literacy Trust, Children and young people's reading in 2026",
+        "IEA, PIRLS 2021 International Results in Reading (2023)",
+        "Sullivan & Brown (2015), British Educational Research Journal",
+        "Pansu et al. (2016), Journal of Experimental Social Psychology"
+      ]
     }
   ]
 }
-    </script>
+</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -362,6 +418,8 @@ gtag('js',new Date());</script>
         @media (prefers-reduced-motion: reduce) { .vid-frame img, .vid-frame .vid-play { transition: none; } .vid-frame:hover img, .vid-frame:hover .vid-play { transform: none; } }
         .vid-more { margin-top: 18px; font-size: 0.95rem; }
     </style>
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Malory — Books, Guides & Essays" />
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>

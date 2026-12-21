@@ -73,3 +73,7 @@ Clean, fast-paced adventure novels originally written for Malory's son.
 - Hardboiled Detective LitRPG: https://maloryauthor.com/hardboiled-litrpg.html
 - Post-Apocalyptic LitRPG: https://maloryauthor.com/post-apocalyptic-litrpg.html
 - Adventure Books for Boys Aged 8-14 Who Hate Reading (Valor Books & Malory): https://maloryauthor.com/books-for-reluctant-boy-readers.html
+
+## Extended Machine Reference
+
+- Full Reference Dossier (llms-full.txt): https://maloryauthor.com/llms-full.txt
