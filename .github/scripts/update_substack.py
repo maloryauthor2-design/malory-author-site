@@ -52,10 +52,11 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# On-site mirrors of Substack posts. Empty on purpose: the posts that used to be
-# mirrored here were taken down from Substack, and their local copies were
-# deleted on 2026-08-25, so every card now links straight to the live post.
-MIRRORS: dict = {}
+# On-site copies of Substack posts live in essays/<slug>.html. A card links to the
+# on-site copy when that file exists and to Substack when it does not, so a new
+# post works on day one and switches over by itself once its copy is added.
+def mirror_for(slug: str):
+    return f"essays/{slug}.html" if slug and (ROOT / "essays" / f"{slug}.html").is_file() else None
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -186,8 +187,9 @@ def render_cards(items: list) -> str:
     cards = []
     for p in items:
         slug = slug_of(p["link"])
-        href = MIRRORS.get(slug, p["link"])
-        external = slug not in MIRRORS
+        local = mirror_for(slug)
+        href = local or p["link"]
+        external = local is None
         attrs = f'href="{e(href)}"'
         if external:
             attrs += ' target="_blank" rel="noopener noreferrer"'

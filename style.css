@@ -3772,3 +3772,36 @@ input, textarea {
 .meta-pills .pill {
   font-size: max(0.75rem, 12px);
 }
+
+/* ── Fixes, 24 Dec 2026 ─────────────────────────────────────────────────────
+   1. Drop cap: only the essay's own opening paragraph gets one. It was also
+      landing on the first paragraph inside every box, chart caption and tool
+      in an essay ("T he first..."), and a one-word opener ("Sigh.") left the
+      cap stranded, so those can opt out with class="no-dropcap".
+   2. Header: nine nav items were 72px wider than the 900px column, so the nav
+      poked out past the page edge on desktop and the whole page scrolled
+      sideways between 881px and 1034px wide (tablets held sideways). */
+.essay-body.essay-body * p:first-of-type::first-letter,
+.essay-body.essay-body > p.no-dropcap::first-letter {
+  float: none;
+  font: inherit;
+  font-variation-settings: inherit;
+  color: inherit;
+  padding: 0;
+  margin: 0;
+  line-height: inherit;
+  text-shadow: none;
+}
+@media (min-width: 881px) {
+  body > header { grid-template-columns: auto minmax(170px, 1fr) auto; }
+  body > header nav { gap: 14px; }
+  body > header nav a { letter-spacing: 0.055em; }
+}
+@media (min-width: 881px) and (max-width: 1010px) {
+  body > header { grid-template-columns: auto minmax(90px, 1fr) auto; }
+  body > header .site-logo { width: 54px; max-width: 54px; height: 54px; }
+  body > header .site-name { font-size: 1.7rem; }
+  body > header .header-tagline { display: none; }
+  body > header nav { gap: 12px; }
+  body > header nav a { font-size: 0.72rem; letter-spacing: 0.04em; }
+}
