@@ -406,4 +406,31 @@
         }
     })();
 
+    // Clean conversion-intent event tracking (respects Consent Mode via gtag)
+    document.addEventListener('click', (e) => {
+        if (typeof window.gtag !== 'function') return;
+        const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        const rawHref = a.getAttribute('href') || '';
+        const href = rawHref.toLowerCase();
+        const landing = window.location.pathname;
+        let eventName = null;
+        if (href.endsWith('.pdf') || (landing.includes('schools') && /extract|classroom|discussion|card/.test(href))) {
+            eventName = 'school_resource_download';
+        } else if (href.includes('links.maloryauthor.com/crude') || href.includes('bookfunnel.com') || href.includes('#newsletter') || href.includes('mailerlite')) {
+            eventName = 'newsletter_signup_start';
+        } else if (href.includes('amazon.') || href.includes('audible.') || href.includes('books2read.com')) {
+            eventName = 'book_retailer_click';
+        } else if (/sample|first-chapter|chapter-1|read-now/.test(href)) {
+            eventName = 'sample_click';
+        }
+        if (eventName) {
+            window.gtag('event', eventName, {
+                landing_page: landing,
+                link_url: a.href,
+                link_text: (a.textContent || '').trim().slice(0, 80)
+            });
+        }
+    }, true);
+
 })();
